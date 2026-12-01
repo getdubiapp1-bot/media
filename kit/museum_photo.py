@@ -40,6 +40,35 @@ def clean_card(img, poly, k=45, erode=5):
     a = cv2.GaussianBlur(pm, (0, 0), 1.5).astype(float)[..., None] / 255
     return (img * (1 - a) + med * a).astype(np.uint8)
 
+def standing_card(img, box, lines, ink=(32, 28, 24), paper=(238, 230, 214), grade=(1.0, 0.92, 0.8),
+                  pad=(40, 34), shadow_dx=60, tilt=0.04):
+    """A small museum label card standing on a surface (warm light from the upper left)."""
+    x0, y0, x1, y1 = box; w, h = x1 - x0, y1 - y0
+    card = Image.new("RGBA", (w, h), paper + (255,)); d = ImageDraw.Draw(card)
+    g = Image.linear_gradient("L").rotate(-60, expand=False).resize((w, h))
+    card = Image.composite(card, Image.new("RGBA", (w, h), tuple(int(c * 0.82) for c in paper) + (255,)), g.point(lambda v: 255 - v // 2))
+    d = ImageDraw.Draw(card)
+    y = pad[1]
+    for kind, px, txt, gap in lines:
+        f = font(kind, px)
+        for ln in R.wrap(d, txt, f, w - 2 * pad[0]):
+            d.text((pad[0], y), ln, font=f, fill=ink); y += int(px * 1.2)
+        y += gap
+    r, gg, b, a = card.split()
+    card = Image.merge("RGBA", (r.point(lambda v: v * grade[0]), gg.point(lambda v: v * grade[1]), b.point(lambda v: v * grade[2]), a))
+    base = to_pil(img).convert("RGBA")
+    sh = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).polygon([(x0 + 10, y1), (x1 - 10, y1), (x1 + shadow_dx, y1 - 26), (x0 + shadow_dx + 20, y1 - 30)], fill=(0, 0, 0, 150))
+    ImageDraw.Draw(sh).rectangle((x0 + 6, y1 - 6, x1 - 6, y1 + 6), fill=(0, 0, 0, 170))
+    base.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+    dx = int(w * tilt)
+    M = cv2.getPerspectiveTransform(np.float32([(0, 0), (w, 0), (w, h), (0, h)]),
+                                    np.float32([(x0 + dx, y0), (x1 - dx, y0 + 4), (x1, y1), (x0, y1)]))
+    warped = cv2.warpPerspective(np.array(card), M, base.size, flags=cv2.INTER_CUBIC)
+    warped = Image.fromarray(warped).filter(ImageFilter.GaussianBlur(0.7))
+    base.alpha_composite(warped)
+    return cv2.cvtColor(np.array(base.convert("RGB")), cv2.COLOR_RGB2BGR)
+
 def flat_label(size, lines, color, pad=(0, 0)):
     """lines: list of (font kind, px, text, gap_after). Returns an RGBA canvas."""
     W, H = size
@@ -67,23 +96,33 @@ def warp_onto(img, layer, quad, opacity=0.9, blur=1.0, mode="multiply"):
 
 def to_pil(img): return Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB))
 
-def frames(img, crop, outbase, header="THE MUSEUM OF THINGS THAT NEVER HAPPENED"):
+def frames(img, crop, outbase, header="THE MUSEUM OF THINGS THAT NEVER HAPPENED", band=None):
     """3:4 photo (1080x1440) plus a 9:16 letterboxed version with a header and wordmark."""
     x0, y0, x1, y1 = crop
     p = to_pil(img).crop(crop).resize((1080, 1440), Image.LANCZOS)
     n = Image.effect_noise(p.size, 30).convert("L")
     p = Image.blend(p, Image.merge("RGB", (n, n, n)), 0.03)
     p.save(outbase + "_3x4.jpg", quality=92)
-    c = Image.new("RGB", (1080, 1920), (0, 0, 0)); c.paste(p, (0, 240))
-    d = ImageDraw.Draw(c); f = font("sans-med", 30)
+    top = 240 if not band else 330
+    c = Image.new("RGB", (1080, 1920), (0, 0, 0)); c.paste(p, (0, top))
+    d = ImageDraw.Draw(c); f = font("sans-med", 30 if not band else 24)
     words = header.split(" ")
-    l1, l2 = " ".join(words[:3]), " ".join(words[3:])
-    for i, ln in enumerate((l1, l2)):
-        tw = sum(d.textlength(ch, font=f) + 7 for ch in ln) - 7
+    rows = [" ".join(words[:3]), " ".join(words[3:])] if not band else [header]
+    y = 92 if not band else 70
+    for ln in rows:
+        sp = 7 if not band else 5
+        tw = sum(d.textlength(ch, font=f) + sp for ch in ln) - sp
         x = (1080 - tw) / 2
         for ch in ln:
-            d.text((x, 92 + i * 46), ch, font=f, fill=(236, 232, 222)); x += d.textlength(ch, font=f) + 7
-    R.wordmark(d, 540, 1730, 54, (236, 232, 222))
+            d.text((x, y), ch, font=f, fill=(236, 232, 222)); x += d.textlength(ch, font=f) + sp
+        y += 46
+    if band:
+        y = 122
+        for kind, px, txt in band:
+            f2 = font(kind, px)
+            for ln in R.wrap(d, txt, f2, 960):
+                d.text((540, y), ln, font=f2, fill=(236, 232, 222), anchor="ma"); y += int(px * 1.2)
+    R.wordmark(d, 540, 1730 if not band else 1806, 54, (236, 232, 222))
     c.save(outbase + "_9x16.jpg", quality=92)
 
 SPECS = {
@@ -109,11 +148,48 @@ SPECS = {
         pad=(56, 46), clean="card",
         color=(236, 230, 222), quad=[(992, 1872), (1634, 1860), (1678, 2134), (1004, 2146)], opacity=0.95,
         mode="normal", crop=(450, 700, 1717, 2389)),
+    # faience cup on a plinth, no label: white vinyl lettering on the plinth face (Pexels, Nici Gottstein)
+    "one-glass": dict(
+        photo="faience_cup.jpg", kind="vinyl", size=(1180, 470),
+        lines=[("sans-bold", 50, "Your 2 a.m. Brain", 8),
+               ("serif-it", 104, "One Glass of Wine, 2026", 14),
+               ("sans", 46, "Posted to their story at 10:47 p.m., no caption.", 6),
+               ("sans-med", 46, "Found at 9 a.m.: their sister\u2019s birthday.", 0)],
+        color=(240, 236, 228), quad=[(330, 2020), (1510, 2020), (1510, 2490), (330, 2490)], opacity=0.88,
+        crop=(0, 287, 1717, 2576)),
+    # silver rotary phone on marble: a label card standing in front of it (Pexels, Clement Proust)
+    "talk-tomorrow": dict(
+        photo="rotary_phone.jpg", kind="card", box=(30, 1420, 760, 1890),
+        lines=[("serif-it", 78, "Can We Talk Tomorrow?, 2026", 12),
+               ("sans-bold", 40, "Your 2 a.m. Brain", 14),
+               ("sans", 40, "Four words, sent 11:58 p.m.", 8),
+               ("sans-med", 40, "They wanted to plan Thanksgiving.", 0)],
+        crop=(0, 300, 1500, 2300)),
+    # two-slide pair: backlit urn vs. a hallway vase (Pexels, Anna Romanova / didsss)
+    "ex-2am": dict(photo="urn_silhouette.jpg", kind="meme", crop=(0, 373, 1652, 2576),
+        band=[("serif-it", 64, "The Ex, as remembered at 2 a.m.", )]),
+    "ex-9am": dict(photo="hallway_vase.jpg", kind="meme", crop=(0, 150, 1714, 2435),
+        band=[("serif-it", 64, "The Ex, at 9 a.m."), ("sans", 34, "A normal vase. In a hallway. Next to some pens.")]),
+    # conservation lab (Pexels, Daniela Freitas): behind-the-scenes post
+    "conservation": dict(photo="conservation_lab.jpg", kind="meme", crop=(0, 0, 1932, 2576),
+        band=[("serif-it", 58, "Conservators carefully remove the subtext from a single \u201ck.\u201d")]),
 }
 
 def build(name, photos, out):
     s = SPECS[name]
     img = cv2.imread(os.path.join(photos, s["photo"]))
+    kind = s.get("kind", "replace")
+    if kind == "meme":
+        frames(img, s["crop"], os.path.join(out, f"museum_photo_{name}"), header="THE MUSEUM OF THINGS THAT NEVER HAPPENED",
+               band=s["band"])
+        return
+    if kind == "card":
+        img = standing_card(img, s["box"], s["lines"])
+        frames(img, s["crop"], os.path.join(out, f"museum_photo_{name}")); return
+    if kind == "vinyl":
+        layer = flat_label(s["size"], s["lines"], s["color"])
+        img = warp_onto(img, layer, s["quad"], s["opacity"], blur=0.7, mode="normal")
+        frames(img, s["crop"], os.path.join(out, f"museum_photo_{name}")); return
     if s.get("clean") == "card": img = clean_card(img, s["text_poly"])
     else: img = remove_text(img, s["text_poly"], dark=s["dark"])
     layer = flat_label(s["size"], s["lines"], s["color"], s.get("pad", (0, 0)))
