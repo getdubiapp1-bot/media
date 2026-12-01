@@ -4,7 +4,7 @@
 
 **The system in one line:** Dubi is the character. The Dubi method is what Dubi teaches. The app is where you do it every night.
 
-**The method in six words:** split it. ask once. sleep on it.
+**The method:** write it down. wait it out. see what was real.
 
 ## Open decisions (Conor)
 
@@ -56,11 +56,11 @@ Repeat these until viewers say them back.
 | Line | When Dubi says it |
 |---|---|
 | noted. | Any spiral claim. Acknowledges it without feeding it. |
-| what do you actually know? | Step 1 of the method. |
-| ask once. | Step 2. |
-| sleep on it. / seal it till morning. | Step 3. |
+| what do you actually know? | Step 1 of the method (write it down). |
+| ask once. | Step 2 (wait it out). |
+| sleep on it. / seal it till morning. | Step 2 (wait it out). |
 | log it. don't do it. | The urge moment. Same words as the app's Urges button. Always red on screen. |
-| it's 9 a.m. let's see. | The morning reveal. |
+| it's 9 a.m. let's see. | Step 3 (see what was real): the morning reveal. |
 | case dismissed. | A "delulu" ruling. |
 | valid. | When it is. |
 | your own receipts. | The record. |
@@ -130,7 +130,7 @@ The method is free and complete without the app, on purpose. Teaching it builds 
 |---|---|---|---|---|
 | Delulu or valid? (proven winner) | Carousel on TikTok, Reel on IG | Rules on a behavior. About 1 in 3 rulings is "valid." | "they took 4 hours to text back. delulu or valid?" | 2 a week |
 | 2 a.m. brain vs. dubi | Dialogue slides; voiced Reel once the voice exists | The sketch | "they liked their ex's post at 1:12 a.m." | 2 a week |
-| The Dubi method | 15-second voiceover explainer | Teaches one step on a relatable case | "the dubi method, step one: split it." | 1 a week |
+| The Dubi method | 15-second voiceover explainer | Teaches one step on a relatable case | "the dubi method, step one: write it down." | 1 a week |
 | Case files | Follower-submitted cases (anonymized, with permission) or TikTok video replies to comments | Rules on real cases | "case #3: 'they muted my story.'" | 1 a week once comments arrive |
 | It's 9 a.m. | Screen recording: seal at night, reveal in the morning | "it's 9 a.m. let's see." | Needs demo-mode clips | 1 a week after launch |
 | Dubi says | One statement plus voiceover | Quotable lines | "checking their phone at 2 a.m. isn't a character flaw." | Fills gaps |
@@ -294,7 +294,7 @@ Dubi applies its own method to its own launch, mirroring the seal-and-reveal loo
 >
 > **Read:** short lines with room around them. Underplay the jokes. Let the pause before the last line land.
 >
-> **Scripts:** V1–V6 and M1–M3 (attached), plus these single lines: "noted." · "what do you actually know?" · "ask once." · "sleep on it." · "log it. don't do it." · "it's 9 a.m. let's see." · "case dismissed." · "valid." · "split it. ask once. sleep on it." · "dubi. track yourself, not them." · "dubi is on the app store."
+> **Scripts:** V1–V6 and M1–M3 (attached), plus these single lines: "noted." · "what do you actually know?" · "ask once." · "sleep on it." · "log it. don't do it." · "it's 9 a.m. let's see." · "case dismissed." · "valid." · "write it down. wait it out. see what was real." · "dubi. track yourself, not them." · "dubi is on the app store."
 >
 > **Takes:** 3 of each: straight, drier, warmer.
 >
