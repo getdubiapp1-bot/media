@@ -28,3 +28,5 @@ All clips are Pexels stock (Pexels License: free commercial use, no attribution,
 | lamp_on_grab_phone_8810536.mp4 | Dark room, lamp turns on, phone picked up (1080p source, softer) |
 
 Not used: 4538212 (silhouette, too melodramatic), 5976350 (person behind a curtain), 14890965 (cathedral ceiling, off-tone), shvets-production photos (identifiable faces).
+
+| museum_cubbies_5745370.mp4 | 20s | slow tilt down a lit grid of museum cubbies with glass vessels (Pexels 5745370, cropped 9:16). Background for the museum tour (kit/museum_tour.py). |
