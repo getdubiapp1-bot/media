@@ -69,6 +69,32 @@ def standing_card(img, box, lines, ink=(32, 28, 24), paper=(238, 230, 214), grad
     base.alpha_composite(warped)
     return cv2.cvtColor(np.array(base.convert("RGB")), cv2.COLOR_RGB2BGR)
 
+def card_quad(img, quad, lines, ink=(28, 24, 20), paper=(240, 232, 216), grade=(1.0, 0.93, 0.82),
+              ss=2, pad=(44, 38), shadow=(80, -26)):
+    """Standing label card mapped onto quad (TL, TR, BR, BL) so it shares the scene's angle."""
+    (tlx, tly), (trx, try_), (brx, bry), (blx, bly) = quad
+    w = int(max(trx - tlx, brx - blx)) * ss; h = int(max(bly - tly, bry - try_)) * ss
+    card = Image.new("RGBA", (w, h), paper + (255,))
+    shade = Image.linear_gradient("L").rotate(-70).resize((w, h)).point(lambda v: 255 - v // 3)
+    card = Image.composite(card, Image.new("RGBA", (w, h), tuple(int(c * 0.8) for c in paper) + (255,)), shade)
+    d = ImageDraw.Draw(card); y = pad[1] * ss
+    for kind, px, txt, gap in lines:
+        f = font(kind, px * ss)
+        for ln in R.wrap(d, txt, f, w - 2 * pad[0] * ss):
+            d.text((pad[0] * ss, y), ln, font=f, fill=ink); y += int(px * ss * 1.18)
+        y += gap * ss
+    r, g, b, a = card.split()
+    card = Image.merge("RGBA", (r.point(lambda v: v * grade[0]), g.point(lambda v: v * grade[1]), b.point(lambda v: v * grade[2]), a))
+    base = to_pil(img).convert("RGBA")
+    sh = Image.new("RGBA", base.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
+    sd.polygon([(blx, bly), (brx, bry), (brx + shadow[0], bry + shadow[1]), (blx + shadow[0] + 20, bly + shadow[1] - 6)], fill=(0, 0, 0, 160))
+    sd.line([(blx, bly + 3), (brx, bry + 3)], fill=(0, 0, 0, 200), width=10)
+    base.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12)))
+    M = cv2.getPerspectiveTransform(np.float32([(0, 0), (w, 0), (w, h), (0, h)]), np.float32(quad))
+    warped = Image.fromarray(cv2.warpPerspective(np.array(card), M, base.size, flags=cv2.INTER_AREA))
+    base.alpha_composite(warped.filter(ImageFilter.GaussianBlur(0.6)))
+    return cv2.cvtColor(np.array(base.convert("RGB")), cv2.COLOR_RGB2BGR)
+
 def flat_label(size, lines, color, pad=(0, 0)):
     """lines: list of (font kind, px, text, gap_after). Returns an RGBA canvas."""
     W, H = size
@@ -130,42 +156,40 @@ SPECS = {
     "paragraph": dict(
         photo="papyrus.jpg",
         text_poly=[(0, 1975), (1940, 2150), (1940, 2576), (905, 2576), (0, 2382)], dark=True,
-        size=(1500, 350),
+        size=(1310, 345),
         band=[("serif-it", 58, "412 words, starting \u201cI\u2019m not mad, I just think\u2026\u201d"),
               ("sans", 32, "drafted 2:14 a.m.")],
-        lines=[("serif-it", 100, "The 2 a.m. Paragraph", 6),
-               ("serif", 76, "Never sent. Shredded at 9 a.m.", 0)],
-        color=(30, 26, 24), quad=[(300, 1975), (1700, 2180), (1700, 2540), (300, 2295)], opacity=0.9,
-        crop=(4, 0, 1936, 2576)),
+        lines=[("serif-it", 118, "The 2 a.m. Paragraph", 10),
+               ("serif", 88, "Never sent. Shredded at 9 a.m.", 0)],
+        color=(20, 17, 15), quad=[(330, 1985), (1640, 2175), (1640, 2545), (330, 2305)], opacity=0.96,
+        crop=(266, 700, 1673, 2576)),
     # Troy two-handled cup in a dark case, small dark label card (Pexels, Lokman Sevim)
     "two-theories": dict(
-        photo="troy_cup.jpg",
-        text_poly=[(990, 1870), (1635, 1858), (1680, 2135), (1003, 2148)], dark=False,
-        size=(1290, 560),
+        photo="troy_cup.jpg", kind="card",
         band=[("serif-it", 58, "\u201cGoodnight\u201d at 11:40. Still online at 1:12."), ("sans", 32, "two theories, one cup")],
-        lines=[("sans-bold", 84, "Two-Handled Cup", 22),
-               ("sans-med", 66, "Left handle: they fell asleep.", 6),
-               ("sans-med", 66, "Right handle: someone else.", 22),
-               ("sans-bold", 66, "Found at 9 a.m.: left handle.", 0)],
-        pad=(56, 46), clean="card",
-        color=(246, 242, 236), quad=[(992, 1872), (1634, 1860), (1678, 2134), (1004, 2146)], opacity=0.95,
-        mode="normal", crop=(560, 820, 1717, 2363)),
+        quad=[(905, 1790), (1712, 1776), (1712, 2205), (918, 2222)],
+        card=dict(paper=(112, 88, 82), ink=(242, 238, 232), grade=(1.0, 1.0, 1.0)),
+        lines=[("sans-bold", 58, "Two-Handled Cup", 14),
+               ("sans-med", 48, "Left handle: asleep.", 2),
+               ("sans-med", 48, "Right handle: someone else.", 14),
+               ("sans-bold", 48, "9 a.m.: left handle.", 0)],
+        crop=(520, 760, 1717, 2356)),
     # faience cup on a plinth, no label: white vinyl lettering on the plinth face (Pexels, Nici Gottstein)
     "one-glass": dict(
         photo="faience_cup.jpg", kind="vinyl", size=(1180, 470),
-        lines=[("sans-bold", 50, "Your 2 a.m. Brain", 8),
-               ("serif-it", 110, "The Second Glass, 2026", 18),
-               ("sans-med", 54, "Found at 9 a.m.: their sister. It was her birthday.", 0)],
+        lines=[("sans-bold", 54, "Your 2 a.m. Brain", 8),
+               ("serif-it", 128, "The Second Glass, 2026", 20),
+               ("sans-bold", 64, "Found at 9 a.m.: their sister. It was her birthday.", 0)],
         band=[("serif-it", 58, "Their story, 10:47 p.m.: two wine glasses."), ("sans", 32, "no caption")],
         color=(240, 236, 228), quad=[(330, 2020), (1510, 2020), (1510, 2490), (330, 2490)], opacity=0.88,
-        crop=(0, 287, 1717, 2576)),
+        crop=(150, 683, 1570, 2576)),
     # silver rotary phone on marble: a label card standing in front of it (Pexels, Clement Proust)
     "talk-tomorrow": dict(
-        photo="rotary_phone.jpg", kind="card", box=(30, 1420, 760, 1890),
+        photo="rotary_phone.jpg", kind="card", quad=[(50, 1545), (735, 1468), (735, 1858), (50, 1962)],
         band=[("serif-it", 58, "\u201cCan we talk tomorrow?\u201d"), ("sans", 32, "sent 11:58 p.m.")],
-        lines=[("serif-it", 82, "Can We Talk Tomorrow?, 2026", 16),
+        lines=[("serif-it", 80, "Can We Talk Tomorrow?, 2026", 18),
                ("sans-bold", 46, "Found at 9 a.m.: they wanted to plan Thanksgiving.", 0)],
-        crop=(0, 300, 1500, 2300)),
+        crop=(0, 380, 1350, 2180)),
     # two-slide pair: backlit urn vs. a hallway vase (Pexels, Anna Romanova / didsss)
     "ex-2am": dict(photo="urn_silhouette.jpg", kind="meme", crop=(0, 373, 1652, 2576),
         band=[("serif-it", 64, "The Ex, as imagined at 2 a.m."), ("sans", 34, "after one \u201chaha\u201d under your partner\u2019s post")]),
@@ -185,7 +209,7 @@ def build(name, photos, out):
                band=s["band"])
         return
     if kind == "card":
-        img = standing_card(img, s["box"], s["lines"])
+        img = card_quad(img, s["quad"], s["lines"], **s.get("card", {}))
         frames(img, s["crop"], os.path.join(out, f"museum_photo_{name}"), band=s.get("band")); return
     if kind == "vinyl":
         layer = flat_label(s["size"], s["lines"], s["color"])
