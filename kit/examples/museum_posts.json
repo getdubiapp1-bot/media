@@ -1,0 +1,142 @@
+[
+ {
+  "name": "talk-tomorrow",
+  "photo": "rotary_phone.jpg",
+  "crop": [
+   0,
+   380,
+   1350,
+   2180
+  ],
+  "band": [
+   [
+    "serif-it",
+    58,
+    "“Can we talk tomorrow?”"
+   ],
+   [
+    "sans",
+    32,
+    "sent 11:58 p.m."
+   ]
+  ],
+  "label": {
+   "style": "sans",
+   "seed": 4,
+   "artist": "Your 2 a.m. Brain",
+   "life": "b. 11:58 p.m., d. 9:04 a.m.",
+   "title": "Can We Talk Tomorrow?",
+   "medium": "Text message, four words, 2026",
+   "body": [
+    "Received at 11:58 p.m. and read 31 times before midnight, the work is admired for never saying what, exactly, would be talked about.",
+    "Overnight the artist drafted three apologies and one breakup speech. At 9:04 a.m. the subject was revealed: Thanksgiving. Specifically, whose parents."
+   ],
+   "credit": "Gift of the overthinker, 2026"
+  }
+ },
+ {
+  "name": "paragraph",
+  "photo": "papyrus.jpg",
+  "crop": [
+   330,
+   0,
+   1640,
+   1747
+  ],
+  "band": [
+   [
+    "serif-it",
+    58,
+    "“I’m not mad, I just think…”"
+   ],
+   [
+    "sans",
+    32,
+    "412 words, drafted 2:14 a.m."
+   ]
+  ],
+  "label": {
+   "style": "serif",
+   "seed": 9,
+   "artist": "Your 2 a.m. Brain",
+   "life": "b. 2:14 a.m., d. 9:00 a.m.",
+   "title": "The 2 a.m. Paragraph",
+   "medium": "Notes app, 412 words, 2026",
+   "body": [
+    "Opening with “I’m not mad, I just think,” the work builds across four paragraphs to a closing line the artist called “honestly kind of perfect.”",
+    "It was never sent. Read again at 9 a.m., it was deleted in under a second. Only this copy survives."
+   ],
+   "credit": "Gift of draft jail"
+  }
+ },
+ {
+  "name": "two-theories",
+  "photo": "troy_cup.jpg",
+  "crop": [
+   230,
+   0,
+   1617,
+   1849
+  ],
+  "band": [
+   [
+    "serif-it",
+    58,
+    "“Goodnight” at 11:40. Still online at 1:12."
+   ],
+   [
+    "sans",
+    32,
+    "two theories, one cup"
+   ]
+  ],
+  "label": {
+   "style": "sans",
+   "seed": 11,
+   "artist": "Your 2 a.m. Brain",
+   "life": "b. 1:12 a.m., d. 9:00 a.m.",
+   "title": "Two-Handled Cup",
+   "medium": "Terracotta, two theories, 2026",
+   "body": [
+    "“Goodnight” arrived at 11:40. At 1:12 a.m. they were still online, so the artist gave each theory a handle.",
+    "Left handle: they fell asleep scrolling. Right handle: someone else. At 9:02 a.m. they sent the raccoon video they fell asleep watching. Left handle."
+   ],
+   "credit": "Gift of the overthinker, 2026"
+  }
+ },
+ {
+  "name": "second-glass",
+  "photo": "faience_cup.jpg",
+  "crop": [
+   150,
+   683,
+   1570,
+   2576
+  ],
+  "band": [
+   [
+    "serif-it",
+    58,
+    "Their story, 10:47 p.m.: two wine glasses."
+   ],
+   [
+    "sans",
+    32,
+    "no caption"
+   ]
+  ],
+  "label": {
+   "style": "black",
+   "seed": 5,
+   "artist": "Your 2 a.m. Brain",
+   "life": "b. 10:47 p.m., d. 9:00 a.m.",
+   "title": "The Second Glass",
+   "medium": "Instagram story, no caption, 2026",
+   "body": [
+    "Two wine glasses, one candle, no caption. By midnight the artist had given the second glass a name, a job and a reason to be there.",
+    "At 9 a.m. it was claimed by their sister. It was her birthday. She is a dental hygienist."
+   ],
+   "credit": "Gift of the overthinker, 2026"
+  }
+ }
+]
