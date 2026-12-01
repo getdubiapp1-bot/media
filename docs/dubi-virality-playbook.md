@@ -40,7 +40,7 @@ How @getdubi makes posts people send, argue about and come back for, without rea
 - Saturated, too-clean, everything dead center → natural color, the grain we already add, text sometimes off-center.
 - The same template every day → rotate formats; never the same template three posts in a row.
 - Stock-perfect shots → pick clips with life in them: motion blur, a lamp clicking off, messy sheets, a hand that hesitates.
-- AI-generated humans, hands or fake phone UI → never.
+- AI-generated humans, hands or fake phone UI → never. (The app clips in `kit/app/` are the real app UI, rendered from its code; they're fine.)
 
 **Idea tells (the deepest one):**
 - Ideas any brand could post ("overthinking is normal") → only post what could only come from Dubi: the 2 a.m. brain, the 9 a.m. test, case numbers, the lexicon.
@@ -56,10 +56,10 @@ How @getdubi makes posts people send, argue about and come back for, without rea
 | **things my 2 a.m. brain said** (escalating list, twist ending) | this is you | add-your-own | 10–15s; the twist is required (plain lists died in Nov) |
 | **from the comments** (a real comment becomes case #N, no handle, paraphrased) | settle this | the person and their friends come back | 8–15s |
 | **things I almost sent** (the unsent 2 a.m. text, verdict: "draft jail.") | this is you | "mine was worse" | 8–15s |
-| **dubi in 15 seconds** (one real feature, demo data; needs Conor's screen recordings) | this is me | how-does-it-work questions | 10–15s |
+| **dubi in 15 seconds** (one real feature, demo data; clips in `kit/app/`, see section 9) | this is me | how-does-it-work questions | 10–15s |
 | **trend remix** (6:45 slot) | depends | depends | trend length |
 
-Widen the range: not every post is a partner doing something suspicious. Rotate reassurance-seeking, comparison, overthinking a conversation, the ex, waiting on a reply, not knowing where things stand. Delulu or valid is for everyday ambiguity only, never safety, control, abuse or real evidence of cheating.
+Widen the range: not every post is a partner doing something suspicious. Rotate reassurance-seeking, comparison, overthinking a conversation, the ex, waiting on a reply, not knowing where things stand, and (new) insecurities about yourself: "they'll get bored of me", "I'm not interesting enough". Delulu or valid is for everyday ambiguity only, never safety, control, abuse or real evidence of cheating.
 
 ## 4. How to write a sketch that lands
 
@@ -105,10 +105,31 @@ Virality is the acquisition channel; the app is the destination. Three stages, t
 **Attribution (once live).** Per-post links don't work (TikTok and Instagram captions aren't clickable). Instead:
 1. App Store Connect campaign links in each bio, one per platform (`ct=tiktok_bio`, `ct=ig_bio`), read in App Store Connect's App Analytics under campaigns.
 2. Downloads per day lined up against the post calendar.
-3. The onboarding answer to "How did you find Dubi?".
+3. The onboarding answer to "How did you find Dubi?" (TikTok · Instagram · App Store search · A friend · A creator · Reddit · Podcast · Flyer, plus a creator code), sent to RevenueCat with purchases.
 4. RevenueCat for trials, paid conversions and renewals.
 
 **Business dashboard.** profile visits per 1,000 views → link clicks per profile visit → downloads per click → onboarding completion → trial starts → paid → 30-day retention. A post with fewer views and more downloads beats a big post with none.
+
+## 9. App demos (added Dec 1, with the v2.12 clips)
+The full app brief is in Project doc `claude/dubi-app-brief-for-social.md`: every feature, the privacy facts that are safe to say, pricing and free tier, attribution, and a clip-to-format map. The clips are in this repo at `kit/app/` (18 clips plus stills, rendered from the app's own code with fictional demo data: Maya, Jordan, Sam, Riley).
+
+**How a "dubi in 15 seconds" post works.**
+1. Frame 1 is a reach-style hook, never the app ("2:14 a.m. and you're typing the paragraph.").
+2. The app appears at the moment of relief: the seal, the shred, "It was fine", the timer running out.
+3. One feature per post, in the app's own words ("Text draft jail", "Your record", "Seal it till morning").
+4. End on the one line or a daily line ("Checking buys a minute. Waiting builds proof."), not a sales pitch. Store line only on convert posts, only after launch.
+
+**Feature → format pairings that fit what already works.**
+- things I almost sent → `10_2am_draft_jail` then `08_shred`.
+- it's 9 a.m. let's see. → `06_morning_reveal`.
+- 2 a.m. brain vs. dubi → end on `09_2am_spiral` or `05_goodnight_seal`.
+- museum of things that never happened → `12_before_dubi` (the past record is the museum).
+- the urge to check → `11_urge_timer` (shows the impulse, then the better move; never the technique).
+- sincere → `14_breathe`, `13_good_stuff`, `07_milestone_seven`; the crisis path (`02`–`04`) only sincerely, never as a joke.
+
+**New audience: insecurities about yourself.** The "On my mind" tab now holds worries that aren't about anyone else ("they'll get bored of me", "I'm not interesting enough", "I'm too much"). These reach people who never check a partner's phone. Same method, same voice. Guardrail: anything near body image stays on fear vs. evidence; no weight, food, bodies, before/after or appearance advice.
+
+**Until launch,** the clips are for planning and drafting only (RUNBOOK rule: no store line, no convert posts until Conor confirms the date).
 
 ## Sources
 - Instagram ranking signals (Mosseri): Buffer, "How the Instagram Algorithm Works" (2026); Social Media Today; Uppbeat interview recap.
