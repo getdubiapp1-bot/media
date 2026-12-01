@@ -7,7 +7,7 @@ How @getdubi makes posts people send, argue about and come back for, without rea
 | # | Finding | What Dubi does |
 |---|---|---|
 | 1 | **Sends are the growth signal.** Instagram's head names watch time, likes per reach and sends per reach as the top three ranking signals; sends matter most for reaching non-followers and are "one of the most important metrics" for new creators. TikTok ranks by predicted watch, like, share, comment and skip. | North star is **shares per 1,000 views**. Every post is built around one specific send ("who sends this to whom?"). |
-| 2 | **Arousal spreads, sadness doesn't.** Berger & Milkman (about 7,000 NYT articles): content that evokes high-arousal emotions (awe, anger, anxiety) is more viral; low-arousal sadness is less viral; positive beats negative overall. | Our raw material, 2 a.m. anxiety, is high-arousal. Spike it, then land on relief or a laugh. Never mopey, never melancholy (why the man-at-the-window clip felt wrong). |
+| 2 | **Arousal spreads, sadness doesn't.** Berger & Milkman (about 7,000 NYT articles): content that evokes high-arousal emotions (awe, anger, anxiety) is more viral; low-arousal sadness is less viral; positive beats negative overall. | Our raw material, 2 a.m. anxiety, is high-arousal. Spike it, then land on relief, a laugh, or a quiet choice not to react. Sincere is allowed and builds trust (judge it on profile visits and saves); despair isn't (why the man-at-the-window clip felt wrong). |
 | 3 | **Funny = benign violation.** McGraw & Warren: humor happens when something seems wrong and okay at the same time. Too tame or too mean and it stops being funny. | The 2 a.m. brain is the violation. Dubi is the benign. Escalate the brain further than feels comfortable; Dubi's flat line makes it safe. Nobody is the villain, so it stays benign. |
 | 4 | **People share to say who they are and to connect.** NYT "Psychology of Sharing": most people share to define themselves and to stay connected. Cosme & Falk: content spreads when it is self-relevant and socially relevant. | Three send types only: **"this is you"** (to the friend who spirals), **"this is me"** (to their story or a friend), **"settle this"** (a debate). If a draft has none, it's not a post. |
 | 5 | **Comments come from real disagreement, not asks.** TikTok makes content that tries to trick people into likes, follows or views ineligible for the For You feed; "like if you agree" and "comment X" read as bait. Opposing views in comments drive engagement. Our only Nov comment came from an open-verdict delulu or valid. | Pick genuinely 50/50 cases. Leave about half of verdicts open. Never ask for likes, comments or follows. A real question is allowed when we'd actually want the answer. |
@@ -55,7 +55,11 @@ How @getdubi makes posts people send, argue about and come back for, without rea
 | **it's 9 a.m. let's see.** (the morning-after reveal) | this is me | "mine was worse" stories | 8–12s |
 | **things my 2 a.m. brain said** (escalating list, twist ending) | this is you | add-your-own | 10–15s; the twist is required (plain lists died in Nov) |
 | **from the comments** (a real comment becomes case #N, no handle, paraphrased) | settle this | the person and their friends come back | 8–15s |
+| **things I almost sent** (the unsent 2 a.m. text, verdict: "draft jail.") | this is you | "mine was worse" | 8–15s |
+| **dubi in 15 seconds** (one real feature, demo data; needs Conor's screen recordings) | this is me | how-does-it-work questions | 10–15s |
 | **trend remix** (6:45 slot) | depends | depends | trend length |
+
+Widen the range: not every post is a partner doing something suspicious. Rotate reassurance-seeking, comparison, overthinking a conversation, the ex, waiting on a reply, not knowing where things stand. Delulu or valid is for everyday ambiguity only, never safety, control, abuse or real evidence of cheating.
 
 ## 4. How to write a sketch that lands
 
@@ -85,7 +89,26 @@ Check: is the violation strong enough to be funny? Is it still safe (no villain,
 - **Dec 15:** A/B text-style review plus video vs. carousel by shares per 1,000.
 
 ## 7. AI disclosure
-Footage is real stock, text and edits are ours, no realistic AI people or scenes. That is not AI-generated content under current TikTok and Instagram rules, so `isAigc` and `isAiGenerated` stay false. If we ever use a synthetic voice or realistic AI visuals, turn both labels on.
+Footage is real stock, text and edits are ours, no realistic AI people or scenes. That is not AI-generated content under current TikTok and Instagram rules, so `isAigc` and `isAiGenerated` stay false. If we ever use a synthetic voice or realistic AI visuals, turn both labels on. Any time the production workflow changes, re-read both platforms' current AI-labeling rules before the first post. Treat all ranking guidance in this doc as directional; signals shift.
+
+## 8. From views to downloads (added after the Dec 1 critique)
+Virality is the acquisition channel; the app is the destination. Three stages, tagged per post in `log/posts.csv`:
+
+| Stage | Job | Judge it on |
+|---|---|---|
+| **Reach** | Make a stranger feel seen. Works with zero Dubi context. | shares per 1,000, watch time |
+| **Product** | Show there's a better move: the method, then the app itself. | profile visits, saves |
+| **Convert** | The app, privacy ("nothing leaves your phone"), the free tier, how to get it. | bio link clicks, downloads, trials |
+
+**Mix.** Pre-launch: about 70% reach, 20% product, 10% sincere, no convert. After launch: about 40% comedy, 25% app demos, 20% insight, 15% Dubi-character and community. No founder-led content: Conor stays off @getdubi. User stories only after launch, only real, only with consent.
+
+**Attribution (once live).** Per-post links don't work (TikTok and Instagram captions aren't clickable). Instead:
+1. App Store Connect campaign links in each bio, one per platform (`ct=tiktok_bio`, `ct=ig_bio`), read in App Store Connect's App Analytics under campaigns.
+2. Downloads per day lined up against the post calendar.
+3. The onboarding answer to "How did you find Dubi?".
+4. RevenueCat for trials, paid conversions and renewals.
+
+**Business dashboard.** profile visits per 1,000 views → link clicks per profile visit → downloads per click → onboarding completion → trial starts → paid → 30-day retention. A post with fewer views and more downloads beats a big post with none.
 
 ## Sources
 - Instagram ranking signals (Mosseri): Buffer, "How the Instagram Algorithm Works" (2026); Social Media Today; Uppbeat interview recap.
