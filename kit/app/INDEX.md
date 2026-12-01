@@ -1,6 +1,6 @@
-# App clips (Dubi v2.13, Dec 1)
+# App clips (Dubi v2.14, Dec 1)
 
-Screen captures of the real app code (re-rendered for v2.13: "fears" instead of "doubts", the Dubi Method, Gut check), rendered at iPhone size (1170x2532, 30fps, H.264, no audio, no status bar). Each clip has a matching .png still of its key frame. They are not iPhone screen recordings: they were rendered from the same code that ships to TestFlight, so every word and screen matches the app.
+Screen captures of the real app code (re-rendered for v2.14: "fears" instead of "doubts", the Dubi Method, Gut check, "The story your brain told you", the "My fears" tab), rendered at iPhone size (1170x2532, 30fps, H.264, no audio, no status bar). Each clip has a matching .png still of its key frame. They are not iPhone screen recordings: they were rendered from the same code that ships to TestFlight, so every word and screen matches the app.
 
 **Demo data is fictional.** The user is "Maya", the partner is "Jordan", the people are "Sam" and "Riley". Never present Maya as a real user, never add a face, and never imply a testimonial.
 
@@ -12,10 +12,10 @@ Screen captures of the real app code (re-rendered for v2.13: "fears" instead of 
 
 | File | Length | What it shows |
 |---|---|---|
-| 01_welcome.mp4 | 8.3s | First screen: the promise, the seal → "It was fine." loop, "I'm spiraling right now" / "Set up Dubi". |
+| 01_welcome.mp4 | 8.2s | First screen: the promise, the seal → "It was fine." loop, "I'm spiraling right now" / "Set up Dubi". |
 | 02_crisis_breathe.mp4 | 12.3s | Crisis path step 1: "Breathe with me." One full breath (in 4, out 6). |
-| 03_crisis_split.mp4 | 12.8s | Crisis path: write the fear, write the facts, then the split. "What you actually know" vs "What your brain added". |
-| 04_crisis_sealed.mp4 | 12.5s | Crisis path end: how sure → "Seal it till 9:00 AM" → "Sealed. You got through it. At 9:00 AM you'll find out if it was real." |
+| 03_crisis_split.mp4 | 12.6s | Crisis path: write the fear, write the facts, then the split. "What you actually know" vs "The story your brain told you". |
+| 04_crisis_sealed.mp4 | 12.6s | Crisis path end: how sure → "Seal it till 9:00 AM" → "Sealed. You got through it. At 9:00 AM you'll find out if it was real." |
 | 05_goodnight_seal.mp4 | 12.8s | Everyday night flow: Log a fear → the split → "Seal it" → the fear folds away → "Sealed. Goodnight. At 9:00 AM you'll find out if it was real." |
 | 06_morning_reveal.mp4 | 10.7s | Morning: "One fear to settle" → Open it → unseal → "Was it real?" → "It was fine" → the number counts up and the new dot drops in (11 → 12). |
 | 07_milestone_seven.mp4 | 8.1s | Settling the 7th fine fear → milestone screen "Seven." |
@@ -29,7 +29,7 @@ Screen captures of the real app code (re-rendered for v2.13: "fears" instead of 
 | 15_talk_me_down.mp4 | 6.6s | Spiral → Talk me down: the 60-second talk-down built from your own record. |
 | 16_today.mp4 | 3.9s | Today: "Hey Maya.", the daily line (a Seneca quote), "Your record so far" with the count, the insight line and dots, then the "Wait it out" buttons, Log a fear and I'm spiraling. |
 | 17_paywall.mp4 | 4.9s | The paywall (softer version): calm headline, "Always free" line before any price, Yearly $59.99 / Monthly $9.99, 7 days free, "Not now". |
-| 18_on_my_mind.mp4 | 7.4s | "On my mind" tab: People (Sam, Riley, each with a record) and About me (worries that aren't about anyone else). Adding "They don't like my body". |
+| 18_my_fears.mp4 | 7.4s | "My fears" tab: People (Sam, Riley, each with a record) and About me (worries that aren't about anyone else). Adding "They don't like my body". |
 | 19_dubi_method.mp4 | 5.9s | The tour's first card: "Welcome to Dubi, where trust begins." and The Dubi Method: 1 Write it down. 2 Wait it out. 3 See what was real. |
 | 20_gut_check.mp4 | 4.4s | Your record opens on "Gut check": how many of your fears didn't come true, counted honestly (came true and never-found-out shown too). |
 | 21_calm_note_write.mp4 | 10.6s | Calm-you note, written: a note from calm you to 2 AM you. It shows first when you spiral. |
