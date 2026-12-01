@@ -96,7 +96,7 @@ Any mention of abuse, violence, feeling unsafe, self-harm, or a fear that came t
 
 | Step | What it means | Dubi's line | Where it lives in the app |
 |---|---|---|---|
-| 1. Write it down | Log the fear, then split what you actually know from what your brain added. The added part is usually where the spiral lives. | "what do you actually know?" | Log a fear → the split card ("What you actually know" vs. "What your brain added") |
+| 1. Write it down | Log the fear, then split what you actually know from the story your brain told you. The story is usually where the spiral lives. | "what do you actually know?" | Log a fear → the split card ("What you actually know" vs. "The story your brain told you") |
 | 2. Wait it out | Don't check, don't send, don't ask again tonight. Seal it till morning. If it matters, ask once, calmly, tomorrow. | "log it. don't do it." / "ask once." / "sleep on it." | Seal it; "Wait it out" on Today: Urge timer, Text draft jail, Breathe; Talk me down |
 | 3. See what was real | Open it in the morning and settle it: it was fine, it came true, or you still don't know. | "it's 9 a.m. let's see." | The morning reveal → Your record, Gut check, patterns |
 | The record | Over weeks, settled fears become your own receipts: how often the 2 a.m. brain was right, including the times it was. | "your own receipts." | Your record, the big number, Gut check, Forecast |
@@ -244,7 +244,7 @@ TikTok gets all seven, and Instagram gets five as Reels. All post at 9:30 p.m. E
 - **M0. The whole method in ten seconds.** "write it down. wait it out. see what was real." Then one line per step, ending on the app's seal screen (clip `19_dubi_method` shows the app's own card).
 - **M1. Step one: write it down.**
   - On screen: "they're 'working late' again."
-  - VO: the dubi method, step one: write it down. what you know: they said they're working late. what your brain added: the quotation marks.
+  - VO: the dubi method, step one: write it down. what you know: they said they're working late. the story your brain told you: the quotation marks.
 - **M2. Step two: wait it out.**
   - VO: step two: wait it out. don't check. don't send the paragraph. if it matters, ask once, tomorrow. the second ask isn't a question. it's a spiral with punctuation.
 - **M3. Step three: see what was real.**

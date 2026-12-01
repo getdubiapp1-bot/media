@@ -127,7 +127,7 @@ The full app brief is in Project doc `claude/dubi-app-brief-for-social.md`: ever
 - the urge to check → `11_urge_timer` (shows the impulse, then the better move; never the technique).
 - sincere → `14_breathe`, `13_good_stuff`, `07_milestone_seven`; the crisis path (`02`–`04`) only sincerely, never as a joke.
 
-**New audience: insecurities about yourself.** The "On my mind" tab now holds worries that aren't about anyone else ("they'll get bored of me", "I'm not interesting enough", "I'm too much"). These reach people who never check a partner's phone. Same method, same voice. Guardrail: anything near body image stays on fear vs. evidence; no weight, food, bodies, before/after or appearance advice.
+**New audience: insecurities about yourself.** The "My fears" tab now holds worries that aren't about anyone else ("they'll get bored of me", "I'm not interesting enough", "I'm too much"). These reach people who never check a partner's phone. Same method, same voice. Guardrail: anything near body image stays on fear vs. evidence; no weight, food, bodies, before/after or appearance advice.
 
 **The Dubi Method as a format.** "write it down. wait it out. see what was real." Each step has its own clips: step 1 `05_goodnight_seal` / `03_crisis_split`, step 2 `11_urge_timer` / `10_2am_draft_jail` / `14_breathe`, step 3 `06_morning_reveal` / `20_gut_check`. `19_dubi_method` is the overview card. A numbered mini-series ("the dubi method, step 2") fits the series rule in section 1.
 
