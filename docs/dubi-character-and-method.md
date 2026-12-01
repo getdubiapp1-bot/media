@@ -92,22 +92,24 @@ Any mention of abuse, violence, feeling unsafe, self-harm, or a fear that came t
 
 ## Part 2: The Dubi method
 
-**split it. ask once. sleep on it.**
+**write it down. wait it out. see what was real.** (Conor, Dec 1. Replaces "split it. ask once. sleep on it." In the app and on the store it's "The Dubi Method"; in posts, lowercase.)
 
 | Step | What it means | Dubi's line | Where it lives in the app |
 |---|---|---|---|
-| 1. Split it | Separate what you actually know from what you're filling in. The filling in is usually where the spiral lives. | "what do you actually know?" | Logging a doubt: "What I actually know" vs. "What I'm filling in" |
-| 2. Ask once | If it matters, ask one calm question. Then believe the answer until there's a pattern. Don't re-ask, don't check. | "ask once." | Spiral mode's "Ask once" script; Draft jail; Urges ("Log it. Don't do it.") |
-| 3. Sleep on it | Seal the doubt till morning, then settle it: it was fine, something happened, or not sure yet. | "sleep on it." / "it's 9 a.m. let's see." | Seal → "Sealed · opens 9 AM" → settle |
-| The record | Over weeks, settled doubts become your own receipts: how often the 2 a.m. brain was right, including the times it was. | "your own receipts." | Record, the big number, Forecast |
+| 1. Write it down | Log the fear, then split what you actually know from what your brain added. The added part is usually where the spiral lives. | "what do you actually know?" | Log a fear → the split card ("What you actually know" vs. "What your brain added") |
+| 2. Wait it out | Don't check, don't send, don't ask again tonight. Seal it till morning. If it matters, ask once, calmly, tomorrow. | "log it. don't do it." / "ask once." / "sleep on it." | Seal it; "Wait it out" on Today: Urge timer, Text draft jail, Breathe; Talk me down |
+| 3. See what was real | Open it in the morning and settle it: it was fine, it came true, or you still don't know. | "it's 9 a.m. let's see." | The morning reveal → Your record, Gut check, patterns |
+| The record | Over weeks, settled fears become your own receipts: how often the 2 a.m. brain was right, including the times it was. | "your own receipts." | Your record, the big number, Gut check, Forecast |
+
+The app's tour opens with the method (one card, three lines). Social posts can number it: "the dubi method, step 2."
 
 ### Why it works
 
 This section is internal and is not for public claims.
 
-- **Split it** echoes the standard CBT move of separating evidence from interpretation.
-- **Ask once** limits reassurance-seeking. The IOCDF notes that repeated digital reassurance-seeking, including asking a partner again and again whether they still love you, brings brief relief while strengthening obsessions. That guidance comes from an OCD context, but the loop is the same one a 2 a.m. spiral runs on.
-- **Sleep on it** resembles worry postponement and the worry-outcome journal studied by LaFreniere and Newman. **Never quote that study's 91% figure publicly.** Its sample was 29 students with generalized anxiety, not jealous partners, and jealous suspicions may come true more often than general worries.
+- **Write it down** (the split inside it) echoes the standard CBT move of separating evidence from interpretation.
+- **Wait it out** includes ask once, which limits reassurance-seeking. The IOCDF notes that repeated digital reassurance-seeking, including asking a partner again and again whether they still love you, brings brief relief while strengthening obsessions. That guidance comes from an OCD context, but the loop is the same one a 2 a.m. spiral runs on.
+- **Wait it out / see what was real** resemble worry postponement and the worry-outcome journal studied by LaFreniere and Newman. **Never quote that study's 91% figure publicly.** Its sample was 29 students with generalized anxiety, not jealous partners, and jealous suspicions may come true more often than general worries.
 
 ### Public claims
 
@@ -239,14 +241,14 @@ TikTok gets all seven, and Instagram gets five as Reels. All post at 9:30 p.m. E
 
 ### Method posts
 
-- **M0. The whole method in ten seconds.** "split it. ask once. sleep on it." Then one line per step, ending on the app's seal screen.
-- **M1. Step one: split it.**
+- **M0. The whole method in ten seconds.** "write it down. wait it out. see what was real." Then one line per step, ending on the app's seal screen (clip `19_dubi_method` shows the app's own card).
+- **M1. Step one: write it down.**
   - On screen: "they're 'working late' again."
-  - VO: the dubi method, step one: split it. what you know: they said they're working late. what you're filling in: the quotation marks.
-- **M2. Step two: ask once.**
-  - VO: step two: ask once. one calm question. then believe the answer until there's a pattern. the second ask isn't a question. it's a spiral with punctuation.
-- **M3. Step three: sleep on it.**
-  - VO: step three: sleep on it. if it's real at 2 a.m., it'll still be real at 9. if it was the 2 a.m. brain, it usually looks smaller. seal it. 9 a.m. let's see.
+  - VO: the dubi method, step one: write it down. what you know: they said they're working late. what your brain added: the quotation marks.
+- **M2. Step two: wait it out.**
+  - VO: step two: wait it out. don't check. don't send the paragraph. if it matters, ask once, tomorrow. the second ask isn't a question. it's a spiral with punctuation.
+- **M3. Step three: see what was real.**
+  - VO: step three: see what was real. if it's real at 2 a.m., it'll still be real at 9. if it was the 2 a.m. brain, it usually looks smaller. 9 a.m. let's see.
 
 ### Launch arc
 
@@ -262,7 +264,7 @@ Dubi applies its own method to its own launch, mirroring the seal-and-reveal loo
 - **L4. Launch morning, 9 a.m.:** "it's 9 a.m. let's see." → "dubi is on the app store. search 'dubi.'"
   - Caption: "Dubi: Jealousy & Overthinking. First week free, then $59.99/year or $9.99/month. Auto-renews; cancel anytime."
   - Confirm the trial wording matches the final App Store Connect setup before posting.
-- **L5. Launch night:** the first real screen recording of sealing a doubt.
+- **L5. Launch night:** the first real screen recording of sealing a fear.
 
 ### Comment replies (in Dubi's voice)
 
