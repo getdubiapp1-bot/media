@@ -11,6 +11,10 @@ sys.path.insert(0, HERE)
 import render as R
 FK = os.path.join(HERE, "fonts") + "/"
 def font(kind, size):
+    if kind in ("garamond", "garamond-it", "garamond-med"):
+        f = ImageFont.truetype(FK + ("EBGaramond-Italic.ttf" if kind == "garamond-it" else "EBGaramond.ttf"), size)
+        if kind == "garamond-med": f.set_variation_by_name("Medium")
+        return f
     return ImageFont.truetype(FK + {"serif": "InstrumentSerif-normal.ttf", "serif-it": "InstrumentSerif-italic.ttf",
                                     "sans": "Inter-Regular.ttf", "sans-med": "Inter-Medium.ttf",
                                     "sans-bold": "Inter-SemiBold.ttf"}[kind], size)
@@ -95,6 +99,29 @@ def card_quad(img, quad, lines, ink=(28, 24, 20), paper=(240, 232, 216), grade=(
     base.alpha_composite(warped.filter(ImageFilter.GaussianBlur(0.6)))
     return cv2.cvtColor(np.array(base.convert("RGB")), cv2.COLOR_RGB2BGR)
 
+def text_on_plane(img, plane, flat, lines, anchor_src, ink=(34, 30, 27), opacity=0.9, blur=1.1):
+    """Print text onto a flat surface seen in perspective. plane = the surface's 4 corners in the photo
+    (TL, TR, BR, BL); flat = (w, h) of that surface in its own units. Lines are centered on anchor_src,
+    a point in the photo, so the block sits centered where we want it and inherits the true perspective."""
+    fw, fh = flat
+    H = cv2.getPerspectiveTransform(np.float32([(0, 0), (fw, 0), (fw, fh), (0, fh)]), np.float32(plane))
+    u, v = cv2.perspectiveTransform(np.float32([[anchor_src]]), np.linalg.inv(H))[0][0]
+    ss = 2
+    layer = Image.new("RGBA", (fw * ss, fh * ss), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
+    rows = [(font(k, px * ss), t, gap * ss) for k, px, t, gap in lines]
+    total = sum(int(f.size * 1.15) + g for f, t, g in rows)
+    y = v * ss - total / 2
+    for f, t, g in rows:
+        d.text((u * ss, y), t, font=f, fill=ink + (255,), anchor="ma"); y += int(f.size * 1.15) + g
+    S = np.diag([1 / ss, 1 / ss, 1]).astype(np.float64)
+    h, w = img.shape[:2]
+    rgba = cv2.warpPerspective(np.array(layer), H @ S, (w, h), flags=cv2.INTER_AREA)
+    rgba = cv2.GaussianBlur(rgba, (0, 0), blur)
+    a = rgba[..., 3:4].astype(float) / 255 * opacity
+    col = rgba[..., :3][..., ::-1].astype(float)
+    base = img.astype(float)
+    return (base * (1 - a) + (base * col / 255) * a).clip(0, 255).astype(np.uint8)
+
 def flat_label(size, lines, color, pad=(0, 0)):
     """lines: list of (font kind, px, text, gap_after). Returns an RGBA canvas."""
     W, H = size
@@ -154,14 +181,12 @@ def frames(img, crop, outbase, header="THE MUSEUM OF THINGS THAT NEVER HAPPENED"
 SPECS = {
     # papyrus under glass, big printed label strip in perspective (Pexels, Alexey K.)
     "paragraph": dict(
-        photo="papyrus.jpg",
+        photo="papyrus.jpg", kind="plane",
         text_poly=[(0, 1975), (1940, 2150), (1940, 2576), (905, 2576), (0, 2382)], dark=True,
-        size=(1310, 345),
-        band=[("serif-it", 58, "412 words, starting \u201cI\u2019m not mad, I just think\u2026\u201d"),
-              ("sans", 32, "drafted 2:14 a.m.")],
-        lines=[("serif-it", 118, "The 2 a.m. Paragraph", 10),
-               ("serif", 88, "Never sent. Shredded at 9 a.m.", 0)],
-        color=(20, 17, 15), quad=[(330, 1985), (1640, 2175), (1640, 2545), (330, 2305)], opacity=0.96,
+        band=[("serif-it", 58, "\u201cI\u2019m not mad, I just think\u2026\u201d"), ("sans", 32, "412 words, drafted 2:14 a.m.")],
+        plane=[(0, 1792), (1940, 2067), (1940, 2858), (0, 2317)], flat=(1940, 660), anchor=(980, 2265),
+        lines=[("garamond-it", 104, "The 2 a.m. Paragraph", 8),
+               ("garamond", 80, "Never sent. Shredded at 9 a.m.", 0)],
         crop=(266, 700, 1673, 2576)),
     # Troy two-handled cup in a dark case, small dark label card (Pexels, Lokman Sevim)
     "two-theories": dict(
@@ -177,9 +202,9 @@ SPECS = {
     # faience cup on a plinth, no label: white vinyl lettering on the plinth face (Pexels, Nici Gottstein)
     "one-glass": dict(
         photo="faience_cup.jpg", kind="vinyl", size=(1180, 470),
-        lines=[("sans-bold", 54, "Your 2 a.m. Brain", 8),
-               ("serif-it", 128, "The Second Glass, 2026", 20),
-               ("sans-bold", 64, "Found at 9 a.m.: their sister. It was her birthday.", 0)],
+        lines=[("sans-med", 50, "Your 2 a.m. Brain", 10),
+               ("garamond-it", 122, "The Second Glass, 2026", 18),
+               ("sans-med", 58, "Found at 9 a.m.: their sister. It was her birthday.", 0)],
         band=[("serif-it", 58, "Their story, 10:47 p.m.: two wine glasses."), ("sans", 32, "no caption")],
         color=(240, 236, 228), quad=[(330, 2020), (1510, 2020), (1510, 2490), (330, 2490)], opacity=0.88,
         crop=(150, 683, 1570, 2576)),
@@ -187,8 +212,8 @@ SPECS = {
     "talk-tomorrow": dict(
         photo="rotary_phone.jpg", kind="card", quad=[(50, 1545), (735, 1468), (735, 1858), (50, 1962)],
         band=[("serif-it", 58, "\u201cCan we talk tomorrow?\u201d"), ("sans", 32, "sent 11:58 p.m.")],
-        lines=[("serif-it", 80, "Can We Talk Tomorrow?, 2026", 18),
-               ("sans-bold", 46, "Found at 9 a.m.: they wanted to plan Thanksgiving.", 0)],
+        lines=[("garamond-it", 76, "Can We Talk Tomorrow?, 2026", 16),
+               ("garamond-med", 50, "Found at 9 a.m.: they wanted to plan Thanksgiving.", 0)],
         crop=(0, 380, 1350, 2180)),
     # two-slide pair: backlit urn vs. a hallway vase (Pexels, Anna Romanova / didsss)
     "ex-2am": dict(photo="urn_silhouette.jpg", kind="meme", crop=(0, 373, 1652, 2576),
@@ -214,6 +239,11 @@ def build(name, photos, out):
     if kind == "vinyl":
         layer = flat_label(s["size"], s["lines"], s["color"])
         img = warp_onto(img, layer, s["quad"], s["opacity"], blur=0.7, mode="normal")
+        frames(img, s["crop"], os.path.join(out, f"museum_photo_{name}"), band=s.get("band")); return
+    if kind == "plane":
+        img = remove_text(img, s["text_poly"], dark=True, thresh=18, dil=13)
+        img = remove_text(img, s["text_poly"], dark=True, thresh=14, dil=9)
+        img = text_on_plane(img, s["plane"], s["flat"], s["lines"], s["anchor"])
         frames(img, s["crop"], os.path.join(out, f"museum_photo_{name}"), band=s.get("band")); return
     if s.get("clean") == "card": img = clean_card(img, s["text_poly"])
     else: img = remove_text(img, s["text_poly"], dark=s["dark"])
