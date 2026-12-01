@@ -130,49 +130,50 @@ SPECS = {
     "paragraph": dict(
         photo="papyrus.jpg",
         text_poly=[(0, 1975), (1940, 2150), (1940, 2576), (905, 2576), (0, 2382)], dark=True,
-        size=(1500, 330),
-        lines=[("serif-it", 96, "The 2 a.m. Paragraph", 6),
-               ("serif", 70, "Ink on regret. Drafted 2:14 a.m., never sent.", 4),
-               ("serif", 70, "On view until 9 a.m., then shredded.", 0)],
-        color=(30, 26, 24), quad=[(300, 1985), (1700, 2190), (1700, 2520), (300, 2282)], opacity=0.9,
+        size=(1500, 350),
+        band=[("serif-it", 58, "412 words, starting \u201cI\u2019m not mad, I just think\u2026\u201d"),
+              ("sans", 32, "drafted 2:14 a.m.")],
+        lines=[("serif-it", 100, "The 2 a.m. Paragraph", 6),
+               ("serif", 76, "Never sent. Shredded at 9 a.m.", 0)],
+        color=(30, 26, 24), quad=[(300, 1975), (1700, 2180), (1700, 2540), (300, 2295)], opacity=0.9,
         crop=(4, 0, 1936, 2576)),
     # Troy two-handled cup in a dark case, small dark label card (Pexels, Lokman Sevim)
     "two-theories": dict(
         photo="troy_cup.jpg",
         text_poly=[(990, 1870), (1635, 1858), (1680, 2135), (1003, 2148)], dark=False,
         size=(1290, 560),
-        lines=[("sans-bold", 80, "Two-Handled Cup", 4),
-               ("sans", 54, "Your 2 a.m. Brain, 1:12 a.m.", 30),
-               ("sans", 54, "One handle for “they’re asleep,” one for “they’re with someone.”", 30),
-               ("sans", 54, "Both dropped at 9 a.m.", 0)],
+        band=[("serif-it", 58, "\u201cGoodnight\u201d at 11:40. Still online at 1:12."), ("sans", 32, "two theories, one cup")],
+        lines=[("sans-bold", 84, "Two-Handled Cup", 22),
+               ("sans-med", 66, "Left handle: they fell asleep.", 6),
+               ("sans-med", 66, "Right handle: someone else.", 22),
+               ("sans-bold", 66, "Found at 9 a.m.: left handle.", 0)],
         pad=(56, 46), clean="card",
-        color=(236, 230, 222), quad=[(992, 1872), (1634, 1860), (1678, 2134), (1004, 2146)], opacity=0.95,
-        mode="normal", crop=(450, 700, 1717, 2389)),
+        color=(246, 242, 236), quad=[(992, 1872), (1634, 1860), (1678, 2134), (1004, 2146)], opacity=0.95,
+        mode="normal", crop=(560, 820, 1717, 2363)),
     # faience cup on a plinth, no label: white vinyl lettering on the plinth face (Pexels, Nici Gottstein)
     "one-glass": dict(
         photo="faience_cup.jpg", kind="vinyl", size=(1180, 470),
         lines=[("sans-bold", 50, "Your 2 a.m. Brain", 8),
-               ("serif-it", 104, "One Glass of Wine, 2026", 14),
-               ("sans", 46, "Posted to their story at 10:47 p.m., no caption.", 6),
-               ("sans-med", 46, "Found at 9 a.m.: their sister\u2019s birthday.", 0)],
+               ("serif-it", 110, "The Second Glass, 2026", 18),
+               ("sans-med", 54, "Found at 9 a.m.: their sister. It was her birthday.", 0)],
+        band=[("serif-it", 58, "Their story, 10:47 p.m.: two wine glasses."), ("sans", 32, "no caption")],
         color=(240, 236, 228), quad=[(330, 2020), (1510, 2020), (1510, 2490), (330, 2490)], opacity=0.88,
         crop=(0, 287, 1717, 2576)),
     # silver rotary phone on marble: a label card standing in front of it (Pexels, Clement Proust)
     "talk-tomorrow": dict(
         photo="rotary_phone.jpg", kind="card", box=(30, 1420, 760, 1890),
-        lines=[("serif-it", 78, "Can We Talk Tomorrow?, 2026", 12),
-               ("sans-bold", 40, "Your 2 a.m. Brain", 14),
-               ("sans", 40, "Four words, sent 11:58 p.m.", 8),
-               ("sans-med", 40, "They wanted to plan Thanksgiving.", 0)],
+        band=[("serif-it", 58, "\u201cCan we talk tomorrow?\u201d"), ("sans", 32, "sent 11:58 p.m.")],
+        lines=[("serif-it", 82, "Can We Talk Tomorrow?, 2026", 16),
+               ("sans-bold", 46, "Found at 9 a.m.: they wanted to plan Thanksgiving.", 0)],
         crop=(0, 300, 1500, 2300)),
     # two-slide pair: backlit urn vs. a hallway vase (Pexels, Anna Romanova / didsss)
     "ex-2am": dict(photo="urn_silhouette.jpg", kind="meme", crop=(0, 373, 1652, 2576),
-        band=[("serif-it", 64, "The Ex, as remembered at 2 a.m.", )]),
+        band=[("serif-it", 64, "The Ex, as imagined at 2 a.m."), ("sans", 34, "after one \u201chaha\u201d under your partner\u2019s post")]),
     "ex-9am": dict(photo="hallway_vase.jpg", kind="meme", crop=(0, 150, 1714, 2435),
         band=[("serif-it", 64, "The Ex, at 9 a.m."), ("sans", 34, "A normal vase. In a hallway. Next to some pens.")]),
     # conservation lab (Pexels, Daniela Freitas): behind-the-scenes post
     "conservation": dict(photo="conservation_lab.jpg", kind="meme", crop=(0, 0, 1932, 2576),
-        band=[("serif-it", 58, "Conservators carefully remove the subtext from a single \u201ck.\u201d")]),
+        band=[("serif-it", 58, "Conservators spend six weeks removing the subtext from one \u201ck.\u201d")]),
 }
 
 def build(name, photos, out):
@@ -185,16 +186,16 @@ def build(name, photos, out):
         return
     if kind == "card":
         img = standing_card(img, s["box"], s["lines"])
-        frames(img, s["crop"], os.path.join(out, f"museum_photo_{name}")); return
+        frames(img, s["crop"], os.path.join(out, f"museum_photo_{name}"), band=s.get("band")); return
     if kind == "vinyl":
         layer = flat_label(s["size"], s["lines"], s["color"])
         img = warp_onto(img, layer, s["quad"], s["opacity"], blur=0.7, mode="normal")
-        frames(img, s["crop"], os.path.join(out, f"museum_photo_{name}")); return
+        frames(img, s["crop"], os.path.join(out, f"museum_photo_{name}"), band=s.get("band")); return
     if s.get("clean") == "card": img = clean_card(img, s["text_poly"])
     else: img = remove_text(img, s["text_poly"], dark=s["dark"])
     layer = flat_label(s["size"], s["lines"], s["color"], s.get("pad", (0, 0)))
     img = warp_onto(img, layer, s["quad"], s["opacity"], blur=s.get("blur", 0.8), mode=s.get("mode", "multiply"))
-    frames(img, s["crop"], os.path.join(out, f"museum_photo_{name}"))
+    frames(img, s["crop"], os.path.join(out, f"museum_photo_{name}"), band=s.get("band"))
 
 if __name__ == "__main__":
     photos, out = sys.argv[1], sys.argv[2]

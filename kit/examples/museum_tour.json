@@ -4,9 +4,9 @@
   "dur": 17,
   "header": true,
   "cards": [
-    {"t0": 0.4, "t1": 4.6, "title": "The 1:12 a.m. Like, 2026", "medium": "One double-tap on a photo from 2019.", "finding": "Found at 9 a.m.: their thumb slipped."},
-    {"t0": 4.8, "t1": 9.0, "title": "The Typing Bubble, 2026", "medium": "Three dots, appearing and disappearing for six minutes.", "finding": "They were typing “lol same.”"},
-    {"t0": 9.2, "t1": 13.4, "title": "The Breakup, 2026", "medium": "One “okay,” eleven minutes of silence.", "finding": "They were driving."}
+    {"t0": 0.4, "t1": 4.6, "title": "The 1:12 a.m. Like, 2026", "medium": "They liked a stranger\u2019s beach photo from 2019.", "finding": "Found at 9 a.m.: their thumb slipped."},
+    {"t0": 4.8, "t1": 9.0, "title": "The Typing Bubble, 2026", "medium": "Three dots, on and off for six minutes.", "finding": "Found at 9 a.m.: they were typing “lol same.”"},
+    {"t0": 9.2, "t1": 13.4, "title": "The Breakup, 2026", "medium": "Three paragraphs sent. One “okay.” back.", "finding": "Found at 9 a.m.: they were driving."}
   ],
   "outro": {"t0": 13.6, "t1": 17, "text": "On view nightly, 1 a.m. to 9 a.m."}
 }

@@ -75,7 +75,7 @@ def wall_label(d, x, y, w, artist, life, title, year, medium, credit, ink=(28, 2
     return y
 
 EXHIBIT = dict(artist="Your 2 a.m. Brain", life="(b. 1:12 a.m., d. 9:00 a.m.)", title="The Breakup", year="2026",
-               medium="One “okay,” eleven minutes of silence, a very active imagination",
+               medium="Three paragraphs sent. One “okay.” back. Then eleven minutes of nothing.",
                credit="Gift of the overthinker. On view until 9 a.m., when it was discovered they had been driving.")
 
 def chat_art(d, x0, y0, x1, y1, dark=True):
