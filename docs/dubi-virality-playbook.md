@@ -110,8 +110,8 @@ Virality is the acquisition channel; the app is the destination. Three stages, t
 
 **Business dashboard.** profile visits per 1,000 views → link clicks per profile visit → downloads per click → onboarding completion → trial starts → paid → 30-day retention. A post with fewer views and more downloads beats a big post with none.
 
-## 9. App demos (added Dec 1, with the v2.12 clips)
-The full app brief is in Project doc `claude/dubi-app-brief-for-social.md`: every feature, the privacy facts that are safe to say, pricing and free tier, attribution, and a clip-to-format map. The clips are in this repo at `kit/app/` (18 clips plus stills, rendered from the app's own code with fictional demo data: Maya, Jordan, Sam, Riley).
+## 9. App demos (added Dec 1, clips re-rendered for v2.13)
+The full app brief is in Project doc `claude/dubi-app-brief-for-social.md`: every feature, the privacy facts that are safe to say, pricing and free tier, attribution, and a clip-to-format map. The clips are in this repo at `kit/app/` (21 clips plus stills, rendered from the app's own code with fictional demo data: Maya, Jordan, Sam, Riley).
 
 **How a "dubi in 15 seconds" post works.**
 1. Frame 1 is a reach-style hook, never the app ("2:14 a.m. and you're typing the paragraph.").
@@ -128,6 +128,8 @@ The full app brief is in Project doc `claude/dubi-app-brief-for-social.md`: ever
 - sincere → `14_breathe`, `13_good_stuff`, `07_milestone_seven`; the crisis path (`02`–`04`) only sincerely, never as a joke.
 
 **New audience: insecurities about yourself.** The "On my mind" tab now holds worries that aren't about anyone else ("they'll get bored of me", "I'm not interesting enough", "I'm too much"). These reach people who never check a partner's phone. Same method, same voice. Guardrail: anything near body image stays on fear vs. evidence; no weight, food, bodies, before/after or appearance advice.
+
+**The Dubi Method as a format.** "write it down. wait it out. see what was real." Each step has its own clips: step 1 `05_goodnight_seal` / `03_crisis_split`, step 2 `11_urge_timer` / `10_2am_draft_jail` / `14_breathe`, step 3 `06_morning_reveal` / `20_gut_check`. `19_dubi_method` is the overview card. A numbered mini-series ("the dubi method, step 2") fits the series rule in section 1.
 
 **Until launch,** the clips are for planning and drafting only (RUNBOOK rule: no store line, no convert posts until Conor confirms the date).
 
