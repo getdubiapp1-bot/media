@@ -1,0 +1,54 @@
+{
+ "beats": [
+  {
+   "src": "rain_window_traffic_14917259.mp4",
+   "ss": 1,
+   "dur": 2.6,
+   "off": null,
+   "text": "loyalty tests are everywhere right now."
+  },
+  {
+   "src": "city_traffic_night_13071301.mp4",
+   "ss": 8,
+   "dur": 2.4,
+   "off": null,
+   "text": "here's the only one worth running."
+  },
+  {
+   "src": "nightstand_phone_down_7164569.mp4",
+   "ss": 2.8,
+   "dur": 3.0,
+   "off": null,
+   "text": "tonight: write the fear down. put the phone down."
+  },
+  {
+   "src": "phone_dark_on_sheets_12290991.mp4",
+   "ss": 0,
+   "dur": 2.4,
+   "off": null,
+   "text": "don't send anything. don't check anything."
+  },
+  {
+   "src": "morning_sun_curtains_15012593.mp4",
+   "ss": 3,
+   "dur": 2.6,
+   "off": null,
+   "text": "9 a.m.: read it again."
+  },
+  {
+   "src": "morning_coffee_window_14346476.mp4",
+   "ss": 3,
+   "dur": 3.0,
+   "off": null,
+   "text": "still true? ask once. not true? that was the 2 a.m. brain."
+  },
+  {
+   "src": "morning_coffee_window_14346476.mp4",
+   "ss": 6.5,
+   "dur": 2.6,
+   "off": null,
+   "text": "the 9 a.m. test.",
+   "wordmark": true
+  }
+ ]
+}

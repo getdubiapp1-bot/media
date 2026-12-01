@@ -1,0 +1,28 @@
+{
+ "beats": [
+  {
+   "src": "rain_window_city_14869852.mp4",
+   "ss": 6,
+   "dur": 3.4,
+   "off": null,
+   "text": "name something your 2 a.m. brain called a red flag that turned out to be nothing.",
+   "style": "B",
+   "y": 0.28
+  },
+  {
+   "src": "morning_sun_curtains_15012593.mp4",
+   "ss": 1,
+   "dur": 2.8,
+   "off": null,
+   "text": "example: 3 hours, no reply. they were asleep."
+  },
+  {
+   "src": "morning_coffee_window_14346476.mp4",
+   "ss": 1,
+   "dur": 2.8,
+   "off": null,
+   "text": "your turn.",
+   "wordmark": true
+  }
+ ]
+}

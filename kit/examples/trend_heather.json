@@ -1,0 +1,49 @@
+{
+ "beats": [
+  {
+   "src": "night_4am_clock_6943542.mp4",
+   "ss": 9.0,
+   "dur": 1.6,
+   "off": null,
+   "text": "it's december 3rd and the hoodie went to someone else.",
+   "style": "B"
+  },
+  {
+   "src": "night_scroll_photos_6943542.mp4",
+   "ss": 12.0,
+   "dur": 2.2,
+   "off": null,
+   "text": "it's december 3rd and the hoodie went to someone else.",
+   "style": "B"
+  },
+  {
+   "src": "rain_window_city_14869852.mp4",
+   "ss": 2,
+   "dur": 2.4,
+   "off": null,
+   "text": "delulu or valid?"
+  },
+  {
+   "src": "phone_dark_on_sheets_12290991.mp4",
+   "ss": 0,
+   "dur": 2.6,
+   "off": null,
+   "text": "what you know: someone else has the hoodie."
+  },
+  {
+   "src": "rain_window_traffic_14917259.mp4",
+   "ss": 3,
+   "dur": 2.6,
+   "off": null,
+   "text": "what you're filling in: everything else."
+  },
+  {
+   "src": "lamp_off_glasses_15273155.mp4",
+   "ss": 5.5,
+   "dur": 4.5,
+   "off": null,
+   "text": "ask once. then sleep on it.",
+   "wordmark": true
+  }
+ ]
+}
