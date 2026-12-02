@@ -8,3 +8,10 @@
 
 ## Dec 1, 4:25 p.m. (chat session)
 - New Dubi Method (write it down. wait it out. see what was real.) applied to queued posts: Dec 2 intro (slides, reel, caption; store-line slide replaced), Dec 8 method carousel (rebuilt as W1-7-method-v2), Dec 8 working-late B (last beat now "step 1: write it down."). Old line "split it. ask once. sleep on it." is retired; "ask once" and "sleep on it" stay in the lexicon.
+
+## 2026-12-02
+- Queue: Dec 2-9 now full on both platforms. Filled Dec 6 21:30 IG (period sketch rebuilt as footage-A reel, specs/W2-period_A.json), Dec 8 21:30 IG (method carousel as reel), Dec 9 18:45 breaking news #1 ("haha") and Dec 9 21:30 department of overthinking case #001 (renamed playlist), both platforms. Builder: kit/build_w2_formats.py.
+- Next case number: department #002; breaking news #2 goes in a 6:45 slot the week of Dec 14. Dec 10 onward empty: next run fill Dec 10-11 (sketch on Dec 11 21:30 alternates with department).
+- Dec 1 21:30 TikTok photo post shows AWAITING_CONFIRMATION ("Published:7714528611654486047") and isn't in analytics yet. IG reel published (145 views, 5.2s avg watch). If TikTok posts keep stalling at AWAITING_CONFIRMATION, tell Conor (may need confirming in the TikTok app inbox).
+- Nothing at 2x median shares; no sequels. A/B: no footage posts published yet.
+- Trend scout: no Dec 2026 roundups surfaced (only 2025 pages). No trends added; week already has 4.
