@@ -129,7 +129,7 @@ The full app brief is in Project doc `claude/dubi-app-brief-for-social.md`: ever
 
 **New audience: insecurities about yourself.** The "My fears" tab now holds worries that aren't about anyone else ("they'll get bored of me", "I'm not interesting enough", "I'm too much"). These reach people who never check a partner's phone. Same method, same voice. Guardrail: anything near body image stays on fear vs. evidence; no weight, food, bodies, before/after or appearance advice.
 
-**The Dubi Method as a format.** "write it down. wait it out. see what was real." Each step has its own clips: step 1 `05_goodnight_seal` / `03_crisis_split`, step 2 `11_urge_timer` / `10_2am_draft_jail` / `14_breathe`, step 3 `06_morning_reveal` / `20_gut_check`. `19_dubi_method` is the overview card. A numbered mini-series ("the dubi method, step 2") fits the series rule in section 1.
+**The Dubi Method as a format.** "write it down. wait it out. see what was real. see your pattern." Each step has its own clips: step 1 `05_goodnight_seal` / `03_crisis_split`, step 2 `11_urge_timer` / `10_2am_draft_jail` / `14_breathe`, step 3 `06_morning_reveal` / `20_gut_check`, step 4: re-render from the demo record's See Your Pattern insights (clips get re-rendered after TestFlight testing). `19_dubi_method` is the overview card. A numbered mini-series ("the dubi method, step 2") fits the series rule in section 1.
 
 **Until launch,** the clips are for planning and drafting only (RUNBOOK rule: no store line, no convert posts until Conor confirms the date).
 

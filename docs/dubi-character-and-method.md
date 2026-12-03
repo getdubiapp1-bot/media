@@ -4,7 +4,7 @@
 
 **The system in one line:** Dubi is the character. The Dubi method is what Dubi teaches. The app is where you do it every night.
 
-**The method:** write it down. wait it out. see what was real.
+**The method:** write it down. wait it out. see what was real. see your pattern.
 
 ## Open decisions (Conor)
 
@@ -92,16 +92,16 @@ Any mention of abuse, violence, feeling unsafe, self-harm, or a fear that came t
 
 ## Part 2: The Dubi method
 
-**write it down. wait it out. see what was real.** (Conor, Dec 1. Replaces "split it. ask once. sleep on it." In the app and on the store it's "The Dubi Method"; in posts, lowercase.)
+**write it down. wait it out. see what was real. see your pattern.** (Conor, Dec 1; step 4 added Dec 2. Replaces "split it. ask once. sleep on it." In the app and on the store it's "The Dubi Method"; in posts, lowercase.)
 
 | Step | What it means | Dubi's line | Where it lives in the app |
 |---|---|---|---|
 | 1. Write it down | Log the fear, then split what you actually know from the story your brain told you. The story is usually where the spiral lives. | "what do you actually know?" | Log a fear → the split card ("What you actually know" vs. "The story your brain told you") |
-| 2. Wait it out | Don't check, don't send, don't ask again tonight. Seal it till morning. If it matters, ask once, calmly, tomorrow. | "log it. don't do it." / "ask once." / "sleep on it." | Seal it; "Wait it out" on Today: Urge timer, Text draft jail, Breathe; Talk me down |
-| 3. See what was real | Open it in the morning and settle it: it was fine, it came true, or you still don't know. | "it's 9 a.m. let's see." | The morning reveal → Your record, Gut check, patterns |
-| The record | Over weeks, settled fears become your own receipts: how often the 2 a.m. brain was right, including the times it was. | "your own receipts." | Your record, the big number, Gut check, Forecast |
+| 2. Wait it out | Don't check, don't send, don't ask again tonight. Seal it till morning. If it matters, ask once, calmly, tomorrow. | "log it. don't do it." / "ask once." / "sleep on it." | Seal it; "Wait It Out" on Today: Hold the Urge, Lock Up a Text, Just Breathe; Talk Me Down |
+| 3. See what was real | Open it in the morning and settle it: it was fine, it came true, or you still don't know. | "it's 9 a.m. let's see." | The morning reveal → Your Record, Gut Check |
+| 4. See your pattern | What steps 1–3 build over time, not a nightly task: when your fears hit, what sets you off, how often your gut is right when you're sure. Settled fears become your own receipts, including the times it came true. | "your own receipts." / "see your pattern." | Your Record › See Your Pattern (insights), Playbooks, Gut Check, the big number, Forecast |
 
-The app's tour opens with the method (one card, three lines). Social posts can number it: "the dubi method, step 2."
+The app's tour opens with the method (one card, four lines). Social posts can number it: "the dubi method, step 2." Step 4 is the long game, best shown with demo-record insights ("when you were 80%+ sure, it came true 0 of 3 times").
 
 ### Why it works
 
@@ -122,7 +122,7 @@ It's not a lie detector. It won't tell you whether they're cheating or whether t
 
 ### Why the method sells the app
 
-The method is free and complete without the app, on purpose. Teaching it builds trust and gives every post a real takeaway. The app is the easiest way to do step 3 every night, and the record only exists in the app. So method posts end on the app's moment (the seal, the 9 a.m. reveal), not on a pitch.
+The method is free and complete without the app, on purpose. Teaching it builds trust and gives every post a real takeaway. The app is the easiest way to do step 3 every night, and step 4 (the record and its patterns) only exists in the app. So method posts end on the app's moment (the seal, the 9 a.m. reveal), not on a pitch.
 
 ## Part 3: The series
 
@@ -241,7 +241,7 @@ TikTok gets all seven, and Instagram gets five as Reels. All post at 9:30 p.m. E
 
 ### Method posts
 
-- **M0. The whole method in ten seconds.** "write it down. wait it out. see what was real." Then one line per step, ending on the app's seal screen (clip `19_dubi_method` shows the app's own card).
+- **M0. The whole method in ten seconds.** "write it down. wait it out. see what was real. see your pattern." Then one line per step, ending on the app's seal screen (clip `19_dubi_method` shows the app's own card).
 - **M1. Step one: write it down.**
   - On screen: "they're 'working late' again."
   - VO: the dubi method, step one: write it down. what you know: they said they're working late. the story your brain told you: the quotation marks.
