@@ -1,0 +1,241 @@
+[
+ {
+  "id": "W3-sketch-call",
+  "slides": [
+   {
+    "type": "sketch",
+    "time": "11:02 p.m.",
+    "lines": [
+     {
+      "who": "brain",
+      "text": "they said they'd call at 9. it's 11:02."
+     },
+     {
+      "who": "dubi",
+      "text": "noted.",
+      "red": false
+     },
+     {
+      "who": "brain",
+      "text": "so either they're in a ditch or they met someone at a gas station."
+     },
+     {
+      "who": "dubi",
+      "text": "what do you actually know?",
+      "red": false
+     },
+     {
+      "who": "brain",
+      "text": "they said 9. it's 11:02."
+     },
+     {
+      "who": "dubi",
+      "text": "valid. ask once. tomorrow, not at 11:03.",
+      "red": false
+     }
+    ],
+    "show": 1
+   },
+   {
+    "type": "sketch",
+    "time": "11:02 p.m.",
+    "lines": [
+     {
+      "who": "brain",
+      "text": "they said they'd call at 9. it's 11:02."
+     },
+     {
+      "who": "dubi",
+      "text": "noted.",
+      "red": false
+     },
+     {
+      "who": "brain",
+      "text": "so either they're in a ditch or they met someone at a gas station."
+     },
+     {
+      "who": "dubi",
+      "text": "what do you actually know?",
+      "red": false
+     },
+     {
+      "who": "brain",
+      "text": "they said 9. it's 11:02."
+     },
+     {
+      "who": "dubi",
+      "text": "valid. ask once. tomorrow, not at 11:03.",
+      "red": false
+     }
+    ],
+    "show": 2
+   },
+   {
+    "type": "sketch",
+    "time": "11:02 p.m.",
+    "lines": [
+     {
+      "who": "brain",
+      "text": "they said they'd call at 9. it's 11:02."
+     },
+     {
+      "who": "dubi",
+      "text": "noted.",
+      "red": false
+     },
+     {
+      "who": "brain",
+      "text": "so either they're in a ditch or they met someone at a gas station."
+     },
+     {
+      "who": "dubi",
+      "text": "what do you actually know?",
+      "red": false
+     },
+     {
+      "who": "brain",
+      "text": "they said 9. it's 11:02."
+     },
+     {
+      "who": "dubi",
+      "text": "valid. ask once. tomorrow, not at 11:03.",
+      "red": false
+     }
+    ],
+    "show": 3
+   },
+   {
+    "type": "sketch",
+    "time": "11:02 p.m.",
+    "lines": [
+     {
+      "who": "brain",
+      "text": "they said they'd call at 9. it's 11:02."
+     },
+     {
+      "who": "dubi",
+      "text": "noted.",
+      "red": false
+     },
+     {
+      "who": "brain",
+      "text": "so either they're in a ditch or they met someone at a gas station."
+     },
+     {
+      "who": "dubi",
+      "text": "what do you actually know?",
+      "red": false
+     },
+     {
+      "who": "brain",
+      "text": "they said 9. it's 11:02."
+     },
+     {
+      "who": "dubi",
+      "text": "valid. ask once. tomorrow, not at 11:03.",
+      "red": false
+     }
+    ],
+    "show": 4
+   },
+   {
+    "type": "sketch",
+    "time": "11:02 p.m.",
+    "lines": [
+     {
+      "who": "brain",
+      "text": "they said they'd call at 9. it's 11:02."
+     },
+     {
+      "who": "dubi",
+      "text": "noted.",
+      "red": false
+     },
+     {
+      "who": "brain",
+      "text": "so either they're in a ditch or they met someone at a gas station."
+     },
+     {
+      "who": "dubi",
+      "text": "what do you actually know?",
+      "red": false
+     },
+     {
+      "who": "brain",
+      "text": "they said 9. it's 11:02."
+     },
+     {
+      "who": "dubi",
+      "text": "valid. ask once. tomorrow, not at 11:03.",
+      "red": false
+     }
+    ],
+    "show": 5
+   },
+   {
+    "type": "sketch",
+    "time": "11:02 p.m.",
+    "lines": [
+     {
+      "who": "brain",
+      "text": "they said they'd call at 9. it's 11:02."
+     },
+     {
+      "who": "dubi",
+      "text": "noted.",
+      "red": false
+     },
+     {
+      "who": "brain",
+      "text": "so either they're in a ditch or they met someone at a gas station."
+     },
+     {
+      "who": "dubi",
+      "text": "what do you actually know?",
+      "red": false
+     },
+     {
+      "who": "brain",
+      "text": "they said 9. it's 11:02."
+     },
+     {
+      "who": "dubi",
+      "text": "valid. ask once. tomorrow, not at 11:03.",
+      "red": false
+     }
+    ],
+    "show": 6
+   }
+  ]
+ },
+ {
+  "id": "W3-method-step2",
+  "slides": [
+   {
+    "type": "card",
+    "label": "the dubi method, step 2",
+    "voice": "brain",
+    "text": "you already asked. they already answered."
+   },
+   {
+    "type": "card",
+    "voice": "brain",
+    "text": "now it's 1:40 a.m. and you want to ask again."
+   },
+   {
+    "type": "card",
+    "text": "the second ask isn't a question."
+   },
+   {
+    "type": "card",
+    "text": "it's a spiral with punctuation."
+   },
+   {
+    "type": "card",
+    "label": "step 2",
+    "text": "wait it out.",
+    "sub": "the draft can wait till 9 a.m."
+   }
+  ]
+ }
+]
