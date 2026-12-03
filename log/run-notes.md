@@ -15,3 +15,11 @@
 - Dec 1 21:30 TikTok photo post shows AWAITING_CONFIRMATION ("Published:7714528611654486047") and isn't in analytics yet. IG reel published (145 views, 5.2s avg watch). If TikTok posts keep stalling at AWAITING_CONFIRMATION, tell Conor (may need confirming in the TikTok app inbox).
 - Nothing at 2x median shares; no sequels. A/B: no footage posts published yet.
 - Trend scout: no Dec 2026 roundups surfaced (only 2025 pages). No trends added; week already has 4.
+
+## 2026-12-03
+- Queue: Dec 3-9 was already full and verified. Added Dec 10-11 on both platforms: 18:45 laughed-harder delulu or valid (footage-B), 21:30 method step 2 cards, Dec 11 18:45 things i almost sent #1 (footage-A, first episode of the new format), 21:30 sketch ep. 4 the 9 p.m. call (valid). Queue now full through Dec 11.
+- Next: Dec 12 onward empty. Department #002 due in a 21:30 slot (twice a week from Dec 9); breaking news #2 in a 6:45 slot week of Dec 14; office holiday party window opens Dec 11-19. Backlog left: moon sketch, location sketch, method step 3.
+- Numbers: Dec 2 "not a character flaw" IG A reel 1 share / 174 views (5.7 per 1k, 1 save); TikTok B version 193 views, 0 shares. Too early for A/B. No post at 2x median shares; no sequels.
+- Dec 1 21:30 TikTok photo post still AWAITING_CONFIRMATION (one-off so far; Dec 2 and Dec 3 TikTok posts published normally). Watching.
+- Trend scout: still no usable Dec 2026 roundups; week already has 3 trend posts. None added.
+- Frame check fix: clock clip reads 4:22, so on-screen times in both new footage posts set to 4:22 a.m.
