@@ -23,3 +23,8 @@
 - Dec 1 21:30 TikTok photo post still AWAITING_CONFIRMATION (one-off so far; Dec 2 and Dec 3 TikTok posts published normally). Watching.
 - Trend scout: still no usable Dec 2026 roundups; week already has 3 trend posts. None added.
 - Frame check fix: clock clip reads 4:22, so on-screen times in both new footage posts set to 4:22 a.m.
+
+## Dec 3, 4:05 p.m. (chat session, status check)
+- Dec 1 21:30 TikTok photo post still AWAITING_CONFIRMATION after 2 days: flagged to Conor to check the TikTok app inbox/drafts and post or delete it.
+- IG skip rate (first 3 s): intro 70%, delulu-or-valid 57%, not-a-flaw 56%. The brand intro holds worst; scenario hooks hold better. Keep leading with the trigger, not the brand.
+- Dec 3 12:15 "december 3rd" published on both; not in analytics yet.
