@@ -28,3 +28,4 @@
 - Dec 1 21:30 TikTok photo post still AWAITING_CONFIRMATION after 2 days: flagged to Conor to check the TikTok app inbox/drafts and post or delete it.
 - IG skip rate (first 3 s): intro 70%, delulu-or-valid 57%, not-a-flaw 56%. The brand intro holds worst; scenario hooks hold better. Keep leading with the trigger, not the brand.
 - Dec 3 12:15 "december 3rd" published on both; not in analytics yet.
+- Real-phone clip priority (Dec 3, chat): #1 is the seal-at-night → "It was fine" morning loop (feeds launch-morning L4, launch-night L5, "it's 9 a.m. let's see", method step 3; core buyer; shows the record, which is what's unique). #2 is draft jail (best reach, "things i almost sent"). Conor records with demo name Maya / partner Jordan. Conor submits to Apple Dec 4.
