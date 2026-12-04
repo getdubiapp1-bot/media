@@ -29,3 +29,10 @@
 - IG skip rate (first 3 s): intro 70%, delulu-or-valid 57%, not-a-flaw 56%. The brand intro holds worst; scenario hooks hold better. Keep leading with the trigger, not the brand.
 - Dec 3 12:15 "december 3rd" published on both; not in analytics yet.
 - Real-phone clip priority (Dec 3, chat): #1 is the seal-at-night → "It was fine" morning loop (feeds launch-morning L4, launch-night L5, "it's 9 a.m. let's see", method step 3; core buyer; shows the record, which is what's unique). #2 is draft jail (best reach, "things i almost sent"). Conor records with demo name Maya / partner Jordan. Conor submits to Apple Dec 4.
+
+## 2026-12-04
+- Queue: Dec 4-11 was full and verified. Added Dec 12 both platforms: 18:45 office holiday party delulu or valid (footage-B, A/B alternation; holiday window opens Dec 11), 21:30 department of overthinking case #002 ("sure." vs "yes!!", dismissed). New builder: kit/build_dept.py takes a case JSON (specs/W4-dept-002.json). Queue full through Dec 12.
+- Next: department #003 (twice a week, alternate with sketches in 21:30; make #003 or #004 a VALID), breaking news #2 in a 6:45 slot week of Dec 14, method step 3, things i almost sent #2. A/B: next footage post is style A.
+- Numbers: "hi. i'm dubi." TikTok up to 817 views, 22 likes, 0 shares. Sketch ep. 1 (1:12 a.m. like) 295 TikTok views. IG reels all 124-177 views; only share still "not a character flaw" A (5.65/1k). No post at 2x median; no sequels. IG skip rates 55-72%; sketch ep. 1 worst at 72%.
+- Dec 1 21:30 TikTok AWAITING_CONFIRMATION: already flagged to Conor Dec 3; later TikTok posts publish normally.
+- Trend scout: only generic/2025 roundups; week already has 3 trend posts. None added.
