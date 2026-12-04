@@ -1,0 +1,27 @@
+{
+ "num": "002",
+ "opened": "1:07 a.m.",
+ "stamp": "CASE DISMISSED",
+ "rows": [
+  [
+   "SUBJECT",
+   "asked if they're free for dinner friday."
+  ],
+  [
+   "EVIDENCE",
+   "last time: \"yes!!\" this time: \"sure.\""
+  ],
+  [
+   "THEORY",
+   "the exclamation points have left. they're next."
+  ],
+  [
+   "ACTION",
+   "reread \"sure.\" 14 times."
+  ]
+ ],
+ "finding": [
+  "9:02 A.M. FINDING",
+  "they were in a meeting. \"yes!! sorry\" came at 8:58."
+ ]
+}
