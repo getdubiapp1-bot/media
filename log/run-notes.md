@@ -36,3 +36,10 @@
 - Numbers: "hi. i'm dubi." TikTok up to 817 views, 22 likes, 0 shares. Sketch ep. 1 (1:12 a.m. like) 295 TikTok views. IG reels all 124-177 views; only share still "not a character flaw" A (5.65/1k). No post at 2x median; no sequels. IG skip rates 55-72%; sketch ep. 1 worst at 72%.
 - Dec 1 21:30 TikTok AWAITING_CONFIRMATION: already flagged to Conor Dec 3; later TikTok posts publish normally.
 - Trend scout: only generic/2025 roundups; week already has 3 trend posts. None added.
+
+## 2026-12-05
+- Setup: add_repo tool not available this run; existing checkout fetched/pushed to posts fine.
+- Queue: Dec 5-12 was full and verified. Added Dec 13 both platforms: 18:45 method step 3 "can we talk tomorrow?" (footage-A, A/B alternation), 21:30 sketch ep. 5 the location (black cards; backlog). Queue full through Dec 13.
+- Next: Dec 14 onward empty. Next footage is style B. Department #003 (a VALID) in a 21:30 slot, breaking news #2 in a 6:45 slot week of Dec 14, things i almost sent #2. Backlog left: moon sketch (avoid "sam", used in almost-sent #1). A/B readout Dec 15.
+- Numbers: TikTok 14-day shares still 0 except Nov 21 read receipt (1). "hi. i'm dubi." 818 views top of Dec. IG reels 108-177 views; skip 55-72%. No post at 2x median; no sequels. Too early for A/B (footage posts mostly not yet out).
+- Trend scout: only generic roundups; week has 2 trend posts queued (loyalty test, red flag). None added.
