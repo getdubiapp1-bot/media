@@ -1,0 +1,27 @@
+{
+ "num": "003",
+ "opened": "11:48 p.m.",
+ "stamp": "VALID",
+ "rows": [
+  [
+   "SUBJECT",
+   "dinner, 8:15 p.m. their phone stayed face up the whole time."
+  ],
+  [
+   "EVIDENCE",
+   "checked it 9 times. said \"sorry, one sec\" twice."
+  ],
+  [
+   "THEORY",
+   "they're texting someone more interesting than me."
+  ],
+  [
+   "ACTION",
+   "counted. said nothing."
+  ]
+ ],
+ "finding": [
+  "9:02 A.M. FINDING",
+  "nine checks at dinner is real. ask once: \"phones away at dinner?\""
+ ]
+}
