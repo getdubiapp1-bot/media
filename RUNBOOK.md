@@ -32,10 +32,10 @@ Footage posts alternate style **B-hook** (editorial serif first beat, whisper af
 - **First second on Instagram:** the trigger line is on screen at frame 1 over moving footage. No fade-in from black, no title card.
 
 ## New audiences (Conor, Dec 7)
-Same voice, same formats, new triggers. Mix target once the queue absorbs them: about 1 in 4 posts across these three.
+Same voice, same formats, new triggers. Mix target once the queue absorbs them: about 3 posts a week across the two live lanes.
 - **Dating stage ("did they lose interest?"):** before it's a relationship. Triggers: replies went from 5 minutes to 3 hours, the "haha" after a second date, they watched your story but didn't text, no plans for the weekend yet. The app fits as is (fear log, morning check-in). 2 posts a week.
 - **Retroactive jealousy (their past):** the past as a story the 2 a.m. brain replays. 1 post a week, calm and sincere more than comic. Never sexual detail, never the ex's looks or body, never comparing, never "look them up". The app fits (fear log, Feel It Less).
-- **No contact / getting over an ex:** huge reach niche with a daily loop ("day 14. 2:14 a.m. the text is typed."). The better move is Lock Up a Text and Hold the Urge. 1 post a week, reach only, no app pitch until setup works for someone who isn't with the person anymore (app setup currently asks for a current partner; flagged to Conor Dec 7). Never "check if they moved on", never stalking the ex.
+- **No contact / getting over an ex: parked (Dec 7, Conor left it to us).** The app's setup assumes a current partner, so these viewers would hit a setup that doesn't fit, then the paywall. Revisit if the app adds a "we're not together anymore" path. Until then, no posts aimed at this audience.
 
 ## Brand
 - **One line:** Dubi is the app that helps you keep tabs on yourself, not them. Core audience: adults who check a partner's phone, location or following list out of anxiety. Speak to them directly and offer the better move; never teach or reward checking.
