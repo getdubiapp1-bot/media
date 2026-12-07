@@ -56,3 +56,13 @@
 - Week numbers: TikTok top "hi. i'm dubi." 818 / ep.1 302 / ep.2 268; rest 49-227; 0 shares, 0 comments. IG 110-177 views each, 1 share, 2 saves, 0 comments; skip 54-77%.
 - Dec 7 12:44 p.m.: Conor is submitting to Apple today after all (runbook readout updated: launch is close, manual release).
 - Dec 7 (chat): view→download gaps left. Conor at launch: App Store campaign link in IG bio; getdubi.app Download button → App Store. Queued for Conor next: tell the app chat the in-app share text still says "Keeping tabs on myself, not them" (he switched to "keep track of"). Me at launch: TikTok store lines "search dubi on the App Store" only after confirming the search finds Dubi; pin a demo/launch post; real comment replies for "app name?". App Store page already matches the bio (screenshots 1–2: "For the 2 AM spiral." / "And for fewer of them.").
+
+## 2026-12-07 (scheduled run, Monday)
+- Setup: add_repo tool not available; existing checkout on posts worked. Push was briefly rejected (remote ahead), rebased fine.
+- Queue: Dec 7-14 full and verified. Added Dec 15 both platforms: 18:45 things i almost sent #2 (footage-B), 21:30 sketch ep. 6 secret santa "jo" mug (holiday post, gifts window). Queue full through Dec 15.
+- Built but not scheduled: 2026-12/W7-sketch-moon (ep. moon, "moonchild.88", case dismissed), spec specs/W7-cards.json. Use as a later sketch (needs an IG reel: kit/reel.py ... '[7,1,13,5,3,2]' already made).
+- raw.githubusercontent caches a 404 for a few minutes if you curl a path before the push lands; the Dec 15 footage URL uses ?v=2 to bypass.
+- Holiday calendar now asks one holiday post a day Dec 11-Jan 2 (mostly 21:30). Dec 13 and Dec 14 queued posts aren't holiday-themed; from Dec 16 make each day's 21:30 (or 18:45) a holiday case.
+- Numbers: TikTok 14 days still 0 shares, 0 comments; top "hi. i'm dubi." 818, ep. 1 302, ep. 2 268. IG: only share "not a character flaw" A (5.65/1k); ep. 2 best IG hold (53.7% skip, 5.0s avg watch). No post at 2x median; no sequels. A/B: no footage-A/B posts published since Dec 2 pair; readout Dec 15.
+- Trend scout: only generic roundups; none added.
+- Next: Dec 16 onward empty. Next footage is style A (or the Dec 15 A/B winner). Department #004 in a 21:30 slot. Breaking news #3 week of Dec 21.
