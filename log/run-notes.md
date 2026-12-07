@@ -50,3 +50,7 @@
 - Next: Dec 15 onward empty. Next footage post is style B. A/B readout due Dec 15 (most footage posts land Dec 7-13, so data will be thin; read TikTok avg watch + shares/1k). Department #004 later in week of Dec 14 (alternate with sketches in 21:30). Things i almost sent #2. Backlog left: moon sketch (avoid "sam"). Holiday: office party window to Dec 19, ex-in-town Dec 20-24.
 - Numbers: TikTok 14-day shares all 0 (Nov 21 read receipt aged out). IG: only share still "not a character flaw" A (5.65/1k); loyalty trend reel got 1 save, 5.2s avg watch. IG skip 55-76%; Dec 5 21:30 delulu card worst avg watch (2.4s, 74% skip). TikTok Dec 5 photo posts low (16-49 views). No post at 2x median; no sequels.
 - Trend scout: only generic Dec roundups; none added.
+
+## Dec 7, 12:45 p.m. (chat session, weekly review)
+- Conor isn't submitting yet (decided Dec 7); no launch date. Added "Week 1 readout" to RUNBOOK: more 2 a.m. brain vs. dubi (3/week), bench plain text cards 2 weeks, trigger on screen at frame 1, launch ideas stay banked, app clips outdated (theme change).
+- Week numbers: TikTok top "hi. i'm dubi." 818 / ep.1 302 / ep.2 268; rest 49-227; 0 shares, 0 comments. IG 110-177 views each, 1 share, 2 saves, 0 comments; skip 54-77%.
