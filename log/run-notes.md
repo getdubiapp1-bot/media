@@ -54,3 +54,4 @@
 ## Dec 7, 12:45 p.m. (chat session, weekly review)
 - Conor isn't submitting yet (decided Dec 7); no launch date. Added "Week 1 readout" to RUNBOOK: more 2 a.m. brain vs. dubi (3/week), bench plain text cards 2 weeks, trigger on screen at frame 1, launch ideas stay banked, app clips outdated (theme change).
 - Week numbers: TikTok top "hi. i'm dubi." 818 / ep.1 302 / ep.2 268; rest 49-227; 0 shares, 0 comments. IG 110-177 views each, 1 share, 2 saves, 0 comments; skip 54-77%.
+- Dec 7 12:44 p.m.: Conor is submitting to Apple today after all (runbook readout updated: launch is close, manual release).
