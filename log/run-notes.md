@@ -66,3 +66,12 @@
 - Numbers: TikTok 14 days still 0 shares, 0 comments; top "hi. i'm dubi." 818, ep. 1 302, ep. 2 268. IG: only share "not a character flaw" A (5.65/1k); ep. 2 best IG hold (53.7% skip, 5.0s avg watch). No post at 2x median; no sequels. A/B: no footage-A/B posts published since Dec 2 pair; readout Dec 15.
 - Trend scout: only generic roundups; none added.
 - Next: Dec 16 onward empty. Next footage is style A (or the Dec 15 A/B winner). Department #004 in a 21:30 slot. Breaking news #3 week of Dec 21.
+
+## 2026-12-08 (scheduled run)
+- Setup: add_repo/register_repo_root not available; existing checkout fetched posts and pushed fine.
+- Queue: Dec 8-15 full and verified (all four slots daily). Added Dec 16 both platforms: 18:45 "in this town" (footage-A, trend: "In this town..." storytelling, rising on SocialPilot's Dec 1-10 list; silent, no trend sound via API), 21:30 department #004 office party antlers (holiday post, case dismissed). Queue full through Dec 16.
+- Fix on frame check: dept #004 stamp covered the finding; shortened finding and action, rebuilt.
+- Numbers (14 days): TikTok still 0 shares, 0 comments; top "hi. i'm dubi." 818, ep. 2 304, ep. 1 302, red flag trend 266. IG 108-177 views, 1 share total (not a character flaw A), 0 comments; best holds: cancelled-plans footage 53.5% skip / 4.4s, ep. 2 53.7% / 5.0s; ep. 3 typing bubble (cards) 71.4% skip. No post at 2x median; no sequels. No comments to flag.
+- Note: tonight's 21:30 and Dec 10 21:30 are method black cards (queued before the Dec 7 bench); left as is.
+- raw.githubusercontent returned 404 for ~1 min after push; ?v=4 URLs worked.
+- Next: Dec 17 onward empty. Next footage is B (A/B readout Dec 15). 21:30 Dec 17 = sketch (alternates with department; 3 sketches/week). Breaking news #3 week of Dec 21. Dating-stage posts (2/week) and retroactive jealousy (1/week) not yet in queue: add from Dec 17. Holiday post daily (office party to Dec 19, gifts to Dec 23).
