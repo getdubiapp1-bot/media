@@ -1,0 +1,48 @@
+{
+ "beats": [
+  {
+   "src": "phone_dark_on_sheets_12290991.mp4",
+   "ss": 2,
+   "dur": 3.0,
+   "off": null,
+   "text": "you know it's irrational. you still can't stop.",
+   "style": "B"
+  },
+  {
+   "src": "nightstand_phone_down_7164569.mp4",
+   "ss": 0,
+   "dur": 2.8,
+   "off": null,
+   "text": "second date was great. then \u201chaha\u201d at 12:04 a.m."
+  },
+  {
+   "src": "city_window_night_12501318.mp4",
+   "ss": 2,
+   "dur": 2.6,
+   "off": null,
+   "text": "you've read it nine times."
+  },
+  {
+   "src": "rain_window_traffic_14917259.mp4",
+   "ss": 1,
+   "dur": 2.6,
+   "off": null,
+   "text": "that's the alarm, not a fire."
+  },
+  {
+   "src": "lamp_off_glasses_15273155.mp4",
+   "ss": 5,
+   "dur": 3.0,
+   "off": null,
+   "text": "the feeling is real. it's just not evidence."
+  },
+  {
+   "src": "morning_sun_curtains_15012593.mp4",
+   "ss": 1,
+   "dur": 3.0,
+   "off": null,
+   "text": "you don't need to know tonight.",
+   "wordmark": true
+  }
+ ]
+}
