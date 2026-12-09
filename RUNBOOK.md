@@ -31,6 +31,15 @@ Footage posts alternate style **B-hook** (editorial serif first beat, whisper af
 - **Nobody shares or comments yet** (TikTok 0 shares, 0 comments all week; Instagram 1 share). Every delulu or valid must be a true 50/50; sketches need a quotable worst line from the brain.
 - **First second on Instagram:** the trigger line is on screen at frame 1 over moving footage. No fade-in from black, no title card.
 
+## The line (Conor, Dec 8): "you know it's irrational. you still can't stop."
+Conor: "this is IT." It's the truest sentence about who Dubi is for: people with anxious attachment, who feel the fear in their body and can't explain it away. They already know it's irrational. Being told so doesn't help, and it's not what Dubi says. Dubi's answer is "the feeling is real. it's just not evidence."
+- **Use it as a hook and as a series spine,** most of all in the empathetic 30% and on footage posts. At least 2 posts this week built on it; log them so the Dec 15 review can read shares per 1,000 views.
+- **Always attach one specific detail,** in the viewer's own voice: "i know she's just at dinner with her sister. i still can't breathe." / "he texted 'home safe.' i read it 11 times." / "you know it's irrational. you still can't stop." over footage of a phone face-down, lit up, face-down again.
+- **Dubi's lines for these posts:** "that's the alarm, not a fire." "the feeling is real. it's just not evidence." "you don't need to know tonight." (add them to the lexicon).
+- **Never mock it** and never say "irrational" as an accusation; it's recognition in their own words ("i know", "you know"). Never reassure about the partner. Never turn it into a stat.
+- **The app's new "just the feeling" screens are designed but not built.** Use the lines, not screens, until Conor says they've shipped.
+- **Candidate for the bio or a pinned post:** suggest it in the Monday summary; don't change the bio without Conor.
+
 ## New audiences (Conor, Dec 7)
 Same voice, same formats, new triggers. Mix target once the queue absorbs them: about 3 posts a week across the two live lanes.
 - **Dating stage ("did they lose interest?"):** before it's a relationship. Triggers: replies went from 5 minutes to 3 hours, the "haha" after a second date, they watched your story but didn't text, no plans for the weekend yet. The app fits as is (fear log, morning check-in). 2 posts a week.
@@ -38,7 +47,7 @@ Same voice, same formats, new triggers. Mix target once the queue absorbs them: 
 - **No contact / getting over an ex: parked (Dec 7, Conor left it to us).** The app's setup assumes a current partner, so these viewers would hit a setup that doesn't fit, then the paywall. Revisit if the app adds a "we're not together anymore" path. Until then, no posts aimed at this audience.
 
 ## Brand
-- **One line:** Dubi is the app that helps you keep tabs on yourself, not them. Core audience: adults who check a partner's phone, location or following list out of anxiety. Speak to them directly and offer the better move; never teach or reward checking.
+- **One line:** Dubi is the app that helps you keep track of yourself, not them. Core audience: adults with anxious attachment, often people who check a partner's phone, location or following list out of anxiety. Their fears are felt in the body and are often irrational, not reasoned (see "The line" above). Speak to them directly and offer the better move; never teach or reward checking.
 - **Tone:** dry, warm, specific. Roughly 60% funny (sketches, delulu or valid), 30% empathetic, 10% blunt honesty. Funny about the 2 a.m. brain, never about the person.
 - **Profile (Conor, Dec 7):** name "Dubi | Jealousy & Overthinking"; bio "for the 2 a.m. spiral, and for fewer of them." on both apps (replaces "the friend who takes your phone away at 2 a.m."). Pinned: "hi. i'm dubi" intro and "not a character flaw".
 - **Dubi (the character):** calm, deadpan friend who takes your phone away at 2 a.m. Lowercase, short lines, no emoji. Lexicon: "noted." "what do you actually know?" "ask once." "sleep on it." "log it. don't do it." (always red on cards) "it's 9 a.m. let's see." "case dismissed." "valid."
