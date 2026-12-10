@@ -83,3 +83,11 @@
 - Numbers (14 days): TikTok still 0 shares, 0 comments; top "hi. i'm dubi." 820, ep. 2 304, ep. 1 302, red flag trend 266, ep. 3 221. Dec 8-9 method posts weak (TikTok 97-123; IG 20-25 views, 64-79% skip). IG 1 share total (not a character flaw A). No post at 2x median; no sequels. No comments to flag.
 - Trend scout: only generic Dec roundups; week has 1 trend post (Dec 16). None added.
 - Next: Dec 18 onward empty. Next footage is A (A/B readout Dec 15). Need one more The Line post this week (e.g. "he texted 'home safe.' i read it 11 times."), 2nd dating-stage post, 1 retroactive jealousy post. 21:30 Dec 18 = department #005 (gifts window Dec 15-23). Breaking news #3 week of Dec 21. Built-but-unscheduled: W7-sketch-moon.
+
+## 2026-12-10 (scheduled run)
+- Setup: add_repo/register_repo_root not available; existing checkout fetched posts and pushed fine.
+- Queue: Dec 10-17 full and verified (all four slots daily, all PENDING). Added Dec 18 both platforms: 18:45 The Line #2 "he texted “home safe” at 11:52. i've read it 11 times." (footage-A, ends "that's the alarm, not a fire." / "sleep on it."), 21:30 department #005 "nothing really" for christmas (gifts window, case dismissed, finding "you find out dec. 25. not tonight."). Queue full through Dec 18.
+- Frame check fix: dept #005 stamp covered the finding again; shortened subject/theory/finding. Rule of thumb: keep dept rows to ~2 lines each.
+- Numbers (14 days): TikTok still 0 shares, 0 comments; top "hi. i'm dubi." 820, ep. 2 304, ep. 1 302, red flag 266, method cards (Dec 9) 265 views/20 likes, breaking #1 haha 224. Dept #001 TikTok 118. IG: breaking #1 haha best hold yet (45.9% skip, 82 views); dept #001 70.7% skip. IG 1 share total (not a character flaw A). No post at 2x median (median 0); no sequels. No comments to flag. TikTok full-watch/avg-watch still null from Metricool.
+- Trend scout: only generic Dec roundups; none added (Dec 16 trend in queue).
+- Next: Dec 19 onward empty. Next footage is B (or the Dec 15 A/B winner). 21:30 Dec 19 = sketch (moon is built: W7-sketch-moon; or a holiday sketch, office party window ends Dec 19). 2nd dating-stage post and 1 retroactive jealousy post still owed this week. Breaking news #3 week of Dec 21 (6:45). Home for the holidays window Dec 20-24.
