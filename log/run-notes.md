@@ -91,3 +91,11 @@
 - Numbers (14 days): TikTok still 0 shares, 0 comments; top "hi. i'm dubi." 820, ep. 2 304, ep. 1 302, red flag 266, method cards (Dec 9) 265 views/20 likes, breaking #1 haha 224. Dept #001 TikTok 118. IG: breaking #1 haha best hold yet (45.9% skip, 82 views); dept #001 70.7% skip. IG 1 share total (not a character flaw A). No post at 2x median (median 0); no sequels. No comments to flag. TikTok full-watch/avg-watch still null from Metricool.
 - Trend scout: only generic Dec roundups; none added (Dec 16 trend in queue).
 - Next: Dec 19 onward empty. Next footage is B (or the Dec 15 A/B winner). 21:30 Dec 19 = sketch (moon is built: W7-sketch-moon; or a holiday sketch, office party window ends Dec 19). 2nd dating-stage post and 1 retroactive jealousy post still owed this week. Breaking news #3 week of Dec 21 (6:45). Home for the holidays window Dec 20-24.
+
+## 2026-12-11 (scheduled run)
+- Setup: add_repo/register_repo_root not available; existing checkout (was on main) fetched posts, checked out posts, pushed fine.
+- Queue: Dec 11-18 full and verified (all four slots daily, all PENDING). Added Dec 19 both platforms: 18:45 retroactive jealousy "their ex loved this christmas song. in the car. four seconds." (footage-B; the line variant "you know it's the past. you still can't stop."; holiday post), 21:30 sketch ep. 8 the moon (built Dec 7, W7-sketch-moon). Queue full through Dec 19.
+- Frame check: avoided clips with readable clock times (nightstand_phone_down ~12:0x, phone_dark_on_sheets 6:24) since script says 1:40 a.m.
+- Numbers (14 days): TikTok still 0 shares, 0 comments; top "hi. i'm dubi." 820, ep. 2 304, ep. 1 302, breaking #1 haha 281 (up), method cards 269, red flag 266, dept #1 250 (up from 118). Dec 10 laughed harder (footage-B) only 19 TikTok / 25 IG so far. IG: method step 2 cards 124 views, 57.7% skip; breaking #1 still best hold (47.5%). IG 1 share total. No post at 2x median; no sequels. No comments to flag.
+- Trend scout: only generic Dec roundups; Dec 16 trend in queue. None added.
+- Next: Dec 20 onward empty. Next footage is A (or Dec 15 A/B winner). 2nd dating-stage post still owed this week. 21:30 Dec 20 = department #006 (home for the holidays window Dec 20-24: ex in town / short texts at their family's). Breaking news #3 week of Dec 21 (6:45). Backlog sketches now used up; write new ones.
