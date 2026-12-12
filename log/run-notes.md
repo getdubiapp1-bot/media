@@ -104,3 +104,10 @@
 - TikTok Dec 2–11: still 0 shares, 0 comments across ~20 posts. Steady winners: 2 a.m. brain vs. dubi (ep. 1–4: 221–304), breaking news #1 (281; best IG hold 47.5%). Swingy: footage delulu or valid (42–227). IG 30–150 views.
 - Share fix to try: sketches where the friend who talks you down is a character (the person viewers would send it to). No "send this to…" asks (engagement bait).
 - Still waiting on Conor: music tracks (videos are silent), trend-posting yes/no, holiday Pexels clips, Apple status. App moved to Black by default in v2.29 (Dec 10).
+
+## 2026-12-12 (scheduled run)
+- Setup: add_repo/register_repo_root not available; existing checkout (was on main) fetched posts, checked out posts, pushed fine.
+- Queue: Dec 12-19 full and verified (all four slots daily, all PENDING). Added Dec 20 both platforms: 18:45 dating stage "after date #3 they replied in 5 minutes. today 3 hours and 12 minutes." (footage-A; ends "you don't need to know tonight."), 21:30 department #006 short texts at their parents' (home for the holidays window, dismissed, finding "one phone charger. eleven cousins."). Queue full through Dec 20.
+- Numbers (14 days): TikTok still 0 shares, 0 comments; sketch ep. 4 (9 p.m. call, valid) 303, in line with ep. 1-3 (221-304); things i almost sent #1 123; laughed harder 42. IG: things i almost sent #1 best skip of the week (52.8%), ep. 4 5.9s avg watch (best yet), method step 2 cards 58.5%. IG 1 share total. No post at 2x median; no sequels. No comments to flag.
+- Trend scout: only generic Dec roundups (SocialPilot, mean.ceo); none added.
+- Next: Dec 21 onward empty. Dec 15: A/B readout (TikTok avg watch still null, so use shares/1k + views + IG skip/avg watch) for the Monday summary. Department #007 should be a VALID (last three dismissed). Breaking news #3 week of Dec 21 (6:45). Sketches 3/week: write new ones (backlog used up); try the friend-who-talks-you-down as a character (Dec 12 chat note). Home for the holidays Dec 20-24 (ex in town), Christmas apart Dec 24-26.
