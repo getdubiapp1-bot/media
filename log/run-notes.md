@@ -99,3 +99,8 @@
 - Numbers (14 days): TikTok still 0 shares, 0 comments; top "hi. i'm dubi." 820, ep. 2 304, ep. 1 302, breaking #1 haha 281 (up), method cards 269, red flag 266, dept #1 250 (up from 118). Dec 10 laughed harder (footage-B) only 19 TikTok / 25 IG so far. IG: method step 2 cards 124 views, 57.7% skip; breaking #1 still best hold (47.5%). IG 1 share total. No post at 2x median; no sequels. No comments to flag.
 - Trend scout: only generic Dec roundups; Dec 16 trend in queue. None added.
 - Next: Dec 20 onward empty. Next footage is A (or Dec 15 A/B winner). 2nd dating-stage post still owed this week. 21:30 Dec 20 = department #006 (home for the holidays window Dec 20-24: ex in town / short texts at their family's). Breaking news #3 week of Dec 21 (6:45). Backlog sketches now used up; write new ones.
+
+## Dec 12, 2:10 p.m. (chat session, status check)
+- TikTok Dec 2–11: still 0 shares, 0 comments across ~20 posts. Steady winners: 2 a.m. brain vs. dubi (ep. 1–4: 221–304), breaking news #1 (281; best IG hold 47.5%). Swingy: footage delulu or valid (42–227). IG 30–150 views.
+- Share fix to try: sketches where the friend who talks you down is a character (the person viewers would send it to). No "send this to…" asks (engagement bait).
+- Still waiting on Conor: music tracks (videos are silent), trend-posting yes/no, holiday Pexels clips, Apple status. App moved to Black by default in v2.29 (Dec 10).
