@@ -37,8 +37,17 @@ Conor: "this is IT." It's the truest sentence about who Dubi is for: people with
 - **Always attach one specific detail,** in the viewer's own voice: "i know she's just at dinner with her sister. i still can't breathe." / "he texted 'home safe.' i read it 11 times." / "you know it's irrational. you still can't stop." over footage of a phone face-down, lit up, face-down again.
 - **Dubi's lines for these posts:** "that's the alarm, not a fire." "the feeling is real. it's just not evidence." "you don't need to know tonight." (add them to the lexicon).
 - **Never mock it** and never say "irrational" as an accusation; it's recognition in their own words ("i know", "you know"). Never reassure about the partner. Never turn it into a stat.
-- **The app's new "just the feeling" screens are designed but not built.** Use the lines, not screens, until Conor says they've shipped.
+- **The "just the feeling" screens are built (v2.28, TestFlight Dec 10) but not in the App Store yet.** Use the lines, not screens, until Conor says the update is live.
 - **Candidate for the bio or a pinned post:** suggest it in the Monday summary; don't change the bio without Conor.
+
+## Trust issues: the umbrella term (Conor, Dec 12)
+Conor: "trust issues" is the catch-all for what this person is living with and who they are. It's their own word for it ("me and my trust issues"), it covers jealousy, checking, overthinking and the irrational 2 a.m. fear, and it's how people search. From Dec 12 it's Dubi's front door: the app opens on "Trust issues?", and the next App Store name is "Dubi: Trust Issues & Jealousy".
+- **Use it often, in the viewer's voice:** "trust issues at 2 a.m." / "me pretending my trust issues are under control" / "trust issues: why did he say 'see you later' and not 'see you tonight'". Pair it with the line: "trust issues. you know it's irrational. you still can't stop."
+- **A series:** "trust issues, a series" (one specific moment per post, numbered), at least 2 posts a week from Dec 15. Log them for the review (shares per 1,000 views).
+- **Hashtag:** #trustissues on every post in this lane (with the usual 2–3 others).
+- **Dubi's lines:** "trust issues are a feeling, not a verdict." "trust issues get quieter every time you wait." "you can have trust issues and still trust yourself."
+- **Guardrails:** the trust issues are a feeling the viewer has, never proof about the partner, never a diagnosis, never a joke at the viewer's expense. Never "insecure" or "irrational" as a label. Never suggest the partner is or isn't trustworthy.
+- **Bio candidate:** "trust issues? keep track of yourself, not them." Suggest it in the Monday summary; Conor changes the bio himself.
 
 ## New audiences (Conor, Dec 7)
 Same voice, same formats, new triggers. Mix target once the queue absorbs them: about 3 posts a week across the two live lanes.
