@@ -111,3 +111,11 @@
 - Numbers (14 days): TikTok still 0 shares, 0 comments; sketch ep. 4 (9 p.m. call, valid) 303, in line with ep. 1-3 (221-304); things i almost sent #1 123; laughed harder 42. IG: things i almost sent #1 best skip of the week (52.8%), ep. 4 5.9s avg watch (best yet), method step 2 cards 58.5%. IG 1 share total. No post at 2x median; no sequels. No comments to flag.
 - Trend scout: only generic Dec roundups (SocialPilot, mean.ceo); none added.
 - Next: Dec 21 onward empty. Dec 15: A/B readout (TikTok avg watch still null, so use shares/1k + views + IG skip/avg watch) for the Monday summary. Department #007 should be a VALID (last three dismissed). Breaking news #3 week of Dec 21 (6:45). Sketches 3/week: write new ones (backlog used up); try the friend-who-talks-you-down as a character (Dec 12 chat note). Home for the holidays Dec 20-24 (ex in town), Christmas apart Dec 24-26.
+
+## 2026-12-13 (scheduled run)
+- Setup: add_repo/register_repo_root not available; existing checkout (was on main) fetched posts, checked out posts, pushed fine.
+- Queue: Dec 13-20 full and verified (all four slots daily, all PENDING). Added Dec 21 both platforms: 18:45 breaking news #3 "their ex is home for the holidays too" (home-for-the-holidays window, #trustissues, update "my aunt made me wrap 30 presents. send tape."), 21:30 sketch ep. 9 not in their family christmas photo (VALID: "next year, maybe." in october; "valid. ask once. in daylight."; worst line "i am a rumor in that house."). Queue full through Dec 21.
+- Frame check fix: clock in night_4am_clock reads 4:22, so breaking beat 3 time set to 4:22 a.m. (was 1:15).
+- Numbers (14 days): TikTok still 0 shares, 0 comments; dept #2 (sure. vs yes!!) 298 / 15 likes, sketch ep. 4 314, breaking #1 281, office party delulu 142. IG: office party delulu best skip yet (45.0%, 6.2s avg watch), dept #2 6.6s avg watch (best) but 84 views; IG 1 share total. No post at 2x median; no sequels. No comments to flag.
+- Trend scout: only generic Dec roundups (SocialPilot, virlo, mean.ceo); none added.
+- Next: Dec 22 onward empty. Dec 15 (Mon): A/B readout + Monday summary; trust issues series starts (2/week, numbered "trust issues, a series"). Department #007 should be a VALID. Gifts window to Dec 23, home for holidays Dec 20-24, Christmas apart Dec 24-26.
