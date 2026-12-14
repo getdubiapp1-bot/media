@@ -119,3 +119,8 @@
 - Numbers (14 days): TikTok still 0 shares, 0 comments; dept #2 (sure. vs yes!!) 298 / 15 likes, sketch ep. 4 314, breaking #1 281, office party delulu 142. IG: office party delulu best skip yet (45.0%, 6.2s avg watch), dept #2 6.6s avg watch (best) but 84 views; IG 1 share total. No post at 2x median; no sequels. No comments to flag.
 - Trend scout: only generic Dec roundups (SocialPilot, virlo, mean.ceo); none added.
 - Next: Dec 22 onward empty. Dec 15 (Mon): A/B readout + Monday summary; trust issues series starts (2/week, numbered "trust issues, a series"). Department #007 should be a VALID. Gifts window to Dec 23, home for holidays Dec 20-24, Christmas apart Dec 24-26.
+
+## Dec 14, 12:20 p.m. (chat session, TikTok Studio review)
+- Conor sent a TikTok Studio screen recording. November test posts (1,018–1,729 views on the top four) beat December posts (42–304, intro 820). Winners: native Notes / iMessage / plain-card posts with a specific partner moment. Runbook: "TikTok reset" section; text-card bench lifted; footage and department off TikTok; from Dec 16 one native post a day at 18:45.
+- A Community Guidelines violation shows on the last November post (newest of the Nov batch). Conor asked to check the reason and Account status.
+- TikTok profile: 6 followers, 234 likes; name and bio updated.
