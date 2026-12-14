@@ -86,7 +86,7 @@ Narcissistic abuse signs (340K), "how to text a guy to make him obsessed" (103K)
 1. **Every TikTok caption opens with a topic phrase, said naturally**, and slide 1 / frame 1 carries the same words. Examples: "jealous of his female best friend?", "normal jealousy or too much?", "retroactive jealousy at 2 a.m.", "overthinking jealousy", "easily jealous".
 2. **Hashtags (3–5):** #jealousy #jealous plus one specific tag (#retroactivejealousy, #overthinking, #relationships, #jealousgirl / #possessive when they fit). No hashtag stuffing.
 3. **Formats stay native** (Notes list, text thread, plain delulu-or-valid card, 2 a.m. brain vs. dubi). The search map picks the topic; the TikTok reset picks the look.
-4. **Rotation:** about half of TikTok posts target a topic from section 2 each week, mixing core, trigger, retroactive and texting topics. Retroactive jealousy moves up to 2 posts a week.
+4. **Rotation:** about half of TikTok posts target a topic from section 2 each week, mixing core, trigger, retroactive and texting topics. Retroactive jealousy: 3 posts a week (section 10).
 5. **Guardrails hold:** no checking techniques, no partner or gender blame, no verdicts against the partner, no sexual detail about anyone's past. Narrator is a woman about 2 posts in 3 (section 8).
 
 ## 5. First 12 post ideas
@@ -138,7 +138,7 @@ What it tells us:
 | how to heal retroactive jealousy in men | 74.7K, +89.6% | n/a | **57%** / 14% | 18–24 29%, 35+ 29% | **100% US** | **Yes: women whose boyfriend has it** |
 
 What it tells us:
-- **English relationship topics are mostly American** (60–74% US over 30 days), so the Global numbers are a fair stand-in for the US.
+- **Check the country on every big topic.** Specific English phrases are mostly American (60–100% US), but the 1M+ umbrella topics are mostly Asia or Latin America. Global numbers are only a fair stand-in for the US on specific English phrases.
 - **The searcher is usually a woman, 18–24.** Women outnumber men about 3 to 1 on jealousy topics. Default narrator: a woman worried about "him", about 2 posts in 3. Guy-POV posts take the rest, mostly retroactive jealousy and overthinking.
 - **Some searchers are 16–17** (7–20% on some topics). Our posts stay adult: partners, apartments, work, exes, nights out. No school settings, no teen slang.
 - **TikTok's own read on "when i overthink everything":** viewers want relatable content about constant overthinking and spirals, and the top posts show a relatable spiral and then a calm fix, so viewers feel seen. That is our 2 a.m. brain vs. dubi format. Its AI outline: open with a bold relatable line, show when it hits, then the fix. Suggested angles: "relatable moments of mental looping", "signs your brain won't slow down", "POV your thoughts never clock out". #overthinking has 2.37M posts.
