@@ -55,6 +55,9 @@ Same voice, same formats, new triggers. Mix target once the queue absorbs them: 
 - **Retroactive jealousy (their past):** the past as a story the 2 a.m. brain replays. 1 post a week, calm and sincere more than comic. Never sexual detail, never the ex's looks or body, never comparing, never "look them up". The app fits (fear log, Feel It Less).
 - **No contact / getting over an ex: parked (Dec 7, Conor left it to us).** The app's setup assumes a current partner, so these viewers would hit a setup that doesn't fit, then the paywall. Revisit if the app adds a "we're not together anymore" path. Until then, no posts aimed at this audience.
 
+## Platform priority (Conor, Dec 14): TikTok first
+TikTok's median post gets about 1.6x Instagram's views (Dec 2–11: 193 vs. 117; best 820 vs. 177). New formats, tests, trend posts and Conor's hand-posted trend sounds go to TikTok first, and TikTok photo carousels (our best performers) get priority. Instagram keeps getting the same posts automatically: it costs nothing extra and holds the only tappable App Store link (TikTok blocks App Store links). Don't build Instagram-only content.
+
 ## Brand
 - **One line:** Dubi is the app that helps you keep track of yourself, not them. Core audience: adults with anxious attachment, often people who check a partner's phone, location or following list out of anxiety. Their fears are felt in the body and are often irrational, not reasoned (see "The line" above). Speak to them directly and offer the better move; never teach or reward checking.
 - **Tone:** dry, warm, specific. Roughly 60% funny (sketches, delulu or valid), 30% empathetic, 10% blunt honesty. Funny about the 2 a.m. brain, never about the person.
