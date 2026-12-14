@@ -125,3 +125,4 @@
 - A Community Guidelines violation shows on the last November post (newest of the Nov batch). Conor asked to check the reason and Account status.
 - TikTok profile: 6 followers, 234 likes; name and bio updated.
 - Correction: the removed post is the Dec 1 delulu-or-valid carousel ("She stopped saying 'love you' at the end of calls."), not a November post. TikTok gave no specific rule. Conor to appeal and check Account status.
+- Dec 14 1:00 p.m.: Conor appealed the Dec 1 removal. Waiting on TikTok's answer and his Account status screenshot.
