@@ -8,7 +8,10 @@ Read `docs/dubi-tiktok-search-map.md` in full before writing any TikTok post. Co
 - Retroactive jealousy: 2 posts a week. Use the specific triggers (partner friendships, their male/female friend, partner's looks, exes, social media) for delulu-or-valid cards.
 - Never post a section 3 topic.
 - Log each search-map post in `log/search-posts.csv` (date, platform, title, topic). In the Monday summary, compare its median TikTok views with the rest.
-The data is TikTok's Global view (Conor can't select the US in the tool). When he sends new Creator Search Insights screenshots, add them to the map.
+- Who's searching (map section 8): mostly women 18–24, and 60–74% American on English relationship topics. The narrator is a woman about 2 posts in 3 (replaces strict he/she alternation). Guy-POV posts go mostly to retroactive jealousy and overthinking ("as a guy", "in men"). Adult settings only, since some searchers are 16–17.
+- Use the exact phrases Americans type (map section 7): jealousy issues, jealousy in relationship, jealousy and insecurity, jealousy vent, overthinking in a relationship, overthinking everything, retroactive jealousy as a guy.
+- 2 a.m. brain vs. dubi captions open with "when i overthink everything" or "overthinking in a relationship" (291K, +1,000%; TikTok's AI says top posts show the spiral and then a calm fix). The 2-slide test uses "outside vs inside" (slide 1 what I said, slide 2 what my brain did). Text threads get extra slots: they get saved.
+When Conor sends new Creator Search Insights screenshots, add them to the map.
 
 ## Setup each run
 1. Attach and clone this repo: `add_repo` getdubiapp1-bot/media with push access, then `git clone --depth 1 -b posts https://github.com/getdubiapp1-bot/media`. Work on the `posts` branch. Set `git config user.name getdubiapp1-bot` and `user.email getdubiapp1-bot@users.noreply.github.com`.
@@ -65,7 +68,7 @@ Same voice, same formats, new triggers. Mix target once the queue absorbs them: 
 
 ## TikTok reset (Dec 14, from TikTok Studio)
 The Nov 13–22 test posts beat every December post except the intro, by 3–8x: "evidence (do not delete)" Notes list 1,729 views; "He took his phone to the bathroom." delulu-or-valid card 1,492 (49.6% watched full, 36 likes, 1 share); "Read 11:42 PM. No reply." text thread 1,139; "My partner's ex watched my story." card 1,018 (52.8% watched full). December: intro 820, everything else 42–304. About 99.5% of views come from For You.
-What the winners share: they look like a real person's phone (Notes list, iMessage thread, plain black card with one line), and the first line is one specific, slightly spicy thing a partner did. Pronouns he/she, alternating; never blame, never a verdict against the partner.
+What the winners share: they look like a real person's phone (Notes list, iMessage thread, plain black card with one line), and the first line is one specific, slightly spicy thing a partner did. Narrator is a woman about 2 posts in 3 (search map section 8); never blame, never a verdict against the partner.
 **From Dec 16, TikTok core mix (built with kit/render.py, kinds statement / notes / chat):** 1 native post a day at 18:45 (rotate: delulu-or-valid card with a specific partner moment, Notes list, text thread), plus 2 a.m. brain vs. dubi 3x a week at 21:30. Department of overthinking, footage delulu-or-valid, method/teaching cards and museum are off TikTok for now (department may run on Instagram only). When a queued Dec 16–19 TikTok 18:45 post is footage or department, replace it with a native post (same caption rules). Instagram gets the same posts.
 **One post was removed for a Community Guidelines violation:** the Dec 1 delulu-or-valid carousel "She stopped saying \"love you\" at the end of calls." (no specific rule given). Appealed Dec 14; Account status shows no outstanding issues (account not restricted). Until we know the rule, avoid anything that could read as monitoring or harassment instructions.
 

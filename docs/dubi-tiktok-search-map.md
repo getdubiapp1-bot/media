@@ -7,7 +7,7 @@ From Conor's screen recording of TikTok's Creator Search Insights (topic pages f
 ## 1. The headline
 - **Jealousy is badly under-served.** "jealousy feelings and reactions" shows 1.12M search popularity with only **397 creators** posting about it. For comparison, "its time to choose myself" shows 162K with 5.55K creators. Per creator, jealousy demand is roughly 100x higher.
 - **Retroactive jealousy is big:** "retroactive jealousy and regret feelings" 956K (+64%). It's a full lane, not a niche.
-- **Viewers skew young:** majority demographic on both topic pages is 18–24 (gender not shown, Global).
+- **Viewers skew young:** majority demographic on every topic page is 18–24, mostly women (section 8).
 - **People type plain, misspelled words:** "Possesive" 158K (+1,000%+), "Im jelous" 70K, "jealousgirl" 109K, "#jealous" 71K, "easily jealous" 291K.
 
 ## 2. Topics that fit Dubi (by search popularity)
@@ -85,7 +85,7 @@ Narcissistic abuse signs (340K), "how to text a guy to make him obsessed" (103K)
 2. **Hashtags (3–5):** #jealousy #jealous plus one specific tag (#retroactivejealousy, #overthinking, #relationships, #jealousgirl / #possessive when they fit). No hashtag stuffing.
 3. **Formats stay native** (Notes list, text thread, plain delulu-or-valid card, 2 a.m. brain vs. dubi). The search map picks the topic; the TikTok reset picks the look.
 4. **Rotation:** about half of TikTok posts target a topic from section 2 each week, mixing core, trigger, retroactive and texting topics. Retroactive jealousy moves up to 2 posts a week.
-5. **Guardrails hold:** no checking techniques, no partner or gender blame, no verdicts against the partner, no sexual detail about anyone's past, alternate he/she.
+5. **Guardrails hold:** no checking techniques, no partner or gender blame, no verdicts against the partner, no sexual detail about anyone's past. Narrator is a woman about 2 posts in 3 (section 8).
 
 ## 5. First 12 post ideas
 1. Trigger card: "Her best friend is a guy. They have a group chat without me." (partner friendships)
@@ -102,8 +102,44 @@ Narcissistic abuse signs (340K), "how to text a guy to make him obsessed" (103K)
 12. Card: "She took a guy friend to the concert I couldn't go to." (romantic jealousy over male friend)
 
 ## 6. Still to pull (Conor)
-- **The US can't be selected.** Conor's region list only offers some Asian countries (TikTok says the tool is only in select regions), so this map is Global. For a US read, use TikTok's own search bar: its autocomplete for "jealous", "jealousy", "retroactive jealousy" and "overthinking" is local to his account.
-- Same topics with **Last 30 days**.
+- The region filter only offers some Asian countries, but each topic's **Viewer insights → View all** shows the country split (see section 8), so no US filter is needed.
+- Same topics with **Last 30 days** (the date menu also offers 60 days, 6 months and Custom).
 - Topic pages for "retroactive jealousy and regret feelings", "jealousy over partner friendships", "normal feelings of jealousy" and "overthinking jealousy": creator count, "What viewers are searching", related angles, related videos.
 - Seed searches inside the tool: "overthinking", "insecure", "trust issues", "relationship anxiety", "situationship".
 - "Searches by followers" unlocks at 1,000 followers.
+
+## 7. What Americans type (TikTok search bar autocomplete, Conor's phone, Dec 14)
+- **"jealous"** → jealousy, jealous, **jealous boyfriend**, jealousy jealousy (the song), **jealous girlfriend**, jealous women behavior (skip: gender war), jealous content, jealous people, jealous friends, **jealousy issues**
+- **"jealousy"** → jealousy jealousy, **jealousy in relationship**, **jealousy trend** (a live trend; Conor to check), **jealousy and insecurity**, jealousy issues, **jealousy vent**, jealousy in men, jealousy is a disease, jealousy song
+- **"retroactive jealousy"** → **in men**, **how to stop**, ocd (skip: clinical label), in women, song, **as a guy**, sxual (skip), **vent**, meaning
+- **"overthinking"** → overthinking men, overthinking women, **overthinking in a relationship**, overthinking tiktoks, overthinker, overthinking and anxiety, **overthinking everything**, **overthinking relationship**
+
+What it tells us:
+- **"vent" shows up twice.** People want to say the ugly thought out loud. Notes-app vents and texts-to-myself fit this exactly.
+- **"how to stop" retroactive jealousy** is help-seeking. Answer it personally ("what actually helped me"), never as a lesson. Teaching cards lost on our account.
+- **Retroactive jealousy and overthinking pull men** ("in men", "as a guy", "overthinking men"). Guy-POV posts go here.
+- **"jealous boyfriend" / "jealous girlfriend"** only from the jealous person's own POV ("pov: you're the jealous girlfriend and…"). Never pointed at a partner.
+- **Exact caption openers to use:** jealousy issues, jealousy in relationship, jealousy and insecurity, jealousy vent, overthinking in a relationship, overthinking everything, retroactive jealousy as a guy, retroactive jealousy how to stop.
+
+## 8. Topic pages: who's searching (Viewer insights → View all, Dec 14)
+| Topic | Popularity | Creators | Women / men | 18–24 | US share | Use? |
+|---|---|---|---|---|---|---|
+| healthy jealousy | 51K | **402** | 65% / 9% (7d); 55% / 21% (30d) | 57% / 50% | **60%** (30d) | Yes: "is my jealousy healthy?" cards |
+| romantic relationship texting communication | 55K, +1,000%+ | n/a | 53% / 33% (7d) | 47% | 40% (7d), **74%** (30d) | Yes: text threads |
+| when i overthink everything | **291K, +1,000%+** | 1.03K | n/a | 18–24 majority | n/a | Yes: 2 a.m. brain vs. dubi |
+| uneasy feeling | 131K, +1,000%+ | 1.04K | 41% / 15% | 37% | Indonesia, S. Africa, Malaysia lead | Low (mostly "being watched" paranoia) |
+| jealousy and possessive feelings expression | 92.4K, +1,000%+ | n/a | 57% / 4% | 44% | Mexico 22%, Brazil 13%, US 13% | Skip (romanticized "possessive men" edits) |
+
+What it tells us:
+- **English relationship topics are mostly American** (60–74% US over 30 days), so the Global numbers are a fair stand-in for the US.
+- **The searcher is usually a woman, 18–24.** Women outnumber men about 3 to 1 on jealousy topics. Default narrator: a woman worried about "him", about 2 posts in 3. Guy-POV posts take the rest, mostly retroactive jealousy and overthinking.
+- **Some searchers are 16–17** (7–20% on some topics). Our posts stay adult: partners, apartments, work, exes, nights out. No school settings, no teen slang.
+- **TikTok's own read on "when i overthink everything":** viewers want relatable content about constant overthinking and spirals, and the top posts show a relatable spiral and then a calm fix, so viewers feel seen. That is our 2 a.m. brain vs. dubi format. Its AI outline: open with a bold relatable line, show when it hits, then the fix. Suggested angles: "relatable moments of mental looping", "signs your brain won't slow down", "POV your thoughts never clock out". #overthinking has 2.37M posts.
+- **Text-message posts get saved.** The top texting video (plain iMessage bubbles, #textmessage) had 20.3K likes, 5,757 saves and 2,240 shares. Our "Read 11:42 PM" thread was a top-3 post.
+
+## 9. New content gaps (Dec 14 list)
+- **outside vs inside** 76.1K (+34.5%): a 2-slide format. Slide 1 is what I said ("have fun tonight!"), slide 2 is what my brain did. Use it for the 2-slide carousel test.
+- **when i overthink everything** 291K (+1,000%+): opener for 2 a.m. brain vs. dubi.
+- **feeling disconnected from romantic love** 271K (+133.9%), **i dont like relationships** 216K, **ex bsf betrayal** 98.6K, **reaching out trend** 162K: watch list, not core.
+- **weird gf and normal bf** 259K (+108%): a couple meme. Only as self-roast ("overthinking gf and normal bf"), flipped to bf/gf half the time. Test once.
+- **Skip:** possessive cdrama, health anxiety attacks, morning anxiety and panic symptoms, types of depression, POV personality and relationship archetypes (labels), anything fiction or edits.

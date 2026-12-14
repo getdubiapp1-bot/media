@@ -131,3 +131,4 @@
 ## Dec 14 (chat, 1:30 pm)
 - Conor: log the Creator Search Insights findings as absolutely critical. Added a CRITICAL section at the top of RUNBOOK, a CRITICAL header on docs/dubi-tiktok-search-map.md, a checklist line, log/search-posts.csv, and step 2a in the daily task prompt.
 - The US region cannot be selected in Creator Search Insights (only some Asian countries), so the map stays Global; a US read comes from TikTok search-bar autocomplete.
+- Dec 14, 1:39 pm: Conor sent search-bar autocomplete (jealous, jealousy, retroactive jealousy, overthinking) and a recording of topic pages + Search demographics. Logged as map sections 7–9. Viewer insights → View all shows country (60–74% US on English topics), so no US filter is needed. Narrator rule changed to a woman about 2 posts in 3.
