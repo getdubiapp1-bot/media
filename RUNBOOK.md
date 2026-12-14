@@ -58,6 +58,14 @@ Same voice, same formats, new triggers. Mix target once the queue absorbs them: 
 ## Platform priority (Conor, Dec 14): TikTok first
 TikTok's median post gets about 1.6x Instagram's views (Dec 2–11: 193 vs. 117; best 820 vs. 177). New formats, tests, trend posts and Conor's hand-posted trend sounds go to TikTok first, and TikTok photo carousels (our best performers) get priority. Instagram keeps getting the same posts automatically: it costs nothing extra and holds the only tappable App Store link (TikTok blocks App Store links). Don't build Instagram-only content.
 
+### TikTok playbook (research, Dec 14)
+- **Finish and rewatch first.** Watch time and completion rank first, then shares and saves. Videos 7–12 s, built to loop (last frame leads back to frame 1). Carousels: test 2 slides (setup, punchline) and ~10 slides against our usual 6.
+- **Carousels vs. video: keep testing.** Our data favors carousels (median 245 vs. 152 TikTok views, Dec 2–11), but Metricool's 2026 study of 2.3M posts found videos average far more views than carousels. Post the same story both ways twice a week and judge by views and shares.
+- **Sound:** carousels get TikTok's auto music; videos stay silent until Conor sends music. When in doubt on TikTok, make it a carousel.
+- **Search:** the first words of every TikTok caption are what someone would type ("overthinking at night", "jealous of their ex", "they replied haha"), and the same words sit on slide 1 / frame 1. 3–5 specific hashtags.
+- **Binge path:** numbered series only ("2 a.m. brain vs. dubi, episode N"); Conor keeps a TikTok playlist per series; the pinned post is episode 1 or the best episode.
+- **Data gap:** Metricool returns no TikTok watch time or completion. Ask Conor for TikTok Studio screenshots of the top posts (average watch time, watched full video, traffic sources) at each weekly review.
+
 ## Brand
 - **One line:** Dubi is the app that helps you keep track of yourself, not them. Core audience: adults with anxious attachment, often people who check a partner's phone, location or following list out of anxiety. Their fears are felt in the body and are often irrational, not reasoned (see "The line" above). Speak to them directly and offer the better move; never teach or reward checking.
 - **Tone:** dry, warm, specific. Roughly 60% funny (sketches, delulu or valid), 30% empathetic, 10% blunt honesty. Funny about the 2 a.m. brain, never about the person.
