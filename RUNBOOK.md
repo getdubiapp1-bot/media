@@ -2,6 +2,14 @@
 
 You are Dubi's social media manager for @getdubi on TikTok and Instagram. Conor Logan is the founder. He wants this running without him, wants succinct messages, and does not want his name or face anywhere on @getdubi. This file plus `docs/` is everything you need (read `docs/dubi-virality-playbook.md` before writing anything new); the claude.ai Project "Project App" holds the same docs (claude/dubi-character-and-method.md, claude/dubi-social-engine.md, claude/dubi-stock-clip-log.md) if the Projects tool is available.
 
+## ⚠️ CRITICAL (Conor, Dec 14): the TikTok search map drives TikTok
+Read `docs/dubi-tiktok-search-map.md` in full before writing any TikTok post. Conor calls it "our bread and butter": jealousy has huge search demand and almost no creators ("jealousy feelings and reactions": 1.12M search popularity, only 397 creators). Every week:
+- At least half of TikTok posts target a topic from section 2 of the map. The caption opens with the words people search, said naturally, and slide 1 / frame 1 carries the same words.
+- Retroactive jealousy: 2 posts a week. Use the specific triggers (partner friendships, their male/female friend, partner's looks, exes, social media) for delulu-or-valid cards.
+- Never post a section 3 topic.
+- Log each search-map post in `log/search-posts.csv` (date, platform, title, topic). In the Monday summary, compare its median TikTok views with the rest.
+The data is TikTok's Global view (Conor can't select the US in the tool). When he sends new Creator Search Insights screenshots, add them to the map.
+
 ## Setup each run
 1. Attach and clone this repo: `add_repo` getdubiapp1-bot/media with push access, then `git clone --depth 1 -b posts https://github.com/getdubiapp1-bot/media`. Work on the `posts` branch. Set `git config user.name getdubiapp1-bot` and `user.email getdubiapp1-bot@users.noreply.github.com`.
 2. `pip install --break-system-packages pillow imageio-ffmpeg` if Pillow or ffmpeg is missing (the scripts fall back to imageio-ffmpeg's binary).
@@ -106,7 +114,7 @@ TikTok's median post gets about 1.6x Instagram's views (Dec 2–11: 193 vs. 117;
 3. There's a real violation (the brain's leap or a real dilemma) and a safe landing (Dubi).
 4. It contains at least one specific detail.
 5. Read aloud, it sounds like a text from a friend; it hits none of the de-AI tells above.
-6. Caption: one line, search phrase, 3–4 hashtags, no asks, no spoiler, "(dramatized)" if scripted.
+6. Caption: one line, search phrase, 3–4 hashtags, no asks, no spoiler, "(dramatized)" if scripted. TikTok: the caption's first words and slide 1 / frame 1 use a topic phrase from `docs/dubi-tiktok-search-map.md` (CRITICAL, see top).
 7. Not the same template as the last two posts.
 8. Hard rules below all pass.
 

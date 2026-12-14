@@ -127,3 +127,7 @@
 - Correction: the removed post is the Dec 1 delulu-or-valid carousel ("She stopped saying 'love you' at the end of calls."), not a November post. TikTok gave no specific rule. Conor to appeal and check Account status.
 - Dec 14 1:00 p.m.: Conor appealed the Dec 1 removal. Waiting on TikTok's answer and his Account status screenshot.
 - Account status: no outstanding issues (Dec 14). The December drop is most likely the content shift, not a penalty.
+
+## Dec 14 (chat, 1:30 pm)
+- Conor: log the Creator Search Insights findings as absolutely critical. Added a CRITICAL section at the top of RUNBOOK, a CRITICAL header on docs/dubi-tiktok-search-map.md, a checklist line, log/search-posts.csv, and step 2a in the daily task prompt.
+- The US region cannot be selected in Creator Search Insights (only some Asian countries), so the map stays Global; a US read comes from TikTok search-bar autocomplete.

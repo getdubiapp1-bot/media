@@ -1,5 +1,7 @@
 # Dubi TikTok search map (Creator Search Insights, Dec 14, 2026)
 
+**⚠️ CRITICAL. Conor, Dec 14: "this could be our absolute bread and butter."** Read this before writing any TikTok post. The top section of the RUNBOOK says how it's used.
+
 From Conor's screen recording of TikTok's Creator Search Insights (topic pages for "its time to choose myself" and "jealousy feelings and reactions", the Content gap list, and the "over jealousy" topic list). Numbers are TikTok's **search popularity** index, Global, last 7 days, with week-over-week growth where shown. They're relative popularity, not exact search counts.
 
 ## 1. The headline
@@ -100,7 +102,8 @@ Narcissistic abuse signs (340K), "how to text a guy to make him obsessed" (103K)
 12. Card: "She took a guy friend to the concert I couldn't go to." (romantic jealousy over male friend)
 
 ## 6. Still to pull (Conor)
-- Same topics with the region set to **United States** and **Last 30 days**.
+- **The US can't be selected.** Conor's region list only offers some Asian countries (TikTok says the tool is only in select regions), so this map is Global. For a US read, use TikTok's own search bar: its autocomplete for "jealous", "jealousy", "retroactive jealousy" and "overthinking" is local to his account.
+- Same topics with **Last 30 days**.
 - Topic pages for "retroactive jealousy and regret feelings", "jealousy over partner friendships", "normal feelings of jealousy" and "overthinking jealousy": creator count, "What viewers are searching", related angles, related videos.
 - Seed searches inside the tool: "overthinking", "insecure", "trust issues", "relationship anxiety", "situationship".
 - "Searches by followers" unlocks at 1,000 followers.
