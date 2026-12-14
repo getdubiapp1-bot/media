@@ -5,7 +5,9 @@
 From Conor's screen recording of TikTok's Creator Search Insights (topic pages for "its time to choose myself" and "jealousy feelings and reactions", the Content gap list, and the "over jealousy" topic list). Numbers are TikTok's **search popularity** index, Global, last 7 days, with week-over-week growth where shown. They're relative popularity, not exact search counts.
 
 ## 1. The headline
-- **Jealousy is badly under-served.** "jealousy feelings and reactions" shows 1.12M search popularity with only **397 creators** posting about it. For comparison, "its time to choose myself" shows 162K with 5.55K creators. Per creator, jealousy demand is roughly 100x higher.
+- **⚠️ Correction (Dec 14, later):** the biggest numbers are NOT mostly American. "jealousy feelings and reactions" (1.12M, 397 creators) is South Korea 17%, Philippines 9%, Japan 8%, Vietnam 6%. "romantic jealousy in relationships" (1M, 417 creators) is Mexico 32%, Argentina 14%, US 5%. TikTok groups searches from many languages under one English label, so the 1M+ topics are worldwide demand, not a US gap. Treat them as proof the subject is huge, not as a US target.
+- **The American gap is retroactive jealousy** (section 10): "retroactive jealousy as a guy" 267K, 99% US; "how to get over retroactive jealousy" 287K, 67% US; "how to heal retroactive jealousy in men" 74.7K, 100% US. Also confirmed American: healthy jealousy (60% US) and relationship texting (74% US).
+- Original read, kept for the record: "jealousy feelings and reactions" shows 1.12M with only 397 creators, against 162K and 5.55K creators for "its time to choose myself".
 - **Retroactive jealousy is big:** "retroactive jealousy and regret feelings" 956K (+64%). It's a full lane, not a niche.
 - **Viewers skew young:** majority demographic on every topic page is 18–24, mostly women (section 8).
 - **People type plain, misspelled words:** "Possesive" 158K (+1,000%+), "Im jelous" 70K, "jealousgirl" 109K, "#jealous" 71K, "easily jealous" 291K.
@@ -129,6 +131,11 @@ What it tells us:
 | when i overthink everything | **291K, +1,000%+** | 1.03K | n/a | 18–24 majority | n/a | Yes: 2 a.m. brain vs. dubi |
 | uneasy feeling | 131K, +1,000%+ | 1.04K | 41% / 15% | 37% | Indonesia, S. Africa, Malaysia lead | Low (mostly "being watched" paranoia) |
 | jealousy and possessive feelings expression | 92.4K, +1,000%+ | n/a | 57% / 4% | 44% | Mexico 22%, Brazil 13%, US 13% | Skip (romanticized "possessive men" edits) |
+| jealousy feelings and reactions | 1.12M | 397 | 28% / 23% (49% unknown) | 28% | S. Korea 17%, Philippines 9%, Japan 8% | Subject only, not a US target |
+| romantic jealousy in relationships | 1M, +46.4% | 417 | 21% / 41% | 36% | Mexico 32%, Argentina 14%, US 5% | Not a US target |
+| retroactive jealousy as a guy | 267K, +67.8% | n/a | 27% / **47%** | 38% | **99% US** | **Yes: guy-POV retroactive posts** |
+| how to get over retroactive jealousy | 287K, +32.5% | n/a | 53% / 23% | 46% (16–17: 18%) | **67% US**, Australia 8%, Canada 5% | **Yes** |
+| how to heal retroactive jealousy in men | 74.7K, +89.6% | n/a | **57%** / 14% | 18–24 29%, 35+ 29% | **100% US** | **Yes: women whose boyfriend has it** |
 
 What it tells us:
 - **English relationship topics are mostly American** (60–74% US over 30 days), so the Global numbers are a fair stand-in for the US.
@@ -143,3 +150,19 @@ What it tells us:
 - **feeling disconnected from romantic love** 271K (+133.9%), **i dont like relationships** 216K, **ex bsf betrayal** 98.6K, **reaching out trend** 162K: watch list, not core.
 - **weird gf and normal bf** 259K (+108%): a couple meme. Only as self-roast ("overthinking gf and normal bf"), flipped to bf/gf half the time. Test once.
 - **Skip:** possessive cdrama, health anxiety attacks, morning anxiety and panic symptoms, types of depression, POV personality and relationship archetypes (labels), anything fiction or edits.
+
+## 10. Retroactive jealousy: our most American lane (Dec 14)
+- **What viewers want (TikTok's words, "how to get over retroactive jealousy"):** practical ways to reduce it, with coping tools, mindset shifts and healthier communication.
+- **TikTok's suggested angles:** talk to your partner calmly; daily mantras for present love; calm your body before overthinking; how to stop ex comparison spirals; **journal prompts for jealous thoughts** (that is literally Dubi).
+- **Who:** "as a guy" is men (47%) and 99% American. "how to heal retroactive jealousy in men" is mostly **women whose boyfriend has it** (57%, 100% US). That gives two kinds of post: the guy living it, and the girlfriend who would send the post to him (a built-in share).
+- **What wins there now:** talking heads with a title on screen ("5 things to keep in mind if you feel retroactive jealousy" 240.7K likes; "Signs of Retroactive Jealousy OCD" 285.1K; "RETROACTIVE JEALOUSY" 99.4K; "How I cured my retroactive jealousy while in a relationship" 6K). We can't do faces, so we answer with Notes lists and cards in a personal voice ("what actually helped me"), never a lecture, never "OCD".
+- **Other phrases on the topic list:** how to fix retroactive jealousy 32.7K; retroactive jealousy signs 19.9K (new spike); retroactive jealousy assurance 5.6K; regret and retrospective jealousy feelings 111K (+1,000%+); relationship jealousy and emotional insecurity 2.02M (+93.8%, country not checked); signs and expressions of jealousy 557K (+213%); how to recognize jealousy signs 86.9K (+1,000%+).
+- **Skip:** attractive jealousy (285K), jealousy pranks in relationships (545K: making a partner jealous on purpose), female jealousy and envy dynamics (620K: gender framing).
+- **Plan:** retroactive jealousy goes to **3 posts a week**: 1 guy POV ("retroactive jealousy as a guy"), 1 personal "what helped" Notes list ("how to get over retroactive jealousy"), 1 for the girlfriend of someone with it ("when he has retroactive jealousy about your past"). Calm, never sexual, no comparing bodies or numbers, never "look them up".
+
+## 11. Jealousy trends on TikTok right now (Conor's search, Dec 14)
+- **USE: "she's just a friend" slideshow** with the sound "I'm Gonna Show You Crazy" (Bebe Rexha). Photo slideshow, posted Dec 3: 55.6K likes, 3,813 saves, 2,350 shares. TikTok suggests the search "i'm gonna show you crazy slideshow". Our version is in `handpost/2026-12-14-just-a-friend/`: the quote, then the 2 a.m. Notes spiral, then "me, 9 a.m.: she's just a friend." It needs the real sound, so Conor posts it by hand from his phone. Metricool's auto music would lose the trend.
+- **Skip: "Jealousy" (a song by Paris…) animation trend.** Fan animation of game and anime characters, 213K likes. Not our look, and it's other people's characters.
+- **Skip: gacha "jealousy trend"** (fandom gacha edits).
+- **Skip: "me vs my replacement"** (2024, Beyoncé "Haunted"). It mocks a real other woman and compares looks.
+

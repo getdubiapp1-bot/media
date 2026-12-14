@@ -1,0 +1,14 @@
+[
+ {"id": "slides",
+  "slides": [
+   {"type": "statement", "label": "him, 9:40 p.m.", "text": "“she’s just a friend.”", "size": 96},
+   {"type": "notes", "date": "Today 2:07 AM", "title": "what my brain did with that",
+    "items": ["replayed the word “just” 40 times",
+              "wondered why she knows his coffee order",
+              "pictured them laughing at a joke i’m not in",
+              "typed “who is she to you” and deleted it 3 times"],
+    "end": "proof of any of it: 0"},
+   {"type": "statement", "label": "me, 9 a.m.", "text": "she’s just a friend.", "size": 88,
+    "foot": "(i wrote it down instead of starting a fight)"}
+  ]}
+]
