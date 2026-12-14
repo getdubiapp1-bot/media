@@ -124,3 +124,4 @@
 - Conor sent a TikTok Studio screen recording. November test posts (1,018–1,729 views on the top four) beat December posts (42–304, intro 820). Winners: native Notes / iMessage / plain-card posts with a specific partner moment. Runbook: "TikTok reset" section; text-card bench lifted; footage and department off TikTok; from Dec 16 one native post a day at 18:45.
 - A Community Guidelines violation shows on the last November post (newest of the Nov batch). Conor asked to check the reason and Account status.
 - TikTok profile: 6 followers, 234 likes; name and bio updated.
+- Correction: the removed post is the Dec 1 delulu-or-valid carousel ("She stopped saying 'love you' at the end of calls."), not a November post. TikTok gave no specific rule. Conor to appeal and check Account status.
