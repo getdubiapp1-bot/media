@@ -8,7 +8,8 @@ From Conor's screen recording of TikTok's Creator Search Insights (topic pages f
 - **⚠️ Correction (Dec 14, later):** the biggest numbers are NOT mostly American. "jealousy feelings and reactions" (1.12M, 397 creators) is South Korea 17%, Philippines 9%, Japan 8%, Vietnam 6%. "romantic jealousy in relationships" (1M, 417 creators) is Mexico 32%, Argentina 14%, US 5%. TikTok groups searches from many languages under one English label, so the 1M+ topics are worldwide demand, not a US gap. Treat them as proof the subject is huge, not as a US target.
 - **The American gap is retroactive jealousy** (section 10): "retroactive jealousy as a guy" 267K, 99% US; "how to get over retroactive jealousy" 287K, 67% US; "how to heal retroactive jealousy in men" 74.7K, 100% US. Also confirmed American: healthy jealousy (60% US) and relationship texting (74% US).
 - Original read, kept for the record: "jealousy feelings and reactions" shows 1.12M with only 397 creators, against 162K and 5.55K creators for "its time to choose myself".
-- **Retroactive jealousy is big:** "retroactive jealousy and regret feelings" 956K (+64%). It's a full lane, not a niche.
+- **The 956K retroactive topic is Latin American:** "retroactive jealousy and regret feelings" (956K, +64%) is Mexico 34%, Argentina 11%, Peru 10%, Colombia 9%, Chile 7%; 18–24 is 56%. The American retroactive demand is the specific English phrases in section 10 (about 630K combined).
+- **Latin America is a big jealousy market** (Mexico leads 3 of the big topics). Worth remembering if Dubi ever ships in Spanish.
 - **Viewers skew young:** majority demographic on every topic page is 18–24, mostly women (section 8).
 - **People type plain, misspelled words:** "Possesive" 158K (+1,000%+), "Im jelous" 70K, "jealousgirl" 109K, "#jealous" 71K, "easily jealous" 291K.
 
@@ -20,7 +21,7 @@ From Conor's screen recording of TikTok's Creator Search Insights (topic pages f
 | jealousy feelings and reactions | 1.12M | (397 creators) |
 | feeling and expressing jealousy | 1.12M | |
 | healthy relationship advice and guidance | 1.14M | +84.8% |
-| retroactive jealousy and regret feelings | 956K | +64% |
+| retroactive jealousy and regret feelings | 956K | +64% (mostly Mexico/Latin America) |
 | jealousy feelings and possessiveness | 572K | |
 | jealousy emotions and coping | 572K | |
 | jealousy feelings and traits | 475K | +101% |
@@ -136,6 +137,7 @@ What it tells us:
 | retroactive jealousy as a guy | 267K, +67.8% | n/a | 27% / **47%** | 38% | **99% US** | **Yes: guy-POV retroactive posts** |
 | how to get over retroactive jealousy | 287K, +32.5% | n/a | 53% / 23% | 46% (16–17: 18%) | **67% US**, Australia 8%, Canada 5% | **Yes** |
 | how to heal retroactive jealousy in men | 74.7K, +89.6% | n/a | **57%** / 14% | 18–24 29%, 35+ 29% | **100% US** | **Yes: women whose boyfriend has it** |
+| retroactive jealousy and regret feelings | 956K, +64% | n/a | n/a | 56% | Mexico 34%, Argentina 11%, Peru 10%, Colombia 9%, Chile 7% | Not a US target |
 
 What it tells us:
 - **Check the country on every big topic.** Specific English phrases are mostly American (60–100% US), but the 1M+ umbrella topics are mostly Asia or Latin America. Global numbers are only a fair stand-in for the US on specific English phrases.
