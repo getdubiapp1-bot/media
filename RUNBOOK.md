@@ -12,7 +12,7 @@ Read `docs/dubi-tiktok-search-map.md` in full before writing any TikTok post. Co
 - Use the exact phrases Americans type (map section 7): jealousy issues, jealousy in relationship, jealousy and insecurity, jealousy vent, overthinking in a relationship, overthinking everything, retroactive jealousy as a guy.
 - 2 a.m. brain vs. dubi captions open with "when i overthink everything" or "overthinking in a relationship" (291K, +1,000%; TikTok's AI says top posts show the spiral and then a calm fix). The 2-slide test uses "outside vs inside" (slide 1 what I said, slide 2 what my brain did). Text threads get extra slots: they get saved.
 - **Correction:** the 1M+ topics are mostly non-US (Korea, Philippines, Latin America). The confirmed American lane is **retroactive jealousy** (99% / 67% / 100% US on three topics), so it goes to **3 posts a week** (map section 10: guy POV, personal "what helped" Notes list, and one for the girlfriend of someone who has it).
-- **Trend posts that need a specific sound** (map section 11) are built into `handpost/<date>-<name>/` (slides + caption.txt) and sent to Conor; never schedule them through Metricool with auto music.
+- **Conor will not post on TikTok by hand (Dec 14: "I abhor using tiktok").** Never ask him to. Everything goes through Metricool. A trend whose joke depends on one specific sound is skipped unless the slides work on their own with TikTok's auto music (as with "she's just a friend", posted Dec 14 at 17:00).
 When Conor sends new Creator Search Insights screenshots, add them to the map.
 
 ## Setup each run
