@@ -93,7 +93,7 @@ def chat(s):
     if s.get("caption"):
         cf = font("SemiBold", 52)
         ch = text_height(d, s["caption"], cf, 900, 1.2) + 50
-        cy = 760 if not s.get("draft") else 520
+        cy = s.get("caption_y", 760 if not s.get("draft") else 520)
         d.rounded_rectangle((70, cy, W - 70, cy + ch), radius=20, fill=(255, 255, 255))
         block(d, 90, cy + 25, s["caption"], cf, (0, 0, 0), 900, 1.2, align="center")
     if s.get("draft") is not None:
