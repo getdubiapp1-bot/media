@@ -10,7 +10,8 @@ def ffmpeg():
 d, out = sys.argv[1], sys.argv[2]
 slides = sorted(glob.glob(os.path.join(d, "*.jpg")))
 words = json.loads(sys.argv[3]) if len(sys.argv) > 3 else [6] * len(slides)
-durs = [min(3.4, max(1.6, 1.0 + 0.24 * w)) for w in words]; durs[-1] += 0.8
+# long notes/chat slides (over 14 words) get reading time, up to 9 s
+durs = [min(3.4, max(1.6, 1.0 + 0.24 * w)) if w <= 14 else min(9.0, 0.8 + 0.19 * w) for w in words]; durs[-1] += 0.8
 cmd = [ffmpeg(), "-nostdin", "-v", "error", "-y"]
 for s, du in zip(slides, durs): cmd += ["-loop", "1", "-t", f"{du:.2f}", "-i", s]
 n = len(slides); cmd += ["-f", "lavfi", "-t", f"{sum(durs):.2f}", "-i", "anullsrc=r=44100:cl=stereo"]

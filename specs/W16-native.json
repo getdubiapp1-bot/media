@@ -1,0 +1,298 @@
+[
+ {
+  "id": "W16-wish-she-knew",
+  "slides": [
+   {
+    "type": "notes",
+    "date": "Today 12:48 AM",
+    "title": "what i wish she knew about my retroactive jealousy, as a guy",
+    "items": [
+     "i know it was 2020. my stomach thinks it’s tonight",
+     "it shows up at dumb times. you said “oh, i’ve been there” about a noodle place",
+     "i don’t need more details. i already made some up"
+    ],
+    "end": "it gets loud in here. it’s never about you."
+   },
+   {
+    "type": "chat",
+    "contact": "her",
+    "msgs": [
+     {
+      "time": "Today 9:20 AM"
+     },
+     {
+      "text": "sorry i got weird at dinner. it wasn’t you",
+      "me": true
+     },
+     {
+      "text": "the noodle place?",
+      "me": false
+     },
+     {
+      "text": "the noodle place",
+      "me": true
+     },
+     {
+      "text": "ok so we find our own noodle place",
+      "me": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "W16-drugstore-bag",
+  "slides": [
+   {
+    "type": "statement",
+    "text": "He wrapped his female best friend’s gift with ribbon. Mine is in a drugstore bag.",
+    "label": "jealous girlfriend, december 23",
+    "size": 72
+   },
+   {
+    "type": "statement",
+    "text": "he curled the ribbon. with scissors. i didn’t know he could do that.",
+    "label": "further evidence",
+    "size": 72
+   },
+   {
+    "type": "statement",
+    "text": "a man learns to curl ribbon for one person.",
+    "label": "my brain, 1:15 a.m.",
+    "size": 72
+   },
+   {
+    "type": "card",
+    "text": "what do you actually know?",
+    "red": false
+   },
+   {
+    "type": "statement",
+    "text": "it was photos of us. forty of them. he’s blinking in most.",
+    "label": "the bag. delulu or valid?",
+    "size": 72
+   }
+  ]
+ },
+ {
+  "id": "W16-his-family-eve",
+  "slides": [
+   {
+    "type": "notes",
+    "date": "Today 8:36 PM",
+    "title": "retroactive jealousy vent, from his parents’ bathroom",
+    "items": [
+     "his aunt started to say her name. she caught it halfway",
+     "there’s a mug with an initial on it. nobody here has that initial",
+     "everyone in this house has met a version of him i haven’t"
+    ],
+    "end": "i am being so normal about the mug."
+   },
+   {
+    "type": "card",
+    "text": "the feeling is real. it’s just not evidence.",
+    "red": false
+   },
+   {
+    "type": "notes",
+    "date": "Today 11:52 PM",
+    "title": "update, from the kitchen",
+    "items": [
+     "the mug is the dog’s. her name is Marge",
+     "his grandma handed me the potato masher. apparently she doesn’t do that for people"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "W16-sketch-no-emoji",
+  "slides": [
+   {
+    "type": "sketch",
+    "time": "when i overthink everything, 11:12 p.m.",
+    "lines": [
+     {
+      "who": "brain",
+      "text": "they texted “merry christmas eve.” no emoji."
+     },
+     {
+      "who": "brain",
+      "text": "last year there was a tree emoji."
+     },
+     {
+      "who": "brain",
+      "text": "so the tree is over."
+     },
+     {
+      "who": "dubi",
+      "text": "you replied “u too.”"
+     },
+     {
+      "who": "brain",
+      "text": "…it was a warm u too."
+     },
+     {
+      "who": "dubi",
+      "text": "noted. go back downstairs."
+     }
+    ],
+    "show": 1
+   },
+   {
+    "type": "sketch",
+    "time": "when i overthink everything, 11:12 p.m.",
+    "lines": [
+     {
+      "who": "brain",
+      "text": "they texted “merry christmas eve.” no emoji."
+     },
+     {
+      "who": "brain",
+      "text": "last year there was a tree emoji."
+     },
+     {
+      "who": "brain",
+      "text": "so the tree is over."
+     },
+     {
+      "who": "dubi",
+      "text": "you replied “u too.”"
+     },
+     {
+      "who": "brain",
+      "text": "…it was a warm u too."
+     },
+     {
+      "who": "dubi",
+      "text": "noted. go back downstairs."
+     }
+    ],
+    "show": 2
+   },
+   {
+    "type": "sketch",
+    "time": "when i overthink everything, 11:12 p.m.",
+    "lines": [
+     {
+      "who": "brain",
+      "text": "they texted “merry christmas eve.” no emoji."
+     },
+     {
+      "who": "brain",
+      "text": "last year there was a tree emoji."
+     },
+     {
+      "who": "brain",
+      "text": "so the tree is over."
+     },
+     {
+      "who": "dubi",
+      "text": "you replied “u too.”"
+     },
+     {
+      "who": "brain",
+      "text": "…it was a warm u too."
+     },
+     {
+      "who": "dubi",
+      "text": "noted. go back downstairs."
+     }
+    ],
+    "show": 3
+   },
+   {
+    "type": "sketch",
+    "time": "when i overthink everything, 11:12 p.m.",
+    "lines": [
+     {
+      "who": "brain",
+      "text": "they texted “merry christmas eve.” no emoji."
+     },
+     {
+      "who": "brain",
+      "text": "last year there was a tree emoji."
+     },
+     {
+      "who": "brain",
+      "text": "so the tree is over."
+     },
+     {
+      "who": "dubi",
+      "text": "you replied “u too.”"
+     },
+     {
+      "who": "brain",
+      "text": "…it was a warm u too."
+     },
+     {
+      "who": "dubi",
+      "text": "noted. go back downstairs."
+     }
+    ],
+    "show": 4
+   },
+   {
+    "type": "sketch",
+    "time": "when i overthink everything, 11:12 p.m.",
+    "lines": [
+     {
+      "who": "brain",
+      "text": "they texted “merry christmas eve.” no emoji."
+     },
+     {
+      "who": "brain",
+      "text": "last year there was a tree emoji."
+     },
+     {
+      "who": "brain",
+      "text": "so the tree is over."
+     },
+     {
+      "who": "dubi",
+      "text": "you replied “u too.”"
+     },
+     {
+      "who": "brain",
+      "text": "…it was a warm u too."
+     },
+     {
+      "who": "dubi",
+      "text": "noted. go back downstairs."
+     }
+    ],
+    "show": 5
+   },
+   {
+    "type": "sketch",
+    "time": "when i overthink everything, 11:12 p.m.",
+    "lines": [
+     {
+      "who": "brain",
+      "text": "they texted “merry christmas eve.” no emoji."
+     },
+     {
+      "who": "brain",
+      "text": "last year there was a tree emoji."
+     },
+     {
+      "who": "brain",
+      "text": "so the tree is over."
+     },
+     {
+      "who": "dubi",
+      "text": "you replied “u too.”"
+     },
+     {
+      "who": "brain",
+      "text": "…it was a warm u too."
+     },
+     {
+      "who": "dubi",
+      "text": "noted. go back downstairs."
+     }
+    ],
+    "show": 6
+   }
+  ]
+ }
+]
