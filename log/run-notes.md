@@ -156,3 +156,12 @@
 - The first native-reset TikTok posts go out tonight; first read on the reset is Dec 17-18.
 - Trend scout: tryvolume.app/working/slideshows (updated Dec 15) lists sound-free slideshow formats. Used "what I wish my partner knew about..." (Dec 23). Candidate to try next: "texts to say when [situation]", in a personal voice. New Engen (Dec 11) is still sound-led; skipped.
 - Next: Dec 25 onward empty. Dec 25-26 Christmas apart; one more retroactive post for the week of Dec 21 (Dec 25-27); trust issues no. 3; sketch ep. 12. NYE Dec 30-31. Monday Dec 21 summary: include the A/B readout (Dec 15 note).
+
+## 2026-12-17 (scheduled run, Thursday)
+- Setup: add_repo/register_repo_root not available; existing checkout (was on main) fetched posts, checked out posts, pushed fine.
+- Queue: Dec 17-24 full, all pending. Added Dec 25 on both platforms (4 posts, verified pending): 18:45 dating-stage text thread "who texts merry christmas first", 21:30 "merry christmas, trouble." card (open verdict). Both are search-map posts. Queue full through Dec 25. Spec: specs/W17-native.json.
+- First read on the native reset (under a day old): "how to get over retroactive jealousy" 246 TikTok views overnight, "everyone flirts with him" 180. Around the 14-day median (about 210), no breakout yet. Dec 15 posts stayed low (ep. 6 80, almost sent #2 56).
+- Numbers (14 days): TikTok 0 shares, 0 comments. Instagram reels 0 shares, 0 comments in the window; dept #4 has the best avg watch yet (6.4 s, 47.7% skip). No post at 2x median shares; no sequels. No comments to flag.
+- The Dec 14 Instagram carousel still shows 0 on every metric after three days. No feed carousels are queued (Instagram gets reels), so nothing else is affected.
+- Trend scout: New Engen still Dec 11, Virlo updated today; nearly all sound-led. One sound-free candidate: the month-by-month year recap ("a random day in..." / "haven't done much this year"), as a Notes list, e.g. "my 2 a.m. brain, january to december". Use Dec 27-30.
+- Next: Dec 26 onward empty. One more retroactive post Dec 26-27 (third of that week), trust issues no. 3, sketch ep. 12, year-recap Notes list, NYE Dec 30-31. Dogs, uncles, aunts and ex-on-the-fridge props are used up; pick new details. Monday Dec 21 summary: include the A/B readout (Dec 15 note) and the native-reset read.
