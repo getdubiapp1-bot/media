@@ -1,0 +1,15 @@
+[
+ {"id":"W17-who-texts-first","slides":[
+  {"type":"chat","contact":"him (4 dates)","msgs":[{"time":"Tue 5:48 PM"},{"text":"ok leaving for my parents’. talk soon?","me":false},{"text":"talk soon!","me":true},{"time":"Today 11:04 AM"}],"caption":"dating text messages, christmas edition: who goes first","caption_y":720,"draft":"merry christmas!"},
+  {"type":"notes","date":"Today 11:31 AM","title":"merry christmas texts i have not sent him","items":["“merry christmas!” too awake","“merry christmas.” sounds like i’m suing him","“hey merry christmas” the hey is doing a lot","a photo of my uncle asleep in a paper crown"],"end":"my aunt thinks i’m writing a speech."},
+  {"type":"card","text":"send the uncle.","red":false},
+  {"type":"chat","contact":"him (4 dates)","msgs":[{"time":"Today 11:52 AM"},{"text":"my uncle says merry christmas","me":true},{"text":"tell him i’ve been typing this since 8","me":false}]}
+ ]},
+ {"id":"W17-trouble","slides":[
+  {"type":"statement","text":"A girl from his work texted him “merry christmas, trouble.”","label":"jealousy in a relationship","size":80},
+  {"type":"statement","text":"he is not trouble. he irons his pajamas.","label":"it popped up while he showed me pie photos","size":76},
+  {"type":"statement","text":"so there’s a version of him that’s trouble. and she’s met him.","label":"my brain, 1:26 a.m.","size":72},
+  {"type":"card","text":"noted. ask once.","red":false},
+  {"type":"statement","text":"“i jammed the copier one time.”","label":"what he said. delulu or valid?","size":80}
+ ]}
+]
