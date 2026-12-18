@@ -165,3 +165,11 @@
 - The Dec 14 Instagram carousel still shows 0 on every metric after three days. No feed carousels are queued (Instagram gets reels), so nothing else is affected.
 - Trend scout: New Engen still Dec 11, Virlo updated today; nearly all sound-led. One sound-free candidate: the month-by-month year recap ("a random day in..." / "haven't done much this year"), as a Notes list, e.g. "my 2 a.m. brain, january to december". Use Dec 27-30.
 - Next: Dec 26 onward empty. One more retroactive post Dec 26-27 (third of that week), trust issues no. 3, sketch ep. 12, year-recap Notes list, NYE Dec 30-31. Dogs, uncles, aunts and ex-on-the-fridge props are used up; pick new details. Monday Dec 21 summary: include the A/B readout (Dec 15 note) and the native-reset read.
+
+## 2026-12-18 (scheduled run, Friday)
+- Setup: add_repo/register_repo_root not available; existing checkout (was on main) fetched posts, checked out posts, pushed fine.
+- Queue: Dec 18-25 full, 32 posts all pending. Added Dec 26 on both platforms (4 posts, verified pending): 18:45 "retroactive jealousy, how to stop" Notes list (the "on this day" slideshow and the scarf; third retroactive post for the week of Dec 21), 21:30 sketch ep. 12 "to: K" (K is the cat, kevin). Both are search-map posts. Queue full through Dec 26. Spec: specs/W18-native.json.
+- Numbers (14 days): TikTok median 221 views, 0 shares, 0 comments. Native reset so far: "how to get over retroactive jealousy" 343 (8 likes, best of December after the intro), good morning to gm 281, flirts with him 221, ep. 7 113 (under a day). Instagram reels median 118, 0 comments; ep. 7 best skip yet (41.7%, 6.35 s avg watch). No post at 2x median shares (median 0); no sequels. No comments to flag.
+- Retroactive "what helped" is the strongest native lane so far; the Dec 26 post is its part 2 with a new case.
+- Trend scout: quick search only (SocialPilot, Virlo Dec 2026); nothing new and sound-free beyond the year-recap Notes list noted Dec 17.
+- Next: Dec 27 onward empty. Trust issues no. 3 is overdue (put it Dec 27 or 28), year-recap Notes list "my 2 a.m. brain, january to december" Dec 27-30, NYE Dec 30-31, retroactive x3 for the week of Dec 28. Details used: scarf, cat, gift tag. Monday Dec 21 summary: A/B readout (Dec 15 note), native-reset read, search-map vs. the rest.
