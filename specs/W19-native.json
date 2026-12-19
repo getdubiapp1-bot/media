@@ -1,0 +1,34 @@
+[
+ {
+  "id": "W19-trust-issues-3",
+  "slides": [
+   {"type": "statement", "label": "jealousy issues · trust issues, no. 3", "text": "Every night since Christmas he plays online with the guys. One of the guys is named Jess.", "size": 72},
+   {"type": "notes", "date": "Today 1:05 AM", "title": "what i know vs. what my brain added",
+    "items": ["know: jess is on his team. she’s really good", "know: he laughs at her callouts", "added: they talk when the game is off", "added: he’s on there for her, not the game"],
+    "end": "he’s played since 2014. jess joined tuesday."},
+   {"type": "card", "text": "the feeling is real. it’s just not evidence.", "red": false},
+   {"type": "card", "voice": "me", "text": "delulu or valid?", "size": 90}
+  ]
+ },
+ {
+  "id": "W19-year-recap",
+  "slides": [
+   {"type": "statement", "label": "overthinking in a relationship", "text": "my 2 a.m. brain, january to december", "size": 84},
+   {"type": "notes", "date": "Today 12:58 AM", "title": "january to june",
+    "items": ["jan: his new year’s text came at 12:04. who got 12:00 to 12:03? (his mom)",
+              "feb: the reservation said “party of 2.” whose party? (ours)",
+              "mar: he renamed me in his phone. (to “home”)",
+              "apr: suddenly a 6 a.m. gym guy. (he’s a 6 a.m. gym guy now)",
+              "may: liked a photo from 2017. (his cousin’s wedding)",
+              "jun: “sounds good” with no exclamation point. (driving)"]},
+   {"type": "notes", "date": "Today 1:03 AM", "title": "july to december",
+    "items": ["jul: a 9-minute voice memo to his sister. (my birthday)",
+              "aug: laughed at his phone for a full minute. (a raccoon. he sent it to me at 1 a.m.)",
+              "sep: “we’ll see” about thanksgiving with his family. (valid. we talked. we’re going in march)",
+              "oct: “can we talk tomorrow?” (the couch)",
+              "nov: quiet at dinner. (tired)",
+              "dec: me, writing this list at 1 a.m."]},
+   {"type": "card", "text": "noted. see you in january.", "red": false}
+  ]
+ }
+]
