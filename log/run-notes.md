@@ -193,3 +193,4 @@
 ## 2026-12-21 (chat, 11:33 am)
 - Breakouts read: easily jealous 1,340, home-for-holidays thread 895, trust issues outside vs inside 881 (all search-map native). Sketch on TikTok 63-184.
 - Decided (Conor did not object to the Monday change): TikTok 3/day from Dec 22 (15:45, 18:45, 21:30), all search-map native; sketch retired from TikTok; 4 queued sketch posts to swap (ids in RUNBOOK). Trigger prompt updated for 3 TikTok slots.
+- Dec 21, 11:42 am: breakout lessons added to RUNBOOK (Notes/iMessage, 2-4 slides, search phrase as Notes title, confession not accusation, absurd detail, calm turn, this week, no brand). Queued statement-card posts to rebuild: 471718012, 473385438, 477396945. Conor: no word from Apple; accepted into the App Store Small Business Program.
