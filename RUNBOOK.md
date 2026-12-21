@@ -21,6 +21,21 @@ You are Dubi's social media manager for @getdubi on TikTok and Instagram. Conor 
 8. **No brand in the post.** Anything named "dubi" (the sketch series) is under 200.
 **Pending TikTok posts built as 4+ statement cards:** rebuild as a 2–4 slide Notes list or thread when the run has time, soonest first (Dec 23 drugstore bag 471718012, Dec 25 trouble 473385438, Dec 28 ex christmas card 477396945). Keep the slot and the topic.
 
+## ⚠️ Experiments (Conor, Dec 21): one TikTok post in three
+Two of every three TikTok posts follow the breakout rules above. **The third is an experiment** from this list, top first. Tag it in posts.csv `series` as `exp:E1` etc. After 3 posts of one experiment, compare its views, likes and **shares** with the rules posts' median. Winners become rules, losers are dropped. Report both in the Monday summary. Every guardrail still applies.
+- **E1 Made to send (the shares fix).** Written by the jealous person TO their partner or a friend, so sending it says something: "things i want you to know about my jealousy", "a translation guide: when i say 'it's fine'", "how to love someone who gets jealous", "the easily jealous friend: a field guide". Never blames the partner.
+- **E2 The edited note.** The same Notes list twice: "Today 1:36 AM", then "Edited 9:03 AM" with the 2 a.m. lines struck through and one calm line added. It shows the write-it-down, see-what-was-real loop with no brand.
+- **E3 Other phone artifacts:** a Notes checklist with ticked boxes ("things i did instead of asking"); "things i searched at 2 a.m." (only questions about yourself, like "is it normal to be jealous of his coworker", never anything that looks a person up); a lock screen with one notification ("k."); asking an AI chat at 2 a.m. and rephrasing the same question six times (generic chat screen, no logo or brand name); a Reminders list; a playlist name.
+- **E4 Two columns:** "what he said / what i heard" (extends outside vs inside).
+- **E5 Ranked:** "things that made me jealous this week, ranked" (people argue about the ranking without being asked).
+- **E6 Timestamps as the story:** "a timeline of tonight" in Notes (9:40 "heading out" … 1:12 a.m.).
+- **E7 Question title vs. statement title** for the same search phrase ("is it normal to be easily jealous?" vs. "signs i'm easily jealous").
+- **E8 One slide vs. two.**
+- **E9 Video version:** a screen recording of the note being typed, 8–10 s, loops, against the same post as photos.
+- **E10 Late-night slot:** move one TikTok post to 12:30 a.m. ET, when the 2 a.m. crowd is awake. Twice, then compare.
+- **E11 Guy narrator in text threads** (the home-for-the-holidays hit was a guy texting "her").
+- **E12 After launch only: Dubi's own screen as the phone artifact.** Slide 2 is a real Dubi screen (the sealed fear, the morning "it was fine") instead of Notes. This is the bridge from views to downloads.
+
 ## ⚠️ CRITICAL (Conor, Dec 14): the TikTok search map drives TikTok
 Read `docs/dubi-tiktok-search-map.md` in full before writing any TikTok post. Conor calls it "our bread and butter": jealousy has huge search demand and almost no creators ("jealousy feelings and reactions": 1.12M search popularity, only 397 creators). Every week:
 - At least half of TikTok posts target a topic from section 2 of the map. The caption opens with the words people search, said naturally, and slide 1 / frame 1 carries the same words.
