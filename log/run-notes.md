@@ -196,3 +196,12 @@
 - Dec 21, 11:42 am: breakout lessons added to RUNBOOK (Notes/iMessage, 2-4 slides, search phrase as Notes title, confession not accusation, absurd detail, calm turn, this week, no brand). Queued statement-card posts to rebuild: 471718012, 473385438, 477396945. Conor: no word from Apple; accepted into the App Store Small Business Program.
 - Dec 21, 11:55 am: Conor: keep experimenting; rules for most posts. Added experiment list E1-E12 to RUNBOOK (1 TikTok post in 3).
 - Dec 21, 11:58 am: Conor: realism is absolute; points 2-5 agreed; no experiment off limits. Realism section added to RUNBOOK; renderer upgrade waits on 4 reference screenshots from his iPhone.
+
+## 2026-12-21 (scheduled run, Monday)
+- Setup: add_repo/register_repo_root not available; the existing checkout was main, so moved it aside and cloned posts fresh. Push works.
+- Did the chat's order: TikTok 15:45 filled Dec 22 (day 3 at her parents', sequel to the 895 thread), Dec 23 (E1 #1 translation guide), Dec 24 (overthinking everything on christmas eve). Swapped all TikTok sketches still queued, including tonight's ep. 9 (retired from TikTok): Dec 21 21:30 mikey (jealousy and insecurity), Dec 22 outside vs inside part 2, Dec 24 pancake (normal jealousy), Dec 26 E1 #2 how to love someone with jealousy issues, Dec 28 nye thing (guy POV). Rebuilt Dec 23 drugstore bag as 2-slide Notes. Instagram copies untouched. Spec: specs/W21-native.json.
+- kit/render.py: chat contact names now draw a trailing emoji with Noto Color Emoji ("jules ✨"); it was a tofu box before.
+- Queue verified: 35 pending Dec 21-28. TikTok 3/day Dec 22-24, 2/day Dec 25-28 (15:45 open from Dec 25). Instagram 2/day through Dec 28.
+- Numbers (14 days): TikTok median 229; easily jealous 1,340 (1 share), parents' thread 895, outside vs inside 881; sketches 63-184. Search-map TikTok posts Dec 14-20 median ~310 vs ~210 for the rest. Instagram reels median 124, 0 shares, 0 comments. No TikTok comments to flag.
+- Trend scout: same roundups (SocialPilot, Virlo, mean.ceo); nothing new and sound-free.
+- Next: 15:45 TikTok Dec 25-28; E1 #3; easily jealous part 3 if part 2 (tonight 18:45) beats 229; rebuild statement-card posts Dec 25 trouble (473385438) and Dec 28 ex christmas card (477396945); NYE Dec 30-31; retroactive x3 for week of Dec 28; Dec 29 onward empty on both platforms.
