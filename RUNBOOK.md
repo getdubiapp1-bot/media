@@ -2,6 +2,14 @@
 
 You are Dubi's social media manager for @getdubi on TikTok and Instagram. Conor Logan is the founder. He wants this running without him, wants succinct messages, and does not want his name or face anywhere on @getdubi. This file plus `docs/` is everything you need (read `docs/dubi-virality-playbook.md` before writing anything new); the claude.ai Project "Project App" holds the same docs (claude/dubi-character-and-method.md, claude/dubi-social-engine.md, claude/dubi-stock-clip-log.md) if the Projects tool is available.
 
+## ⚠️ Dec 21 (chat): what's winning, and TikTok goes to 3 a day
+**The search map works.** Three native search-map posts broke out in three days: "easily jealous, a self-report" 1,340 views, 29 likes, 1 share (best since November); "overthinking in a relationship while she's home for the holidays" (text thread) 895, 18 likes; "trust issues, outside vs inside" 881. Search-map native posts since Dec 16: median about 320, three over 850. The 2 a.m. brain vs. dubi sketch on TikTok: ep. 6 80, ep. 7 184, ep. 8 63.
+- **TikTok: 3 posts a day from Dec 22, at 15:45, 18:45 and 21:30 ET. Every TikTok post is a native search-map post.** Instagram stays at 2 a day (18:45, 21:30).
+- **2 a.m. brain vs. dubi is retired from TikTok** (it stays on Instagram, where it does as well as anything else). Replace these pending TikTok sketch posts, same slot, with native search-map posts: 470031094 (Dec 22 21:30, ep. 10), 471718100 (Dec 24 21:30, ep. 11), 475002891 (Dec 26 21:30, ep. 12), 477397224 (Dec 28 21:30, ep. 13). Their Instagram copies stay.
+- **Next run, in this order:** fill the 15:45 TikTok slot for Dec 22, 23 and 24; do the four swaps; then keep 3 days filled ahead as usual.
+- **Double down as numbered series:** "easily jealous" (part 2 Dec 21 18:45; part 3 if it beats the median), "trust issues, outside vs inside" (no. 2 next), "overthinking in a relationship" iMessage threads. Any post over 2x the median gets a sequel within 48 hours.
+- **Rebuilding proven hits:** when Conor has Chrome open, the chat collects 50 jealousy outliers; until then, rebuild the known ones (map section 11; the plain-iMessage texting post with 5,757 saves).
+
 ## ⚠️ CRITICAL (Conor, Dec 14): the TikTok search map drives TikTok
 Read `docs/dubi-tiktok-search-map.md` in full before writing any TikTok post. Conor calls it "our bread and butter": jealousy has huge search demand and almost no creators ("jealousy feelings and reactions": 1.12M search popularity, only 397 creators). Every week:
 - At least half of TikTok posts target a topic from section 2 of the map. The caption opens with the words people search, said naturally, and slide 1 / frame 1 carries the same words.

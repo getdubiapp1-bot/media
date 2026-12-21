@@ -189,3 +189,7 @@
 - Numbers (14 days): TikTok median 229 views, 1 share (easily jealous), 0 comments. Instagram reels median 120, 0 shares, 0 comments. No comments to flag.
 - Trend scout: same roundups (SocialPilot, Virlo, mean.ceo); nothing new and sound-free.
 - Next: Dec 29 onward empty. Retroactive x3 for the week of Dec 28 (guy POV, what helped part 3, girlfriend-of), NYE Dec 30-31 (who they text at midnight), Jan 1-2 "new year, same 2 a.m. brain", trust issues no. 4, outside vs inside no. 2 (it's climbing). If part 2 also beats the median, make "easily jealous" a numbered series. Monday Dec 21 summary: A/B readout (Dec 15 note), native-reset read, search-map vs. the rest (search-map posts now include both breakouts).
+
+## 2026-12-21 (chat, 11:33 am)
+- Breakouts read: easily jealous 1,340, home-for-holidays thread 895, trust issues outside vs inside 881 (all search-map native). Sketch on TikTok 63-184.
+- Decided (Conor did not object to the Monday change): TikTok 3/day from Dec 22 (15:45, 18:45, 21:30), all search-map native; sketch retired from TikTok; 4 queued sketch posts to swap (ids in RUNBOOK). Trigger prompt updated for 3 TikTok slots.
