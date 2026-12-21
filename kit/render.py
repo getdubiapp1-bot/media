@@ -65,6 +65,25 @@ def notes(s):
         y += 20; block(d, 70, y, s["end"], font("SemiBold", 46), WHITE, 940)
     return im
 
+EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+def contact_name(im, d, name):
+    """Contact name under the avatar; a trailing emoji ("jake 🏈") is drawn with Noto Color Emoji when available."""
+    parts = name.rsplit(" ", 1)
+    emo = parts[1] if len(parts) == 2 and not parts[1].isascii() else None
+    f = font("Regular", 32)
+    if not emo or not os.path.exists(EMOJI_FONT):
+        txt = parts[0] if emo else name
+        d.text((W / 2, 170), txt, font=f, fill=WHITE, anchor="mm"); return
+    txt = parts[0]; es = 34
+    tw = d.textlength(txt + " ", font=f); total = tw + es
+    x0 = W / 2 - total / 2
+    d.text((x0, 170), txt, font=f, fill=WHITE, anchor="lm")
+    ef = ImageFont.truetype(EMOJI_FONT, 109)
+    tile = Image.new("RGBA", (136, 128), (0, 0, 0, 0))
+    ImageDraw.Draw(tile).text((0, 0), emo, font=ef, embedded_color=True)
+    tile = tile.crop(tile.getbbox() or (0, 0, 136, 128)).resize((es, es), Image.LANCZOS)
+    im.paste(tile, (int(x0 + tw), 170 - es // 2), tile)
+
 # ---- Chat thread ----
 def bubble(d, text, y, mine, f):
     lines = wrap(d, text, f, 640)
@@ -82,7 +101,7 @@ def chat(s):
     d.rectangle((0, 0, W, 210), fill=(18, 18, 18))
     d.ellipse((W / 2 - 50, 40, W / 2 + 50, 140), fill=SURF2)
     d.text((W / 2, 90), s["contact"][0].upper(), font=font("SemiBold", 48), fill=WHITE, anchor="mm")
-    d.text((W / 2, 170), s["contact"], font=font("Regular", 32), fill=WHITE, anchor="mm")
+    contact_name(im, d, s["contact"])
     f = font("Regular", 42); y = 260
     for m in s.get("msgs", []):
         if "time" in m:
