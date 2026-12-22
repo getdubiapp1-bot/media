@@ -1,0 +1,73 @@
+[
+ {
+  "id": "W22-easily-jealous-3",
+  "slides": [
+   {"type": "notes", "date": "Today 1:22 AM",
+    "title": "signs i’m easily jealous, part 3 (the holiday edition)",
+    "items": [
+     "his aunt said he was “such a catch” and i said “to who” out loud",
+     "he laughed at a text and i asked who it was in a normal voice. it was not a normal voice",
+     "his friend dana is coming to new year’s. i already dont like her outfit and i havent seen it",
+     "i got jealous of the gps lady. she said “you have arrived” and he said “thank you”"
+    ],
+    "end": "he says thank you to the gps lady every time."},
+   {"type": "notes", "date": "Edited 9:14 AM",
+    "title": "signs i’m working on it",
+    "items": [
+     "wrote “to who” in here instead of asking again",
+     "the text was his brother. a dog in a sweater",
+     "dana is bringing a dip"
+    ]}
+  ]
+ },
+ {
+  "id": "W22-trouble-v2",
+  "slides": [
+   {"type": "notes", "date": "Today 1:26 AM",
+    "title": "jealousy in a relationship, christmas night (a vent)",
+    "items": [
+     "a girl from his work texted him “merry christmas, trouble.”",
+     "it popped up while he was showing me pie photos",
+     "he is not trouble. he irons his pajamas",
+     "so there’s a version of him that’s trouble and she has met him"
+    ],
+    "end": "i said “cute” and ate a whole roll."},
+   {"type": "chat", "contact": "ben 🥧",
+    "msgs": [
+     {"time": "Today 9:02 AM"},
+     {"text": "ok asking once. why are you trouble", "me": true},
+     {"text": "lol i jammed the copier in march", "me": false},
+     {"text": "she has called me trouble ever since. its her whole bit", "me": false},
+     {"text": "that is the most you thing i have ever heard", "me": true, "read": "Read 9:04 AM"}
+    ]}
+  ]
+ },
+ {
+  "id": "W22-day-after",
+  "slides": [
+   {"type": "chat", "contact": "mara 🎄",
+    "msgs": [
+     {"time": "Yesterday 11:58 PM"},
+     {"text": "merry christmas!! did your mom like the scarf", "me": true},
+     {"text": "merry christmas", "me": false}
+    ],
+    "caption": "overthinking everything the day after christmas",
+    "caption_y": 980},
+   {"type": "notes", "date": "Today 1:40 AM",
+    "title": "what i have done with “merry christmas” (no exclamation point)",
+    "items": [
+     "read it 14 times",
+     "scrolled up to last christmas. she gave me four exclamtion points",
+     "typed “is everything ok” and deleted it four times"
+    ],
+    "end": "the scarf might have been ugly. i accept this."},
+   {"type": "chat", "contact": "mara 🎄",
+    "msgs": [
+     {"time": "Today 8:47 AM"},
+     {"text": "sorry fell asleep mid text, my grandpa made everyone play charades till midnight", "me": false},
+     {"text": "mom wore the scarf to church!!!!!", "me": false},
+     {"text": "!!!!!", "me": true, "read": "Delivered"}
+    ]}
+  ]
+ }
+]
