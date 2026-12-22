@@ -205,3 +205,13 @@
 - Numbers (14 days): TikTok median 229; easily jealous 1,340 (1 share), parents' thread 895, outside vs inside 881; sketches 63-184. Search-map TikTok posts Dec 14-20 median ~310 vs ~210 for the rest. Instagram reels median 124, 0 shares, 0 comments. No TikTok comments to flag.
 - Trend scout: same roundups (SocialPilot, Virlo, mean.ceo); nothing new and sound-free.
 - Next: 15:45 TikTok Dec 25-28; E1 #3; easily jealous part 3 if part 2 (tonight 18:45) beats 229; rebuild statement-card posts Dec 25 trouble (473385438) and Dec 28 ex christmas card (477396945); NYE Dec 30-31; retroactive x3 for week of Dec 28; Dec 29 onward empty on both platforms.
+
+## 2026-12-22 (scheduled run, Tuesday)
+- Setup: add_repo/register_repo_root not available; existing checkout was main, fetched posts and checked it out. Push works.
+- WINNER: "easily jealous, part 2" (Dec 21 18:45) 914 TikTok views, 20 likes, 1 share in under a day (median 243). It's now a numbered series. Part 3 "the holiday edition" (gps lady, dana's dip) at Dec 23 18:45 TikTok (481104593), within 48 h; Instagram reel Dec 29 18:45 (481104640). To make room, "what i wish she knew" moved Dec 23 18:45 -> Dec 25 15:45 (new id 481104181), which also fills that open slot.
+- Filled Dec 26 15:45: "overthinking everything the day after christmas" thread (guy POV, scarf, "!!!!!") 481104616.
+- Rebuilt Dec 25 21:30 trouble (was 5 statement cards) as Notes vent + thread where she asks once (copier joke). New id 481104661. Spec: specs/W22-native.json.
+- Queue verified: 34 pending Dec 22-29. TikTok 3/day through Dec 26, 2/day Dec 27-28. Instagram 2/day through Dec 28, plus Dec 29 18:45.
+- Numbers (14 days): TikTok median 243; 2 shares total (both easily jealous), 0 comments. Dec 21 21:30 mikey 128 at ~17 h. Instagram reels median 124, 0 shares, 0 comments; Dec 21 breaking #ex shows 0 views (reporting lag?). No comments to flag.
+- Trend scout: same roundups (Virlo Dec 2026, SocialPilot, mean.ceo); nothing new and sound-free.
+- Next: TikTok 15:45 Dec 27-28; Dec 29 onward (TikTok x3, Instagram 21:30); E1 #3 (needed before judging E1); easily jealous part 4 if part 3 beats the median; rebuild Dec 28 ex christmas card (477396945, 5 cards); NYE Dec 30-31; retroactive x3 for week of Dec 28; trust issues outside vs inside no. 3 if part 2 does well. Details used: gps lady, dana's dip, copier, scarf, charades.
