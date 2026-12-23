@@ -56,10 +56,18 @@ def notes(s):
     y = block(d, 70, y, s["title"], font("Bold", 62), WHITE, 940, 1.15) + 30
     fi = font("Regular", 44)
     for it in s["items"]:
-        lines = wrap(d, it, fi, 860)
-        d.ellipse((78, y + 18, 92, y + 32), fill=WHITE)
+        # an item may be {"text": ..., "strike": true} (E2 edited note: struck-through grey line)
+        strike = isinstance(it, dict) and it.get("strike")
+        txt = it["text"] if isinstance(it, dict) else it
+        col = GREY if strike else WHITE
+        lines = wrap(d, txt, fi, 860)
+        d.ellipse((78, y + 18, 92, y + 32), fill=col)
         for ln in lines:
-            d.text((120, y), ln, font=fi, fill=WHITE); y += 58
+            d.text((120, y), ln, font=fi, fill=col)
+            if strike:
+                lw = d.textlength(ln, font=fi)
+                d.line((120, y + 28, 120 + lw, y + 28), fill=col, width=3)
+            y += 58
         y += 22
     if s.get("end"):
         y += 20; block(d, 70, y, s["end"], font("SemiBold", 46), WHITE, 940)

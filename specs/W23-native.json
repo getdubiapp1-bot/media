@@ -1,0 +1,139 @@
+[
+ {
+  "id": "W23-mikey-2",
+  "slides": [
+   {"type": "notes", "date": "Today 11:52 PM",
+    "title": "jealousy and insecurity, night 4 in his hometown (christmas eve)",
+    "items": [
+     "his grandma keeps calling me “the new one.” so there was an old one",
+     "a woman named tara dropped off cookies “like every year.” i have been here for zero years",
+     "he ate three of tara’s cookies. i counted. i was jealous of a cookie"
+    ],
+    "end": "i am the guest who counts cookies."},
+   {"type": "notes", "date": "Today 8:40 AM",
+    "title": "what i know now",
+    "items": [
+     "tara is 71. she brings cookies to the whole street",
+     "grandma also calls his dad’s truck “the new one.” it’s from 2009",
+     "i ate four of tara’s cookies"
+    ]}
+  ]
+ },
+ {
+  "id": "W23-field-guide",
+  "slides": [
+   {"type": "notes", "date": "Today 11:15 PM",
+    "title": "dating someone who’s easily jealous: a field guide (from me, for you)",
+    "items": [
+     "if i say “who’s that” in a high voice, i’m fine. i just need a minute and a snack",
+     "i will not look at your phone. i will look at it face down on the counter like it owes me money",
+     "if i go quiet at a party, say my name and hand me somthing to hold",
+     "it’s never about you. it’s a 2 a.m. thing and you’re asleep for it"
+    ],
+    "end": "you’re doing great. i’m doing my best."},
+   {"type": "notes", "date": "Today 11:19 PM",
+    "title": "things that help (short list)",
+    "items": [
+     "the boring version first. “it’s kyle from work, about the printer”",
+     "a hand on my back when we walk in somewhere",
+     "letting me ask once"
+    ],
+    "end": "that’s the whole manual. there’s no warranty."}
+  ]
+ },
+ {
+  "id": "W23-ex-card-v2",
+  "slides": [
+   {"type": "notes", "date": "Today 1:20 AM",
+    "title": "jealous of his ex: her christmas card is on his mom’s fridge",
+    "items": [
+     "she still sends his mom a card every year. it’s at eye level",
+     "she signed it “love, the hendersons.” there are hendersons now",
+     "the only photo of me up there has my eyes closed. it’s under a pizza magnet",
+     "i moved her card one inch to the left. then i moved it back"
+    ],
+    "end": "i am a grown woman with a 401k."},
+   {"type": "notes", "date": "Today 9:05 AM",
+    "title": "what i know now",
+    "items": [
+     "his mom keeps every card she gets. the dentist’s is up there too",
+     "she asked if we’d send one next year. “with your eyes open this time”"
+    ]}
+  ]
+ },
+ {
+  "id": "W23-long",
+  "slides": [
+   {"type": "chat", "contact": "nina 🍊",
+    "msgs": [
+     {"time": "Today 10:48 PM"},
+     {"text": "home! how was the drive", "me": true},
+     {"text": "long", "me": false},
+     {"text": "good night", "me": false}
+    ],
+    "caption": "overthinking in a relationship, first night back after the holidays",
+    "caption_y": 860},
+   {"type": "notes", "date": "Today 1:12 AM",
+    "title": "things “long” could mean",
+    "items": [
+     "the drive was long",
+     "the holidays were long",
+     "us. we are the long thing",
+     "me. i’m long. i’m a lot"
+    ],
+    "end": "i have reread “long” longer than she drove."},
+   {"type": "chat", "contact": "nina 🍊",
+    "msgs": [
+     {"time": "Today 8:31 AM"},
+     {"text": "sorry i was dead. 9 hours and my brother played one podcast the whole way", "me": false},
+     {"text": "it was about canals", "me": false},
+     {"text": "how many canals", "me": true},
+     {"text": "ALL of them", "me": false},
+     {"text": "i missed you", "me": true, "read": "Read 8:33 AM"}
+    ]}
+  ]
+ },
+ {
+  "id": "W23-retro-wifi",
+  "slides": [
+   {"type": "notes", "date": "Today 12:58 AM",
+    "title": "how to get over retroactive jealousy, part 3 (his mom’s wifi)",
+    "items": [
+     "the wifi at his mom’s house is still named after his ex. i had to type her name to get online",
+     "i didn’t ask one question about it, which took my entire body",
+     "i wrote it in here instead. it’s one sentence. my brain made it a movie"
+    ],
+    "end": "i am on the wifi. we are all on the wifi."},
+   {"type": "notes", "date": "Today 9:20 AM",
+    "title": "what actually helped",
+    "items": [
+     "said “that one’s weird for me” once. he laughed. nobody in that house knows the router password",
+     "noticed it’s loudest when i’m tired and in someone else’s house",
+     "the router is from 2016. it has outlived a lot of things"
+    ]}
+  ]
+ },
+ {
+  "id": "W23-edited-note",
+  "slides": [
+   {"type": "notes", "date": "Today 1:36 AM",
+    "title": "jealousy vent, 2 days before new year’s",
+    "items": [
+     "i asked about new year’s and he said “we’ll see.” we’ll see WHAT",
+     "his work friend sloane posted a countdown. 2 days. why is she counting",
+     "i planned an outfit for a party im not sure im invited to",
+     "i timed how long his goodnight text took. 14 seconds. normal? unclear"
+    ],
+    "end": "i am fine. i am a fine person."},
+   {"type": "notes", "date": "Edited 9:03 AM",
+    "title": "jealousy vent, 2 days before new year’s",
+    "items": [
+     {"text": "i asked about new year’s and he said “we’ll see.” we’ll see WHAT", "strike": true},
+     {"text": "his work friend sloane posted a countdown. 2 days. why is she counting", "strike": true},
+     {"text": "i planned an outfit for a party im not sure im invited to", "strike": true},
+     {"text": "i timed how long his goodnight text took. 14 seconds. normal? unclear", "strike": true},
+     "“we’ll see” = he was nervous to ask if i’d come to his brother’s. i said yes before he finished"
+    ]}
+  ]
+ }
+]
