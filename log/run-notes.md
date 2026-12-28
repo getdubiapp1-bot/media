@@ -276,3 +276,4 @@
 - Dec 28, 3:02 pm: Conor: make post text juicier, higher emotional stakes. Added RUNBOOK Juice rules; rebuilt Dec 29 TikTok 15:45 mikey-4, 18:45 retro-wifi (+IG 21:30 reel), 21:30 edited-note as W29-*-j.
 - Dec 28, 3:07 pm: Conor: be unafraid of playing with emotions and being clickbaity. Added clickbait rules + E13 cliffhanger; rewrote Dec 29 TikTok captions/titles and IG caption.
 - Dec 28, 3:11 pm: Conor sent 4 iOS 26 reference screenshots. Built kit/phone26.py + kit/ios26 assets (cleaned). Rebuilt Dec 29 posts in the new look (W29-*-r).
+- Dec 28, 3:41 pm: Conor: battery always red under 20%; dates dynamic. phone26 now takes post_date + slide time; battery 2-19 draining. Re-rendered W29-*-r.

@@ -3,17 +3,19 @@
 Usage: python3 kit/phone26.py spec.json outdir/
 spec: list of posts {"id": ..., "slides": [slide, ...]}; each slide is one of:
 
-  notes  {"type": "notes", "clock": "1:37", "battery": 19, "focus": true,
-          "date": "December 29, 2026 at 1:37 AM", "title": "...",
+  post:  {"id": ..., "post_date": "2026-12-29", "slides": [...]}   (or pass --date YYYY-MM-DD)
+  notes  {"type": "notes", "time": "1:37 AM", "day": 0, "focus": true, "title": "...",
           "items": ["...", {"text": "...", "strike": true}], "end": "...",
           "keyboard": false}            # keyboard true = editing view (yellow check, keyboard up)
-  thread {"type": "thread", "clock": "2:14", "battery": 31, "focus": true,
+  thread {"type": "thread", "time": "2:14 AM", "focus": true,
           "contact": "Mikey", "initials": "M", "unread": 214,
-          "msgs": [{"time": "Today 1:52 AM"}, {"text": "...", "me": true}, {"text": "..."}],
+          "msgs": [{"time": "11:40 PM", "day": -1}, {"text": "...", "me": true}, {"time": "1:52 AM"}, {"text": "..."}],
           "receipt": "Read 1:58 AM", "silenced": "Mikey", "draft": "do you wish you never left"}
 
-Clock defaults to the time in "date" (notes) or the last {"time"} (thread). Battery defaults
-to a level picked from the post id, so posts don't all show the same battery.
+Dates follow the post's own date: a slide's "time" lands on the post date, or the evening before
+for times from 2 PM ("day" overrides: -1 = the day before). The Notes date line, the status-bar clock
+and thread stamps ("Today", "Yesterday", weekday) are all worked out from it, so a post that moves to
+another day must be re-rendered. Battery (Conor, Dec 28): always red, under 20%, draining slide to slide.
 Run kit/ios26_build_assets.py once to make kit/ios26/ from the reference screenshots.
 """
 import json, os, re, sys, zlib
@@ -83,7 +85,7 @@ def draw_battery(im, level):
         im.paste(asset("status_battery19.png"), (1086, 40))
         return
     from PIL import ImageChops
-    x0, y0, x1, y1 = 1093, 53, 1172, 97
+    x0, y0, x1, y1 = 1093, 53, 1178, 97
     body = Image.new("L", im.size, 0)
     ImageDraw.Draw(body).rounded_rectangle((x0, y0, x1, y1), radius=14, fill=255)
     bar = Image.new("L", im.size, 0)
@@ -91,10 +93,10 @@ def draw_battery(im, level):
     ImageDraw.Draw(bar).rectangle((x0, y0, x0 + fw, y1), fill=255)
     filled = ImageChops.multiply(body, bar)
     low = level <= 20
-    im.paste((78, 78, 80), (0, 0), body)
+    im.paste((76, 76, 76), (0, 0), body)
     im.paste((255, 56, 60) if low else WHITE, (0, 0), filled)
-    ImageDraw.Draw(im).rounded_rectangle((1176, 67, 1182, 83), radius=3, fill=(78, 78, 80))
-    f = font("Bold", 39)
+    ImageDraw.Draw(im).rounded_rectangle((1181, 70, 1187, 82), radius=4, fill=(76, 76, 76))
+    f = font("Bold", 41)
     s = str(level)
     num = Image.new("L", im.size, 0)
     b = f.getbbox(s)
@@ -106,17 +108,67 @@ def draw_battery(im, level):
     im.paste((255, 255, 255) if low else (0, 0, 0), (0, 0), on_fill)
 
 
-def battery_for(pid):
-    return [19, 31, 42, 47, 58, 63, 71, 84, 12, 26][zlib.crc32(pid.encode()) % 10]
+def battery_for(pid, idx, given=None):
+    """Conor (Dec 28): the battery is always red, under 20%. It drains slide to slide."""
+    if given is not None and 1 <= given <= 19:
+        return given
+    if given is not None:
+        print(f"note {pid} slide {idx + 1}: battery {given} ignored (always under 20)")
+    start = 9 + zlib.crc32(pid.encode()) % 11            # 9..19
+    drop = sum(1 + (zlib.crc32(f"{pid}{k}".encode()) % 4) for k in range(idx))
+    return max(2, start - drop)
+
+
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
+          "September", "October", "November", "December"]
+
+
+def parse_time(t):
+    m = re.match(r"\s*(\d{1,2}):(\d{2})\s*([AaPp][Mm])", t)
+    h, mi, ap = int(m.group(1)), int(m.group(2)), m.group(3).upper()
+    return h, mi, ap
+
+
+def default_day(t):
+    h, mi, ap = parse_time(t)
+    # posts go out in the afternoon/evening: anything from 2 PM on was written the evening before
+    return -1 if (ap == "PM" and h != 12 and h >= 2) else 0
+
+
+def slide_day(s, post_date):
+    import datetime as dt
+    return post_date + dt.timedelta(days=s.get("day", default_day(s["time"])))
+
+
+def notes_date(day, t):
+    return f"{MONTHS[day.month - 1]} {day.day}, {day.year} at {t.strip().upper()}"
+
+
+def stamp(label_day, shot_day, t):
+    import datetime as dt
+    n = (shot_day - label_day).days
+    t = t.strip().upper()
+    if n == 0:
+        return f"Today {t}"
+    if n == 1:
+        return f"Yesterday {t}"
+    if 1 < n < 7:
+        return f"{label_day.strftime('%A')} {t}"
+    return f"{label_day.strftime('%a')}, {MONTHS[label_day.month - 1][:3]} {label_day.day} at {t}"
 
 
 # ---------- Notes ----------
-def notes(s, pid):
+def notes(s, pid, idx=0, post_date=None):
     edit = s.get("keyboard")
     im = asset("notes_edit_base.png" if edit else "notes_base.png")
     d = ImageDraw.Draw(im)
+    if s.get("time"):
+        if post_date is None:
+            raise SystemExit(f"{pid}: slides use 'time', so the post needs a post_date (or --date)")
+        s = dict(s, date=notes_date(slide_day(s, post_date), s["time"]))
     clock = s.get("clock") or clock_from(s.get("date"))
-    draw_status(im, clock, s.get("battery", battery_for(pid)), s.get("focus", True))
+    draw_status(im, clock, battery_for(pid, idx, s.get("battery")), s.get("focus", True))
+    print(f"  {pid} slide {idx + 1}: {s.get('date')}")
     y = 322
     if not edit:
         fd = font("Regular", 43)
@@ -184,11 +236,24 @@ def bubble(w, h, me, tail):
     return out
 
 
-def thread(s, pid):
+def thread(s, pid, idx=0, post_date=None):
     im = Image.new("RGB", (W, H), (0, 0, 0))
     d = ImageDraw.Draw(im)
     fb, fts, ftr = font("Regular", 48), font("SemiBold", 34), font("Regular", 34)
     msgs = s.get("msgs", [])
+    if s.get("time"):
+        if post_date is None:
+            raise SystemExit(f"{pid}: slides use 'time', so the post needs a post_date (or --date)")
+        shot = slide_day(s, post_date)
+        fixed = []
+        for m in msgs:
+            if "time" in m and re.match(r"^\s*\d{1,2}:\d{2}\s*[AaPp][Mm]\s*$", m["time"]):
+                lday = shot + __import__("datetime").timedelta(days=m.get("day", 0))
+                m = dict(m, time=stamp(lday, shot, m["time"]))
+            fixed.append(m)
+        msgs = fixed
+        s = dict(s, clock=s.get("clock") or clock_from(s["time"]))
+        print(f"  {pid} slide {idx + 1}: screenshot {shot} {s['time']}; " + ", ".join(m["time"] for m in msgs if "time" in m))
     # lay out from the bottom up, like a thread scrolled to the latest message
     blocks = []
     for i, m in enumerate(msgs):
@@ -300,20 +365,27 @@ def thread(s, pid):
         snd = Image.open(os.path.join(A, "msg_send.png"))
         im.paste(snd, (1085, 1665), snd)
     draw_status(im, s.get("clock") or clock_from(next((m["time"] for m in reversed(msgs) if "time" in m), ""), "2:14"),
-                s.get("battery", battery_for(pid)), s.get("focus", True))
+                battery_for(pid, idx, s.get("battery")), s.get("focus", True))
     return im
 
 
-def render(spec_path, outdir):
+def render(spec_path, outdir, date=None):
+    import datetime as dt
     posts = json.load(open(spec_path))
     for p in posts:
+        pd = p.get("post_date") or date
+        pd = dt.date.fromisoformat(pd) if pd else None
         od = os.path.join(outdir, p["id"])
         os.makedirs(od, exist_ok=True)
-        for i, s in enumerate(p["slides"], 1):
-            im = {"notes": notes, "thread": thread}[s["type"]](s, p["id"])
-            im.save(os.path.join(od, f"{i:02d}.jpg"), quality=92)
+        for i, s in enumerate(p["slides"]):
+            if s.get("date") and pd and not s.get("time"):
+                print(f"WARNING {p['id']} slide {i + 1}: fixed date '{s['date']}'; use 'time' so it follows the post date")
+            im = {"notes": notes, "thread": thread}[s["type"]](s, p["id"], i, pd)
+            im.save(os.path.join(od, f"{i + 1:02d}.jpg"), quality=92)
     print("ok", len(posts))
 
 
 if __name__ == "__main__":
-    render(sys.argv[1], sys.argv[2])
+    a = sys.argv[1:]
+    date = a[a.index("--date") + 1] if "--date" in a else None
+    render(a[0], a[1], date)
