@@ -40,7 +40,7 @@ TikTok says these searchers want practical ways to reduce it: coping tools, a ch
 
 ## 5. For the designer
 1. **What wins on TikTok looks like a real phone:** plain black cards with one line, Notes-app lists, iMessage threads. Plain text-message posts get saved heavily (one had 5,757 saves). Share cards and marketing images should look like something from a person's phone, not a polished ad.
-2. **The audience is mostly young women.** Black is the default theme (Conor's call, Dec 10). Earlier feedback called black, white and red "too masculine". The softer themes should stay easy to find. Flag any change to Conor rather than making it.
+2. **The audience is mostly young women.** Blush is the default theme (Conor's call, Dec 24; it was Black from Dec 10). That fits this audience.
 3. **Screenshots and store copy should use the searched phrases** from section 2, with the same voice as the app: personal, not a lecture. On TikTok, "what actually helped me" beats "5 tips".
 4. **Keep the cast adult and the pronouns flexible.** About 2 in 3 social posts are told by a woman worried about "him". The app stays name-first and gender-neutral.
 
