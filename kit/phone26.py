@@ -4,7 +4,7 @@ Usage: python3 kit/phone26.py spec.json outdir/
 spec: list of posts {"id": ..., "slides": [slide, ...]}; each slide is one of:
 
   post:  {"id": ..., "post_date": "2026-12-29", "slides": [...]}   (or pass --date YYYY-MM-DD)
-  notes  {"type": "notes", "time": "1:37 AM", "day": 0, "focus": true, "date_line": true, "title": "...",
+  notes  {"type": "notes", "time": "1:37 AM", "day": 0, "focus": true, "title": "...",
           "items": ["...", {"text": "...", "strike": true}], "end": "...",
           "keyboard": false}            # keyboard true = editing view (yellow check, keyboard up)
   thread {"type": "thread", "time": "2:14 AM", "focus": true,
@@ -174,7 +174,7 @@ def notes(s, pid, idx=0, post_date=None):
     clock = s.get("clock") or clock_from(s.get("date"))
     draw_status(im, clock, battery_for(pid, idx, s.get("battery")), s.get("focus", True), signal_for(pid))
     print(f"  {pid} slide {idx + 1}: {s.get('date')}")
-    show_date = (not edit) and s.get("date_line", True)
+    show_date = (not edit) and s.get("date_line", False)   # Conor, Dec 28: realism, real notes with text show no date line
     if show_date:
         fd = font("Regular", 43)
         ds = s.get("date", "")
