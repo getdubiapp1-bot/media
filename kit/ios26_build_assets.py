@@ -1,6 +1,6 @@
 """Build clean iOS 26 dark-mode assets from Conor's reference screenshots (Dec 28).
 
-Usage: python3 kit/ios26_build_assets.py /path/to/refs   (refs: note.png, note_edit.png, thread.png, compose.png, 1284x2778)
+Usage: python3 kit/ios26_build_assets.py /path/to/refs   (refs: note.png, note_text.png, note_edit.png, thread.png, compose.png, 1284x2778)
 Writes kit/ios26/*.png. The raw screenshots hold personal details and are never committed;
 everything written here has names, initials, message text and ghosts painted out.
 """
@@ -36,12 +36,14 @@ save(note.crop((255, 46, 310, 106)), "status_moon.png")
 save(note.crop((1086, 40, 1195, 110)), "status_battery19.png")
 
 # --- Notes, reading view: top bar + bottom toolbar, no time, no date, no battery ---
-nb = note.copy()
+# from the note with text (note_text.png, Dec 28): its share and compose icons are lit, unlike an empty note's
+nb = load("note_text.png").copy()
+black(nb, (0, 285, 1284, 2340))     # the note's own text
 black(nb, (100, 30, 330, 120))      # time + moon
 black(nb, (1086, 40, 1200, 112))    # battery (drawn per post)
-black(nb, (300, 300, 990, 365))     # date line
 black(nb, (915, 40, 1080, 110))     # signal/wifi pasted back per post
 save(nb, "notes_base.png")
+save(load("note_text.png").crop((915, 40, 1080, 110)), "status_signal_full_wifi.png")
 
 # --- Notes, editing view: yellow check, formatting bar, keyboard ---
 eb = edit.copy()

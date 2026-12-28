@@ -4,7 +4,7 @@ Usage: python3 kit/phone26.py spec.json outdir/
 spec: list of posts {"id": ..., "slides": [slide, ...]}; each slide is one of:
 
   post:  {"id": ..., "post_date": "2026-12-29", "slides": [...]}   (or pass --date YYYY-MM-DD)
-  notes  {"type": "notes", "time": "1:37 AM", "day": 0, "focus": true, "title": "...",
+  notes  {"type": "notes", "time": "1:37 AM", "day": 0, "focus": true, "date_line": true, "title": "...",
           "items": ["...", {"text": "...", "strike": true}], "end": "...",
           "keyboard": false}            # keyboard true = editing view (yellow check, keyboard up)
   thread {"type": "thread", "time": "2:14 AM", "focus": true,
@@ -26,6 +26,7 @@ A = os.path.join(HERE, "ios26")
 FD = os.path.join(HERE, "fonts")
 W, H = 1284, 2778
 WHITE, GRAY, PURPLE = (255, 255, 255), (141, 141, 147), (109, 124, 255)
+INK = (220, 220, 220)   # Notes text in dark mode (measured on Conor's note, Dec 28)
 
 
 def font(name, size):
@@ -61,7 +62,7 @@ def clock_from(s, default="2:14"):
     return m.group(1) if m else default
 
 
-def draw_status(im, clock, battery, focus=True):
+def draw_status(im, clock, battery, focus=True, signal="status_signal_wifi.png"):
     d = ImageDraw.Draw(im)
     # time: Inter SemiBold, a touch narrower to match SF digits (measured: 42px tall at x=141)
     f = font("SemiBold", 57)
@@ -76,7 +77,7 @@ def draw_status(im, clock, battery, focus=True):
     if focus:
         moon = asset("status_moon.png")
         im.paste(moon, (x + 12, 46))
-    im.paste(asset("status_signal_wifi.png"), (915, 40))
+    im.paste(asset(signal), (915, 40))
     draw_battery(im, battery)
 
 
@@ -117,6 +118,10 @@ def battery_for(pid, idx, given=None):
     start = 9 + zlib.crc32(pid.encode()) % 11            # 9..19
     drop = sum(1 + (zlib.crc32(f"{pid}{k}".encode()) % 4) for k in range(idx))
     return max(2, start - drop)
+
+
+def signal_for(pid):
+    return "status_signal_full_wifi.png" if zlib.crc32((pid + "sig").encode()) % 2 else "status_signal_wifi.png"
 
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
@@ -167,41 +172,44 @@ def notes(s, pid, idx=0, post_date=None):
             raise SystemExit(f"{pid}: slides use 'time', so the post needs a post_date (or --date)")
         s = dict(s, date=notes_date(slide_day(s, post_date), s["time"]))
     clock = s.get("clock") or clock_from(s.get("date"))
-    draw_status(im, clock, battery_for(pid, idx, s.get("battery")), s.get("focus", True))
+    draw_status(im, clock, battery_for(pid, idx, s.get("battery")), s.get("focus", True), signal_for(pid))
     print(f"  {pid} slide {idx + 1}: {s.get('date')}")
-    y = 322
-    if not edit:
+    show_date = (not edit) and s.get("date_line", True)
+    if show_date:
         fd = font("Regular", 43)
         ds = s.get("date", "")
         d.text(((W - text_w(fd, ds)) // 2 - fd.getbbox(ds)[0], 314 - fd.getbbox("D")[1]), ds, font=fd, fill=GRAY)
-        y = 404
-    x0, maxw = 88, W - 88 - 80
+    x0, maxw = 86, W - 86 - 80
     ft, fb = font("Bold", 80), font("Regular", 48)
     bottom = 1600 if edit else 2330
+    cap_t, cap_b = ft.getbbox("A")[1], fb.getbbox("A")[1]
+    y = (430 if show_date else 347)            # cap top of the title
     if s.get("title"):
         for ln in wrap(ft, s["title"], maxw):
-            d.text((x0, y), ln, font=ft, fill=WHITE)
-            y += 96
-        y += 14
+            d.text((x0, y - cap_t), ln, font=ft, fill=INK)
+            y += 97
+        y += 24
+    else:
+        y += 0
     bx, tx = x0 + 6, x0 + 52
     for it in s.get("items", []):
         t, strike = (it, False) if isinstance(it, str) else (it["text"], it.get("strike", False))
         lines = wrap(fb, t, W - tx - 80)
-        d.text((bx, y), "•", font=fb, fill=WHITE)
+        d.text((bx, y - cap_b), "•", font=fb, fill=INK)
         for ln in lines:
-            d.text((tx, y), ln, font=fb, fill=WHITE)
+            d.text((tx, y - cap_b), ln, font=fb, fill=INK)
             if strike:
-                ly = y + 36
-                d.line((tx, ly, tx + text_w(fb, ln) + 4, ly), fill=WHITE, width=3)
-            y += 64
-        y += 6
+                ly = y + 20
+                d.line((tx, ly, tx + text_w(fb, ln) + 4, ly), fill=INK, width=3)
+            y += 66
+        y += 12
     if s.get("end"):
-        y += 64
+        y += 78
         for ln in wrap(fb, s["end"], maxw):
-            d.text((x0, y), ln, font=fb, fill=WHITE)
-            y += 64
+            d.text((x0, y - cap_b), ln, font=fb, fill=INK)
+            y += 66
     if edit:  # caret after the last text
-        d.rectangle((x0 if not s.get("end") else x0, y + 4, x0 + 5, y + 62), fill=(219, 176, 60))
+        d.rectangle((x0, y - 12, x0 + 5, y + 50), fill=(219, 176, 60))
     if y > bottom:
         print(f"WARNING {pid}: notes text runs to y={y}, past {bottom}")
     return im
@@ -365,7 +373,7 @@ def thread(s, pid, idx=0, post_date=None):
         snd = Image.open(os.path.join(A, "msg_send.png"))
         im.paste(snd, (1085, 1665), snd)
     draw_status(im, s.get("clock") or clock_from(next((m["time"] for m in reversed(msgs) if "time" in m), ""), "2:14"),
-                battery_for(pid, idx, s.get("battery")), s.get("focus", True))
+                battery_for(pid, idx, s.get("battery")), s.get("focus", True), signal_for(pid))
     return im
 
 

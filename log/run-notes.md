@@ -277,3 +277,4 @@
 - Dec 28, 3:07 pm: Conor: be unafraid of playing with emotions and being clickbaity. Added clickbait rules + E13 cliffhanger; rewrote Dec 29 TikTok captions/titles and IG caption.
 - Dec 28, 3:11 pm: Conor sent 4 iOS 26 reference screenshots. Built kit/phone26.py + kit/ios26 assets (cleaned). Rebuilt Dec 29 posts in the new look (W29-*-r).
 - Dec 28, 3:41 pm: Conor: battery always red under 20%; dates dynamic. phone26 now takes post_date + slide time; battery 2-19 draining. Re-rendered W29-*-r.
+- Dec 28, 3:43 pm: Conor sent a note with text. Calibrated Notes: title Inter Bold 80 (matches), body 48, paragraphs 78px, lines 66px, text color 220, x 86; notes base now from the text note (lit share/compose icons); 2 signal variants.
