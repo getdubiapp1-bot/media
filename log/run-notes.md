@@ -273,3 +273,4 @@
 - Dec 28, 2:42 pm (chat): deep read added to RUNBOOK (belonging, harmless targets, fact reveal, moving characters, private engagement); E1 dropped. Research brief section 7 added for PM/designer.
 - Dec 28, 2:51 pm: Conor favors rules 3 (fact reveal) and 4 (moving characters); belonging is a lane (~1 in 3, tagged), not every post. Shares = headline number.
 - Dec 28, 2:54 pm: Conor: be in better communication with the PM agent. Read delulu-decisions.md (rejection Dec 25, 2.5.4 background audio; fixed in 2.36.0; resubmission waits on Dec 28 notes; Blush default). Added RUNBOOK section, docs/dubi-social-status.md (Project doc), trigger step 0 to read the decisions log.
+- Dec 28, 3:02 pm: Conor: make post text juicier, higher emotional stakes. Added RUNBOOK Juice rules; rebuilt Dec 29 TikTok 15:45 mikey-4, 18:45 retro-wifi (+IG 21:30 reel), 21:30 edited-note as W29-*-j.
