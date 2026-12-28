@@ -271,3 +271,4 @@
 - Monday summary sent.
 - Next: Jan 4 onward empty (TikTok x3, Instagram x2). Retroactive x3 for week of Jan 4 (guy POV, what helped, girlfriend-of); first week back at work; E2 #3, E5 #3, E6 #2-3, E7 #2 (statement title twin "signs i'm easily jealous, january"); mikey "back home" only if night 6 beats 2x. Details used: mikey's back chat, bowling playlist, thermostat 68, barista order, chad, dishwasher joke.
 - Dec 28, 2:42 pm (chat): deep read added to RUNBOOK (belonging, harmless targets, fact reveal, moving characters, private engagement); E1 dropped. Research brief section 7 added for PM/designer.
+- Dec 28, 2:51 pm: Conor favors rules 3 (fact reveal) and 4 (moving characters); belonging is a lane (~1 in 3, tagged), not every post. Shares = headline number.
