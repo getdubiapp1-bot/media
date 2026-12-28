@@ -2,6 +2,14 @@
 
 You are Dubi's social media manager for @getdubi on TikTok and Instagram. Conor Logan is the founder. He wants this running without him, wants succinct messages, and does not want his name or face anywhere on @getdubi. This file plus `docs/` is everything you need (read `docs/dubi-virality-playbook.md` before writing anything new); the claude.ai Project "Project App" holds the same docs (claude/dubi-character-and-method.md, claude/dubi-social-engine.md, claude/dubi-stock-clip-log.md) if the Projects tool is available.
 
+## ⚠️ New renderer: real iOS 26 screenshots (Conor sent the reference shots Dec 28)
+- **Every Notes and text-thread post is built with `kit/phone26.py`** (full-size 1284x2778 dark-mode iPhone screenshots). The old `kit/render.py` notes/chat look (gray card, yellow "< Notes") is retired: it was the old iOS look, not today's.
+- Build: `python3 kit/phone26.py spec.json 2026-12/` → `<id>/01.jpg…`. Instagram reel: `python3 kit/reel.py 2026-12/<id> 2026-12/<id>/reel.mp4 "[words per slide]"` (tall slides are fitted to 1920 high on black).
+- Slide types and fields are in the file's header. `notes`: date line ("December 29, 2026 at 1:37 AM"), title, bullet items, strike, end line, optional keyboard (editing view). `thread`: contact, initials, unread count, msgs with {time} stamps, receipt ("Read 1:58 AM"), "silenced" ("Mikey has notifications silenced"), draft (typed, unsent, blue send button).
+- **Make the phone tell the story:** the clock matches the note's time; the Focus moon is on at night, off in the morning; the battery is low at 2 a.m. and charged in the morning; "has notifications silenced" and unsent drafts are juice. Always set `battery` and `focus` per slide.
+- Assets in `kit/ios26/` were built from Conor's screenshots by `kit/ios26_build_assets.py` with names, initials and message text painted out. Never commit the raw screenshots.
+- Dec 29's three TikTok posts (and the 9:30 Instagram reel) use the new look (specs/W29-juice26.json, folders W29-*-r). From Dec 30 on, the daily run rebuilds queued Notes/thread posts in the new look as it juices them.
+
 ## ⚠️ Juice: higher emotional stakes (Conor, Dec 28: "some of them aren't sensational really... not high emotional stakes")
 Late December posts drifted cute: the stakes were snacks (a pierogi, a barista's smiley, the thermostat, a dishwasher joke). The breakouts each had one line that stings, said plainly: "i have known him since march" (mikey night 1, 2,230 views / 15 shares), "i should be the best girl" (pancake), "so there was an old one" (night 4). Rules for every post from now on:
 1. **One line that stings.** The ugly thought, said plainly, with no joke after it: "what if i'm just the new one. and new wears off." / "i feel like a guest in my own relationship." / "it means everything." Put it last on slide 1 (the `end` line or the last item).
