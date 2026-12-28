@@ -48,3 +48,10 @@ TikTok says these searchers want practical ways to reduce it: coping tools, a ch
 - These are 7-day snapshots from one week in December, during the holidays.
 - Search popularity is TikTok's own index, not a count of searches.
 - The country split comes from tapping View all under Viewer insights. The region filter itself only offers some Asian countries.
+
+## 7. What the first breakouts say about the customer (Dec 28)
+From the social chat's read of the December winners (best post: 2,230 views, 15 shares). For the project manager and designer:
+- **The fear under jealousy is often belonging, not cheating.** The biggest hits are about being "the new one" in a partner's world: his family, his hometown, his old friends, his past. Dubi's fears, prompts and store copy should cover "their people" and "their past", not just "who are they texting".
+- **Relief is the product.** The posts that win end on a plain fact ("she's his cousin's wife"), never advice. That is Dubi's morning reveal. The morning screen is the moment worth making beautiful and shareable.
+- **This audience acts in private.** 23 shares, 0 comments in two weeks. People send these privately and never admit jealousy in public. Privacy isn't just a feature; it's the whole relationship with the customer.
+- **Dubi's real competitor is the Notes app.** The winning posts are Notes screenshots because that's where people already put 2 a.m. thoughts. Logging a fear should feel as fast and private as Notes.
