@@ -14,6 +14,17 @@ Never, even for juice: controlling acts shown as winning (going through a phone,
 **Before scheduling, the Critic asks:** which line stings? If the answer is "none, it's all jokes", rewrite slide 1.
 **Rewrites:** Dec 29's three TikTok posts were rebuilt to these rules in chat (specs/W29-juice.json). The daily run rewrites every other queued post that fails the sting test, flattest first: W24-ranked (pierogi), W28-resolutions (thermostat), W27-ranked-2, W28-normal-easily (dishwasher), W24-easily-jealous-4. Monday summary: juiced posts vs. the 14-day median.
 
+**Clickbait is on (Conor, Dec 28: "be unafraid of playing with emotions and being clickbaity").** Juice is the floor; go further on the hook:
+- **Worst-sounding version first.** Slide 1's first line, the caption after the search phrase, and the TikTok title state the trigger at its most alarming, in plain words: "his mom called me by his ex's name", "she has photos of him from before me", "his mom's wifi is still named after his ex". The search phrase still comes first (search map rule).
+- **Open loop.** Slide 1 never answers the question. The answer is on the last slide only. Captions never give it away.
+- **Cliffhangers (E13, new experiment).** Slide 2 can end on a new hook ("then his sister pulled me aside") with part 2 posted within 24 h. Judge on part 2's views vs. part 1's.
+- **The whole emotional range:** dread, envy, humiliation, longing, tenderness, relief. Not only "anxious but cute".
+- **Ex, family, past and belonging hooks, not current rivals.** Hooks about his ex, his family, her past and the town that knew him first are fair game. Hooks that make a current coworker or friend look like a threat flopped (131, 176), so they stay rare.
+- **The payoff must pay.** A hook the reveal doesn't live up to loses the swipe to slide 2 and teaches people to scroll past us. Overstate the feeling, never the facts: "a party i might not be invited to", not "a party i'm not invited to" when the note says "not sure".
+- **Still never:** "is he cheating / signs he's cheating" hooks (catch-a-cheater crowd, wrong customer); presenting a post as real, leaked or found ("(dramatized)" stays); engagement bait (comment/like/follow/send this to); checking shown as paying off (it can appear, but it costs them); self-harm, eating or body stings; abuse or control played for drama.
+- **The Critic's two questions before scheduling:** would the first line stop a thumb? Does the last slide pay it off?
+Dec 29's three TikTok captions and titles were rewritten this way in chat.
+
 ## ⚠️ Talk to the app side every run (Conor, Dec 28: "be in better communication with the project manager agent")
 - **Before anything else, read the newest section of the Project doc `claude/delulu-decisions.md`** (the app chat's log) if the Projects tool is available. It holds launch status, App Review results and the app's current words. Apply what changed. Never post a store line until it says the app is approved and live.
 - **On Mondays, update the Project doc `claude/dubi-social-status.md`** (the social side's reply: status, what social needs from the app side, findings that matter for the app). Keep it short; replace the "Social status" section.
@@ -68,6 +79,7 @@ Two of every three TikTok posts follow the breakout rules above. **The third is 
 - **E10 Late-night slot:** move one TikTok post to 12:30 a.m. ET, when the 2 a.m. crowd is awake. Twice, then compare.
 - **E11 Guy narrator in text threads** (the home-for-the-holidays hit was a guy texting "her").
 - **E12 After launch only: Dubi's own screen as the phone artifact.** Slide 2 is a real Dubi screen (the sealed fear, the morning "it was fine") instead of Notes. This is the bridge from views to downloads.
+- **E13 Cliffhanger (Conor, Dec 28).** Slide 2 ends on a new hook ("then his sister pulled me aside"); part 2 posts within 24 h. Judge on part 2's views and shares vs. part 1's, after 3 pairs.
 
 ## ⚠️ CRITICAL (Conor, Dec 14): the TikTok search map drives TikTok
 Read `docs/dubi-tiktok-search-map.md` in full before writing any TikTok post. Conor calls it "our bread and butter": jealousy has huge search demand and almost no creators ("jealousy feelings and reactions": 1.12M search popularity, only 397 creators). Every week:
