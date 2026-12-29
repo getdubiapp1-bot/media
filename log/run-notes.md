@@ -279,3 +279,4 @@
 - Dec 28, 3:41 pm: Conor: battery always red under 20%; dates dynamic. phone26 now takes post_date + slide time; battery 2-19 draining. Re-rendered W29-*-r.
 - Dec 28, 3:43 pm: Conor sent a note with text. Calibrated Notes: title Inter Bold 80 (matches), body 48, paragraphs 78px, lines 66px, text color 220, x 86; notes base now from the text note (lit share/compose icons); 2 signal variants.
 - Dec 28, 3:47 pm: Conor: no date line (realism); resubmitting to Apple today with newest build. Re-rendered W29-*-r without date line.
+- Dec 29, 10:48 am: Conor sent tobyygray reel (66.7K) + Calm SHIFT ad. Lessons in RUNBOOK; E14/E15 added; built W30-goodnight-guy, W30-whoever-is-up for Dec 30.
