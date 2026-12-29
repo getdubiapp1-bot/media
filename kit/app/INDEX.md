@@ -1,3 +1,5 @@
+**Retired Dec 29: these v2.14 clips have old words and an old look. Use `kit/app242/` instead.**
+
 # App clips (Dubi v2.14, Dec 1)
 
 Screen captures of the real app code (re-rendered for v2.14: "fears" instead of "doubts", the Dubi Method, Gut check, "The story your brain told you", the "My fears" tab), rendered at iPhone size (1170x2532, 30fps, H.264, no audio, no status bar). Each clip has a matching .png still of its key frame. They are not iPhone screen recordings: they were rendered from the same code that ships to TestFlight, so every word and screen matches the app.
