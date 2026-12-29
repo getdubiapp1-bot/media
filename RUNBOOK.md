@@ -11,7 +11,7 @@ The app side read Metricool for Nov 29 to Dec 29. You already found the winners 
 - Keep 2 Instagram posts a day: after launch it holds the only tappable App Store link.
 - Judge on reach per post and shares, carousel vs reel, in the Jan 18 Monday summary. Tag `ig:carousel` / `ig:reel-winner` in posts.csv.
 
-**2. Launch status (Dec 29).** Conor resubmits to Apple today, Dec 29, with build 2.42.0 (the Dec 25 rejection was background audio, now fixed). A resubmission is often reviewed in 1–3 days, but that isn't promised. Release is manual. Still no store line until `claude/delulu-decisions.md` says approved and live.
+**2. Launch status (Dec 29, 12:31 pm).** Resubmitted to Apple: 2.42.0 (build 34), Waiting for Review (the Dec 25 rejection was background audio, now fixed). A resubmission is often reviewed in 1–3 days, but that isn't promised. **Release is automatic: the day Apple approves, Dubi is live.** The store name becomes "Dubi: Trust Issues & Jealousy", subtitle "Keep track of you, not them." Still no store line until `claude/delulu-decisions.md` says approved and live.
 - **Get launch week ready now, not on the day:** build the first 5 launch posts (the launch arc in docs/dubi-character-and-method.md, the launch-day breaking-news post, and two E12 posts with real Dubi screens) as finished specs and media in `launch/ready/`, each with its caption, but don't schedule them. When Conor says live, they go into the next slots within the hour.
 - E12 (Dubi's own screen as slide 2) starts on launch day: it's the bridge from views to downloads.
 
