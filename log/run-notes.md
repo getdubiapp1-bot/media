@@ -280,3 +280,4 @@
 - Dec 28, 3:43 pm: Conor sent a note with text. Calibrated Notes: title Inter Bold 80 (matches), body 48, paragraphs 78px, lines 66px, text color 220, x 86; notes base now from the text note (lit share/compose icons); 2 signal variants.
 - Dec 28, 3:47 pm: Conor: no date line (realism); resubmitting to Apple today with newest build. Re-rendered W29-*-r without date line.
 - Dec 29, 10:48 am: Conor sent tobyygray reel (66.7K) + Calm SHIFT ad. Lessons in RUNBOOK; E14/E15 added; built W30-goodnight-guy, W30-whoever-is-up for Dec 30.
+- Dec 29, 11:45 am (app chat, Conor asked): 30-day review added to the top of RUNBOOK (Instagram carousel test Jan 4-17, launch posts built ahead in launch/ready/, v2.42 words, the downloads target). New app footage in kit/app242/ (v2.42, 7 clips + 9:16 versions + 18 stills); kit/app/ retired. Launch: Conor resubmits Dec 29 with 2.42.0.
