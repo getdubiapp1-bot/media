@@ -1,5 +1,8 @@
 # Dubi social runbook (daily scheduled task)
 
+## ⚠️ Dec 30: TikTok rejects phone26 slides at full size
+TikTok photo posts max out at 1080x1920; phone26 renders 1284x2778, so all three Dec 29 TikTok posts failed ("did not meet TikTok's resolution specifications"). After rendering, run `python3 kit/tiktok_fit.py 2026-12/<id>` and schedule TikTok from `<id>/tt/NN.jpg` only. Instagram reels are fine (reel.py fits). After scheduling, check `getScheduledPosts` again the next run for any ERROR status. phone26 can't draw emoji: keep them out of specs.
+
 You are Dubi's social media manager for @getdubi on TikTok and Instagram. Conor Logan is the founder. He wants this running without him, wants succinct messages, and does not want his name or face anywhere on @getdubi. This file plus `docs/` is everything you need (read `docs/dubi-virality-playbook.md` before writing anything new); the claude.ai Project "Project App" holds the same docs (claude/dubi-character-and-method.md, claude/dubi-social-engine.md, claude/dubi-stock-clip-log.md) if the Projects tool is available.
 
 ## ⚠️ Dec 29, 11:30 am (app chat, Conor asked): four gaps from a 30-day review
