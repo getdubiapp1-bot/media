@@ -303,3 +303,14 @@
 - Queue verified: 27 pending Dec 30-Jan 4 (TikTok 3/day, Instagram 2/day through Jan 3; Jan 4 has TikTok 15:45 and 18:45 only).
 - Trend scout: skipped (NYE/new year content is date-tied and in hand).
 - Next: Jan 4 TikTok 21:30 + Instagram 18:45 (carousel of a TikTok post that beat the median 2-3 days earlier, 1080x1440) and 21:30 (reel of a TikTok post over 2x median); Jan 5 retro-wifi re-post. Still to juice/rebuild in iOS 26 (and schedule from tt/): Jan 1-3 queued posts. Details used: tasha, "obviously", the dip, nine NYEs.
+
+## 2026-12-31 (scheduled run, Thursday)
+- Setup: add_repo/register_repo_root not available; existing checkout was main, fetched posts and checked it out. Push works.
+- Decisions log: no change since Dec 29 (2.42.0 Waiting for Review, automatic release). No store line, no message to Conor.
+- Dec 30 posts published fine on TikTok (the tt/ fit works; no ERROR in the queue).
+- WINNER (median 351, 2x = 702): "retroactive jealousy as a guy: marco from the boat" (Dec 30 15:45) 1,014 views, 17 likes at ~27 h. Sequel "part 2: marco from the boat was at the party" (the marcos, 40 minutes in the car) at Jan 1 15:45 TikTok (496718861, commit 0b7135e, pinned URLs). wish-she-knew moved Jan 1 15:45 -> Jan 4 21:30 (496718835): fills that slot.
+- Juiced + rebuilt in iOS 26: Jan 3 18:45 TikTok resolutions -> "day 3, we need to talk" (496718881) and its Jan 3 21:30 IG reel (496718907).
+- Numbers (14 days): TikTok median 351; 25 shares (mikey night 1 16, night 4 3); 0 comments. Top: mikey night 1 2,708; easily jealous part 2 1,703 / easily jealous 1,696; retro vent xmas eve 1,153; night 4 1,128; marco 1,014; night 5 1,001; nye thing 977. Weak: goodnight-guy (E11+E15) 292 at ~20 h, whoever-is-up (E14) 24 at ~12 h (young), trouble part 2 126. Instagram reels median 129, 0 shares, 0 comments. No comments to flag.
+- Queue verified: 23 pending Dec 31-Jan 4. TikTok 3/day through Jan 4; Instagram 2/day through Jan 3.
+- Trend scout: skipped (NYE/new year content is date-tied and in hand).
+- Next: Jan 4 Instagram 18:45 carousel (a TikTok post that beat the median 2-3 days earlier: pick from Jan 1-2 once their numbers exist; 1080x1440) and 21:30 reel-winner (over 2x median; candidates without an IG copy: nye thing Dec 28, marco part 2 if it hits). Jan 5 retro-wifi re-post (re-render). Still old look: Jan 1 pancake 2 / same-brain, Jan 2 year-recap / retro-gf-nye / ranked-2, Jan 3 long thread / normal-easily, Jan 4 wish-she-knew. Monday Jan 4: summary + dubi-social-status.md. Details used: the marcos, the lake girl, 40 minutes in the car, are we good x3, his ex's mom's like.
