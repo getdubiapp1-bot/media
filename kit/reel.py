@@ -9,6 +9,9 @@ def ffmpeg():
     return imageio_ffmpeg.get_ffmpeg_exe()
 d, out = sys.argv[1], sys.argv[2]
 slides = sorted(glob.glob(os.path.join(d, "*.jpg")))
+# phone26 posts: use the 1080x1920 safe-zone frames from kit/tiktok_fit.py when they exist
+if os.path.isdir(os.path.join(d, "tt")):
+    slides = sorted(glob.glob(os.path.join(d, "tt", "[0-9][0-9].jpg")))
 words = json.loads(sys.argv[3]) if len(sys.argv) > 3 else [6] * len(slides)
 # long notes/chat slides (over 14 words) get reading time, up to 9 s
 durs = [min(3.4, max(1.6, 1.0 + 0.24 * w)) if w <= 14 else min(9.0, 0.8 + 0.19 * w) for w in words]; durs[-1] += 0.8
